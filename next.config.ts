@@ -7,6 +7,8 @@ const GONE_PATHS = [
   "/tools/marketing/leadsquared",
   // Geek-Receptionist tool page removed on purpose (owner, 2026-11-24).
   "/tools/business-operations/ai-receptionist/geek-receptionist",
+  // About page removed on purpose (2026-10-31). Search Console reported it as a 404 (2026-11-30).
+  "/about",
   "/tools/accounting/agicap",
   "/tools/accounting/freshbooks",
   "/tools/accounting/notion",

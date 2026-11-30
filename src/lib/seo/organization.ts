@@ -52,7 +52,6 @@ export const SITE_GRAPH = {
       founder: {
         "@type": "Person",
         name: "Jeff Martin",
-        url: `${SITE_URL}/about`,
       },
       telephone: "+1-561-865-6990",
       email: "contact@geekatyourspot.com",

@@ -69,8 +69,10 @@ export function BreadcrumbTrail({ path, current, withJsonLd = false }: Breadcrum
         <BreadcrumbList className="text-xs font-normal text-white">
           {levels.map((step, index) => {
             const last = index === levels.length - 1;
+            // Keyed by position, not by href: Next prints keys in the page's inline data, where
+            // Google read the address of a level that has no page and reported it as a 404.
             return (
-              <Fragment key={step.href}>
+              <Fragment key={index}>
                 <BreadcrumbItem>
                   {step.linked ? (
                     <BreadcrumbLink
