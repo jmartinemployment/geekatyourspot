@@ -1,3 +1,4 @@
+import { GlossaryLink } from "@/components/glossary/glossary-link";
 export default function ChallengesSection() {
   const body = (
     <>
@@ -28,7 +29,7 @@ export default function ChallengesSection() {
         benefits, sick days, and turnover all add up. That is money that could go to growth, not just keeping
         the lights on.</p>
       <p className="text-base text-white shadow-text pt-3">
-        Legacy systems add another layer of waste. Overly complex phone trees frustrate real customers, sending
+        <GlossaryLink slug="legacy-systems">Legacy systems</GlossaryLink> add another layer of waste. Overly complex phone trees frustrate real customers, sending
         them through endless menus when they just want to schedule a visit or ask a question about parking.
         Small businesses do not have dedicated IT teams to configure or maintain these systems, so upgrades get
         skipped, features go unused, and the tech becomes a source of confusion rather than relief. When the

@@ -7,7 +7,7 @@ export default function StatusQuoSection() {
         Manually running personalized email campaigns eats into your team’s time and leaves you exposed to errors
         that cost money and reputation. The price shows up in three places: wasted hours, avoidable mistakes, and
         missed opportunities. These costs do not just hit your marketing budget, they affect every part of your
-        operation, from sales to customer service.</p>
+        operation, from sales to <GlossaryLink slug="customer-service" className="text-[#0B162A] hover:underline">customer service</GlossaryLink>.</p>
       <p className="text-base text-white shadow-text pt-3">
         The hours lost are often hidden. Staff spend evenings or weekends segmenting spreadsheets, copying and
         pasting names into emails, and trying to remember which template was sent to which group. Repetitive manual

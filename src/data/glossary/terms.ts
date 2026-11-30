@@ -10,6 +10,8 @@ import type { GlossaryTerm } from "@/types/glossary";
  * ones GeekAPI returned. shortSummary predates the rewrite: 24 came from
  * GeekAPI, HIPAA's was written here, and the other 249 were condensed from the
  * term's exported definition, so a summary can be narrower than the definition.
+ * On 2026-11-30 the 20 terms Search Console listed as crawled but not indexed were rewritten to the
+ * schema at the HIPAA entry's length.
  */
 export const GLOSSARY_TERMS: readonly GlossaryTerm[] = [
   {
@@ -783,11 +785,11 @@ export const GLOSSARY_TERMS: readonly GlossaryTerm[] = [
     definitions: [
       {
         partOfSpeech: "noun",
-        text: "Chat logs are the stored, timestamped transcripts of conversations between customers and support agents or chatbots, recording who said what and when. Most chat platforms save them automatically and let staff search them, export them or attach them to a customer record.",
+        text: "Chat logs are the stored, timestamped transcripts of conversations between customers and a live agent or chatbot, recording who said what, when they said it and, on most platforms, which page or channel the conversation started from. Most chat software saves them automatically and lets staff search them, filter them by date, topic or outcome, export them or attach them to a customer record.",
       },
     ],
-    whyItMatters: "Reviewing chat logs reveals recurring questions, failed bot answers and agent coaching opportunities, and the transcripts serve as documentation for disputes and compliance reviews.",
-    systemsContext: "Chat logs feed chatbot analytics and training data, sync to CRM and help desk records, and fall under data retention and privacy policies that set how long the business may keep transcripts.",
+    whyItMatters: "Reviewing chat logs shows a business the questions customers ask most, the answers the bot gets wrong and the points where people give up, and the same transcripts document what was promised when a dispute, a complaint or a compliance review comes up later.",
+    systemsContext: "Chat logs feed chatbot analytics, sentiment analysis and training data, sync to CRM and help desk records so anyone who picks up the conversation can read its history, and fall under the data retention and privacy rules that set how long the business may keep a transcript and who may open it.",
   },
   {
     title: "Chatbot",
@@ -809,11 +811,11 @@ export const GLOSSARY_TERMS: readonly GlossaryTerm[] = [
     definitions: [
       {
         partOfSpeech: "noun",
-        text: "Chatbot analytics measures how a chatbot performs, tracking metrics such as conversation volume, resolution rate, user satisfaction and handoff frequency to human agents. Its reports also show where users abandon a conversation and which questions the bot fails to understand.",
+        text: "Chatbot analytics measures how a chatbot performs, tracking conversation volume, resolution rate, customer satisfaction, drop-off and how often the bot passes a conversation to a person. Its reports also show which questions the bot fails to understand, where in the conversational flow visitors leave and which answers lead to a booking, a sale or a support ticket.",
       },
     ],
-    whyItMatters: "These numbers reveal whether the bot actually resolves customer issues or only delays them, and they point to the specific intents, answers or flows that need fixing.",
-    systemsContext: "Chatbot analytics draws on chat logs and appears in the chatbot dashboard, and pairing it with CRM and conversion tracking connects bot conversations to leads, bookings or sales.",
+    whyItMatters: "These numbers show whether the bot resolves customer issues or only delays them, and they point to the specific questions, answers or steps that need fixing, so the work goes where it changes results.",
+    systemsContext: "Chatbot analytics draws on chat logs, appears in the chatbot dashboard, and becomes far more useful once it connects to the CRM and conversion tracking, because that link ties a conversation to a lead, an appointment or revenue, and the human handover rate read alongside it shows where staff still step in.",
   },
   {
     title: "Chatbot Architecture",
@@ -848,11 +850,11 @@ export const GLOSSARY_TERMS: readonly GlossaryTerm[] = [
     definitions: [
       {
         partOfSpeech: "noun",
-        text: "Chatbot automation hands repetitive conversational tasks, such as answering FAQs, capturing leads and scheduling appointments, to a chatbot that completes them end to end without a human agent. The bot collects the required details, checks them for completeness and writes the result to the connected business system.",
+        text: "Chatbot automation hands repetitive conversational tasks, such as answering FAQs, capturing leads and scheduling appointments, to a chatbot that completes them from start to finish without a human agent. The bot collects the required details, checks them for completeness, writes the result to the connected business system and confirms it to the customer in the same conversation.",
       },
     ],
-    whyItMatters: "Automating these tasks gives customers an instant answer or booking and removes routine messaging from staff workloads.",
-    systemsContext: "Chatbot automation relies on integrations with calendars, CRMs and help desks, plus workflow tools that trigger follow-up emails or tasks once the bot finishes a conversation.",
+    whyItMatters: "Automating these tasks gives customers an instant answer or booking at any hour, removes routine messages from staff workloads and makes sure the details of every request are captured the same way.",
+    systemsContext: "Chatbot automation relies on integrations with calendars, CRM and help desk software, workflow tools that send follow-up emails or create tasks once the conversation ends, a knowledge base to answer from, and human handover rules for anything the bot should not decide alone.",
   },
   {
     title: "Chatbot Avatar",
@@ -1368,11 +1370,11 @@ export const GLOSSARY_TERMS: readonly GlossaryTerm[] = [
     definitions: [
       {
         partOfSpeech: "noun",
-        text: "Custom attributes are user-defined data fields added to customer or contact profiles to capture business-specific information that standard fields do not cover, such as service plan, preferred location or renewal date. Each attribute holds a defined data type, for example text, number, date or a fixed list of options.",
+        text: "Custom attributes, which many platforms call custom fields, are user-defined data fields that a business adds to customer, contact or company profiles to hold information the standard fields do not cover, such as service plan, preferred location or renewal date. Each attribute stores one defined data type, for example text, a number, a date or a fixed list of options, and that type decides how the platform can filter, sort and calculate with it.",
       },
     ],
-    whyItMatters: "They make granular segmentation and personalization possible, so campaigns, support routing and reports can act on the details that actually distinguish one customer from another.",
-    systemsContext: "Custom attributes live in the data model of a CRM, email platform or help desk, and integrations must map them field by field or their values will not carry across systems.",
+    whyItMatters: "They make granular segmentation and personalization possible, so campaigns, support routing and reports can act on the details that actually distinguish one customer from another instead of treating every contact on the list the same way.",
+    systemsContext: "Custom attributes live in the data model of a CRM, email platform or help desk, where forms and integrations fill them in, and each one has to be mapped field by field during a migration or a sync because a value with no matching field in the other system does not carry across.",
   },
   {
     title: "Custom Audience",
@@ -1763,11 +1765,11 @@ export const GLOSSARY_TERMS: readonly GlossaryTerm[] = [
     definitions: [
       {
         partOfSpeech: "noun",
-        text: "Customer service is the help a business provides before, during and after a purchase, including answering questions, processing orders, handling returns and resolving complaints across phone, email, chat and in-person channels. It spans the whole buying relationship, while customer support focuses on solving specific problems with a product already in use.",
+        text: "Customer service is the help a business provides before, during and after a purchase, including answering questions, processing orders, handling returns and resolving complaints across phone, email, chat and in-person channels. It spans the whole buying relationship, while customer support concentrates on solving specific problems with a product or service the customer already uses.",
       },
     ],
-    whyItMatters: "Service quality shapes whether customers return and what they tell others, which makes it a real point of difference against competitors that sell similar products.",
-    systemsContext: "Customer service runs on help desk software, the CRM, chatbots and a shared knowledge base, and teams report on it through metrics such as first response time and CSAT.",
+    whyItMatters: "Service quality shapes whether customers come back, what they say in reviews and whom they refer, which makes it a real point of difference for a small business that competes with larger companies selling similar products.",
+    systemsContext: "Customer service runs on help desk software, the CRM, a shared knowledge base and chatbots that take the routine questions, hands the rest to people through human handover, and reports on itself through measures such as average response time, first call resolution and CSAT.",
   },
   {
     title: "Customer Support",
@@ -2206,11 +2208,11 @@ export const GLOSSARY_TERMS: readonly GlossaryTerm[] = [
     definitions: [
       {
         partOfSpeech: "noun",
-        text: "A feedback chatbot collects customer feedback and survey responses through a conversational interface, asking one question at a time inside web chat, SMS or messaging apps instead of presenting a static form. It branches its follow-up questions on each answer, for example asking what went wrong after a low rating.",
+        text: "A feedback chatbot collects customer feedback and survey responses through a conversation, asking one question at a time inside web chat, SMS or messaging apps instead of presenting a static form. It branches its follow-up questions on each answer, for example asking what went wrong after a low rating or which part of the visit stood out after a high one.",
       },
     ],
-    whyItMatters: "The conversational format reaches customers in channels they already use and captures the reasons behind a score, not just the score itself.",
-    systemsContext: "Feedback chatbots often deliver standard measures such as Net Promoter Score and customer satisfaction scores, then push responses into a CRM, help desk or analytics tool where sentiment analysis groups the comments by theme.",
+    whyItMatters: "The conversational format reaches customers in channels they already use soon after the purchase or visit, and it captures the reasons behind a score as well as the score itself, which gives the business something specific to fix.",
+    systemsContext: "Feedback chatbots often deliver standard measures such as Net Promoter Score, CSAT and customer effort score, then push each response into the CRM, help desk or analytics tool, where sentiment analysis groups the comments by theme and a low score can open a support ticket for follow-up.",
   },
   {
     title: "Feedback Loop",
@@ -2284,11 +2286,11 @@ export const GLOSSARY_TERMS: readonly GlossaryTerm[] = [
     definitions: [
       {
         partOfSpeech: "noun",
-        text: "Free web chat is live chat software offered at no cost, usually as a vendor's free tier, that adds a chat window to a website so visitors can message the business in real time. Free tiers typically cap agent seats, monthly conversations or chat history, and many display the vendor's branding in the widget.",
+        text: "Free web chat is live chat software offered at no cost, usually as a vendor's free tier, that adds a chat window to a website so visitors can message the business in real time. Free tiers typically cap agent seats, monthly conversations or how long the history is kept, and many display the vendor's branding in the chat window.",
       },
     ],
-    whyItMatters: "It lets a small business test whether visitors actually want to chat before paying for a plan, with the tradeoff that someone must staff the chat or publish clear offline hours.",
-    systemsContext: "Free web chat tools install through a script snippet or a website builder plugin, and paid upgrades usually add chatbot automation, CRM integration, reporting and removal of the vendor's branding.",
+    whyItMatters: "It lets a small business find out whether visitors actually want to chat before it pays for a plan, with the tradeoff that someone has to staff the chat during published hours or visitors will write to an empty window.",
+    systemsContext: "Free web chat tools install through a script snippet or a website builder plugin and can serve as the first capture point in a lead generation process, while paid upgrades usually add chatbot automation, CRM integration, reporting, longer chat logs and removal of the vendor's branding.",
   },
   {
     title: "Gemini",
@@ -2428,11 +2430,11 @@ export const GLOSSARY_TERMS: readonly GlossaryTerm[] = [
     definitions: [
       {
         partOfSpeech: "noun",
-        text: "Human handover transfers a conversation from a chatbot or AI agent to a human agent, along with the transcript and any details already collected, when the bot cannot resolve the issue or the customer asks for a person. Common triggers include low confidence in the bot's answer, repeated failed attempts, negative sentiment and high-stakes requests such as refunds or complaints.",
+        text: "Human handover transfers a conversation from a chatbot or AI agent to a human agent, along with the transcript and any details already collected, when the bot cannot resolve the issue or the customer asks for a person. Common triggers include low confidence in the bot's answer, repeated failed attempts, negative sentiment and high-stakes requests such as refunds, complaints or anything with a legal or medical side.",
       },
     ],
-    whyItMatters: "A clean handover keeps customers from getting stuck in a bot loop or repeating their details to a person, which protects trust on the conversations most likely to end in a complaint or a lost sale.",
-    systemsContext: "Handover routes through the help desk or live chat queue under escalation management rules, and outside staffed hours it collects contact details and opens a ticket for follow-up.",
+    whyItMatters: "A clean handover keeps customers from getting stuck in a bot loop or repeating their details to a person, which protects trust on the conversations most likely to end in a complaint or a lost sale, and it tells staff up front what the customer has already tried.",
+    systemsContext: "Handover routes through the help desk or the live chat queue under escalation management rules, carries the chat logs with it, and outside staffed hours collects contact details and opens a support ticket for follow-up, while chatbot analytics tracks how often it happens and why.",
   },
   {
     title: "Hybrid Chatbot",
@@ -2508,11 +2510,11 @@ export const GLOSSARY_TERMS: readonly GlossaryTerm[] = [
     definitions: [
       {
         partOfSpeech: "noun",
-        text: "Information extraction uses AI to identify specific facts in unstructured text or documents, such as names, dates, amounts and relationships, and writes them into structured fields. It turns an email, contract or invoice into data that a database or spreadsheet can store and query.",
+        text: "Information extraction uses natural language processing to find specific facts in unstructured text or documents, such as names, dates, amounts and the relationships between them, and writes each one into a structured field. It turns an email, a contract or a scanned invoice into rows and columns that a database, spreadsheet or accounting system can store, check and query.",
       },
     ],
-    whyItMatters: "It automates data entry that staff would otherwise key in by hand, which cuts processing time and the typing errors that creep into records.",
-    systemsContext: "Information extraction builds on named entity recognition and optical character recognition, and its output feeds accounting systems, CRMs and knowledge capture workflows that need clean, validated fields.",
+    whyItMatters: "It automates data entry that staff would otherwise key in by hand, which shortens processing time, removes the typing errors that creep into records and leaves people to review only the exceptions the software flags as uncertain.",
+    systemsContext: "Information extraction builds on optical character recognition and named entity recognition, sits underneath invoice OCR and knowledge extraction, and passes its output to CRM and accounting software, including legacy systems that accept new records only through a file import.",
   },
   {
     title: "Information Retrieval",
@@ -2667,11 +2669,11 @@ export const GLOSSARY_TERMS: readonly GlossaryTerm[] = [
     definitions: [
       {
         partOfSpeech: "noun",
-        text: "Knowledge extraction automatically pulls facts, entities and the relationships between them from documents and databases and organizes them into a machine-readable structure, such as a knowledge graph or an indexed set of records. It goes further than information extraction by connecting individual facts so a system can reason across them.",
+        text: "Knowledge extraction automatically pulls facts, entities and the relationships between them from documents, databases and web pages, and organizes them into a machine-readable structure such as a knowledge graph or an indexed set of records. It goes a step further than information extraction, because it connects the individual facts to one another so that a system can reason across them instead of only looking each one up.",
       },
     ],
-    whyItMatters: "AI systems answer questions only as well as the knowledge they receive, so extraction quality determines whether an assistant cites the right policy, price or procedure.",
-    systemsContext: "Knowledge extraction combines named entity recognition, relation extraction and document parsing, and it feeds knowledge bases, knowledge graphs and the retrieval layer behind AI question answering.",
+    whyItMatters: "An assistant answers questions only as well as the knowledge it receives, so the quality of extraction decides whether it quotes the current policy, price or procedure or repeats an outdated one with the same confidence.",
+    systemsContext: "Knowledge extraction combines named entity recognition, relation extraction and document parsing, and it supplies the knowledge base and the information retrieval layer that a chatbot or large language models search before they answer, which is why stale or duplicate source documents show up directly in the replies.",
   },
   {
     title: "KPI",
@@ -2708,11 +2710,11 @@ export const GLOSSARY_TERMS: readonly GlossaryTerm[] = [
     definitions: [
       {
         partOfSpeech: "noun",
-        text: "Language detection uses AI to identify which language a piece of text or speech is in, typically from character patterns, common words and acoustic features, and returns a language code with a confidence score. Very short or mixed-language inputs, such as a one-word reply, lower its accuracy.",
+        text: "Language detection identifies which language a piece of text or speech is in, typically from character patterns, common words or acoustic features, and returns a language code with a confidence score. Very short or mixed-language input, such as a one-word reply or a message that switches between English and Spanish, lowers its accuracy, so a good setup asks the customer when the score is low.",
       },
     ],
-    whyItMatters: "It lets a chatbot or support system answer each customer in their own language, or route them to a speaker of that language, without asking them to choose first.",
-    systemsContext: "Language detection runs ahead of translation, localization and other natural language processing steps, and it enables multi-language support in chatbots, IVR menus and ticket routing.",
+    whyItMatters: "It lets a chatbot, phone system or support team answer each customer in their own language, or route them to a person who speaks it, without making them pick from a menu first, which matters in a bilingual market such as South Florida.",
+    systemsContext: "Language detection runs ahead of translation, localization, speech processing and natural language processing, because each of those steps needs to know the language first, and it drives multi-language support in chatbots, IVR menus and ticket routing.",
   },
   {
     title: "Large Language Models",
@@ -2761,11 +2763,11 @@ export const GLOSSARY_TERMS: readonly GlossaryTerm[] = [
     definitions: [
       {
         partOfSpeech: "noun",
-        text: "The lead generation process is the systematic workflow that moves a prospect from first identification through contact capture to qualification and handoff to sales. It defines which channels attract prospects, what offer earns their contact information, how the business scores leads and who follows up within what time frame.",
+        text: "The lead generation process is the systematic workflow that moves prospects from first contact through data capture and qualification to the handoff to sales. It defines which channels attract prospects, which offer or lead magnet earns their contact information, how the business scores and qualifies each lead, and who follows up within what time.",
       },
     ],
-    whyItMatters: "A documented process exposes the stage where leads leak away, such as slow follow-up or unqualified handoffs, and makes results repeatable rather than dependent on one person's habits.",
-    systemsContext: "Each stage maps to a tool, with landing pages and forms capturing leads across multiple channels, marketing automation nurturing them, and the CRM recording scores, owners and outcomes.",
+    whyItMatters: "A documented process exposes the stage where leads leak away, such as slow follow-up, missing contact details or unqualified handoffs, and it makes results repeatable so they do not depend on one person's memory or habits.",
+    systemsContext: "Each stage maps to a tool, with landing pages, webforms and a chatbot capturing leads, lead scoring ranking them, marketing automation nurturing them and the CRM recording owners and outcomes, so speed to lead, cost per lead and conversion rate can be measured at every step instead of only at the end.",
   },
   {
     title: "Lead Magnet",
@@ -2830,11 +2832,11 @@ export const GLOSSARY_TERMS: readonly GlossaryTerm[] = [
     definitions: [
       {
         partOfSpeech: "noun",
-        text: "Legacy systems are older software or hardware that a business still depends on even though newer alternatives exist, such as on-premises accounting software, desktop databases or custom applications written in outdated languages. They often lack modern APIs, cloud access or current security updates.",
+        text: "Legacy systems are older software or hardware that a business still depends on even though newer alternatives exist, such as on-premises accounting software, desktop databases or custom applications written in languages few developers still use. They often lack modern APIs, cloud access or current security updates, and the knowledge of how they work may rest with one or two long-serving employees or a single outside consultant.",
       },
     ],
-    whyItMatters: "Legacy systems often hold years of critical records, so replacing them carries migration risk, while keeping them raises maintenance costs and security exposure once the vendor stops supporting them.",
-    systemsContext: "Connecting a legacy system to modern tools usually requires special integration efforts such as middleware, scheduled file exports, direct database connectors or robotic process automation that operates the old interface.",
+    whyItMatters: "Legacy systems often hold years of critical records, so replacing them carries migration risk and disruption, while keeping them raises maintenance costs and security exposure once the vendor stops supporting them and makes every new automation project harder to connect.",
+    systemsContext: "Connecting a legacy system to modern tools usually takes middleware, scheduled file exports, direct database connectors, low-code platforms with a suitable connector, or robotic process automation that operates the old interface, and the data model and data quality of the old system decide how much cleanup comes before any of it works.",
   },
   {
     title: "Lifecycle Marketing",
@@ -2897,11 +2899,11 @@ export const GLOSSARY_TERMS: readonly GlossaryTerm[] = [
     definitions: [
       {
         partOfSpeech: "noun",
-        text: "Localization adapts content and products for a specific language, culture and region, covering currency, date and number formats, units, imagery, legal requirements and cultural references along with the text itself. It goes beyond translation so the result reads as if someone wrote it for that market.",
+        text: "Localization adapts content and products for a specific language, culture and region, covering currency, date and number formats, units, imagery, legal requirements and cultural references along with the text itself. It goes beyond translation so the result reads as if someone wrote it for that market, including the right variety of the language, since one language can differ in vocabulary and tone from one country to the next.",
       },
     ],
-    whyItMatters: "Customers respond to content that matches their language and conventions, while a literal translation with the wrong currency or idioms signals that the business does not really serve them.",
-    systemsContext: "Localization starts with internationalization, which separates text and formats from code, and it relies on translation management systems, machine translation, language detection and hreflang tags to serve each visitor the right version.",
+    whyItMatters: "Customers respond to content that matches their language and conventions, while a literal translation with the wrong currency, date format or idiom signals that the business does not really serve them and gives them a reason to leave.",
+    systemsContext: "Localization starts with internationalization, which separates text and formats from code, and it relies on translation management systems, machine translation, language detection and hreflang tags to serve each visitor the right version across the website, the chatbot, the knowledge base and customer support.",
   },
   {
     title: "Lookalike Audience",
@@ -2924,11 +2926,11 @@ export const GLOSSARY_TERMS: readonly GlossaryTerm[] = [
     definitions: [
       {
         partOfSpeech: "noun",
-        text: "Low-code platforms are development environments that build applications through visual editors, drag-and-drop components and prebuilt connectors, with minimal hand-coded programming. Developers or trained business users can still add custom code where the visual tools fall short.",
+        text: "Low-code platforms are development environments that build applications through visual editors, drag-and-drop components and prebuilt connectors, with only small amounts of hand-written programming. Developers or trained business users can still add a custom script where the visual tools fall short, which is the main difference from no-code tools, where the visual editor is the only option.",
       },
     ],
-    whyItMatters: "They accelerate development of internal tools, forms and workflows and reduce technical barriers, so a business can automate a process without funding a full custom software project.",
-    systemsContext: "Low-code platforms sit between no-code tools and traditional development, and their long-term value depends on the integrations, data limits and vendor lock-in each platform imposes.",
+    whyItMatters: "They speed up the building of internal tools, forms and approval workflows and lower the technical barrier, so a business can automate a process without funding a full custom software project or waiting for developer time.",
+    systemsContext: "Low-code platforms connect to other software through an API, webhooks or prebuilt connectors, which also makes them a common bridge to legacy systems, and their long-term value depends on the data limits, pricing tiers and vendor lock-in each platform imposes, since an application built in one rarely moves to another.",
   },
   {
     title: "Machine Learning",
@@ -2993,11 +2995,11 @@ export const GLOSSARY_TERMS: readonly GlossaryTerm[] = [
     definitions: [
       {
         partOfSpeech: "noun",
-        text: "Mcommerce, short for mobile commerce, is buying and selling products and services through mobile devices such as smartphones and tablets, using mobile websites, shopping apps, social commerce and mobile wallets. Mobile checkout depends on fast pages, autofill and one-tap payment options such as Apple Pay and Google Pay.",
+        text: "Mcommerce, short for mobile commerce, is buying and selling products and services through mobile devices such as smartphones and tablets, using mobile websites, shopping apps, social commerce and mobile wallets. A good mobile checkout depends on fast pages, autofill, guest checkout and one-tap payment, because typing card and address details on a small screen is where many buyers give up.",
       },
     ],
-    whyItMatters: "Many shoppers browse and buy on their phones, so slow mobile pages or a checkout that demands extensive typing directly reduce completed orders.",
-    systemsContext: "Mcommerce depends on responsive design and Core Web Vitals performance, and it overlaps with SMS marketing, push notifications and in-app chat.",
+    whyItMatters: "Many shoppers browse and buy on their phones, so slow mobile pages, cramped forms or a checkout that demands long typing directly reduce completed orders and waste the advertising that brought the visitor there.",
+    systemsContext: "Mcommerce depends on responsive design and Core Web Vitals performance, overlaps with SMS marketing, push notifications, conversational commerce, voice commerce and in-app support, and shares its product, stock and order data with the desktop store, so prices and availability have to match on every screen.",
   },
   {
     title: "Merchant Services Provider",
@@ -3112,11 +3114,11 @@ export const GLOSSARY_TERMS: readonly GlossaryTerm[] = [
     definitions: [
       {
         partOfSpeech: "noun",
-        text: "Named entity recognition, or NER, is a natural language processing technique that locates named entities in unstructured text, such as people, organizations, locations, dates and monetary amounts, and labels each by type. It converts free text into structured information a system can sort, search and store.",
+        text: "Named entity recognition, or NER, is a natural language processing technique that locates named entities in unstructured text, such as people, organizations, locations, dates and monetary amounts, and labels each one by type. It converts free text into structured information that a system can sort, search, compare and store, and a business can train models to recognize types of its own, such as policy numbers or part codes.",
       },
     ],
-    whyItMatters: "NER lets software pull the vendor, invoice date and total from an email, or the client name and address from an intake form, without anyone retyping them.",
-    systemsContext: "Named entity recognition is a core step in information extraction and knowledge extraction pipelines, and it supplies the fields that document automation, CRM enrichment and search filters rely on.",
+    whyItMatters: "NER lets software pull the vendor, invoice date and total from an email, or the client name and address from an intake form, without anyone retyping them, and it works on messages whose wording and layout change every time.",
+    systemsContext: "Named entity recognition is a core step in information extraction and knowledge extraction, and it supplies the fields that invoice OCR, document automation, CRM enrichment and search filters rely on, so an entity labeled with the wrong type carries its error into every system downstream.",
   },
   {
     title: "Natural Language Processing",
@@ -3875,11 +3877,11 @@ export const GLOSSARY_TERMS: readonly GlossaryTerm[] = [
     definitions: [
       {
         partOfSpeech: "noun",
-        text: "Speech processing applies signal processing and machine learning to spoken audio, converting it into data software can act on, such as a transcript, the speaker's identity, the language spoken or the caller's intent. The field spans voice recognition, speaker identification and speech synthesis, which runs in the opposite direction from text to audio.",
+        text: "Speech processing applies signal processing and statistical models to spoken audio and converts it into data that software can act on, such as a transcript, the identity of the speaker, the language spoken or the intent behind the call. The field covers voice recognition, speaker identification and language detection on the input side, and speech synthesis on the output side, where the software turns text back into audio.",
       },
     ],
-    whyItMatters: "It turns phone calls, voicemails and meeting recordings into searchable, analyzable records, so a business can review what customers said without listening to every recording.",
-    systemsContext: "Speech processing hands its transcripts to natural language processing, which extracts intent and key details, and together they power voice assistants, call analytics and AI phone agents.",
+    whyItMatters: "It turns phone calls, voicemails and meeting recordings into searchable records that can be reviewed, summarized and measured, so a business learns what customers said without anyone listening to every recording.",
+    systemsContext: "Speech processing hands its transcripts to natural language processing, which extracts the intent and the key details, while text to speech speaks the reply, and together they run IVR menus and voice bots, where background noise, accents and poor phone lines lower accuracy at the first step and every step after it.",
   },
   {
     title: "Speech Synthesis",
@@ -4073,11 +4075,11 @@ export const GLOSSARY_TERMS: readonly GlossaryTerm[] = [
     definitions: [
       {
         partOfSpeech: "noun",
-        text: "Text-to-speech, or TTS, reads written text aloud in a synthesized voice or one built from recordings of a human speaker, and it is the most common application of speech synthesis. Major cloud TTS services also accept SSML, a markup standard for controlling pronunciation, pauses, emphasis and speaking rate.",
+        text: "Text-to-speech, or TTS, reads written text aloud in a synthesized voice or one built from recordings of a human speaker, and it is the most common application of speech synthesis. Major cloud services also accept SSML, a markup standard that controls pronunciation, pauses, emphasis and speaking rate, so a business can make the voice say its own name, street names and product names correctly.",
       },
     ],
-    whyItMatters: "It makes written content accessible to people with visual impairments or reading difficulties, and it converts articles, notifications and scripts into audio without studio recording.",
-    systemsContext: "TTS powers screen readers, interactive voice response menus and AI voice agents, where latency matters because a caller notices any gap between the model's reply and the spoken audio.",
+    whyItMatters: "It makes written content accessible to people with visual impairments or reading difficulties, and it turns articles, notifications and phone scripts into audio without studio recording, so a changed price or a new holiday schedule needs an edit instead of another recording session.",
+    systemsContext: "TTS powers screen readers, IVR menus, voice bots and AI voice agents, where it speaks the reply that speech processing and natural language processing have worked out, and latency matters there because a caller notices any gap between finishing a question and hearing the answer.",
   },
   {
     title: "Three-Way Match",
@@ -4754,10 +4756,10 @@ export const GLOSSARY_TERMS: readonly GlossaryTerm[] = [
     definitions: [
       {
         partOfSpeech: "noun",
-        text: "Zero-shot learning is a model's ability to perform a task or recognize a category for which it received no labeled training examples, relying instead on general knowledge from pretraining and a description of the task. In large language models, zero-shot prompting means giving only an instruction, such as classify this email as a complaint or a question, with no worked examples.",
+        text: "Zero-shot learning is a model's ability to perform a task or recognize a category for which it received no labeled training examples, relying instead on general knowledge from pretraining and a description of the task. In large language models, zero-shot prompting means giving only an instruction, such as to sort an email as a complaint or a question, with no worked examples for the model to imitate.",
       },
     ],
-    whyItMatters: "A business can test sorting, tagging or summarizing documents with an off-the-shelf model before collecting and labeling any training data, then measure accuracy before relying on the output.",
-    systemsContext: "Zero-shot sits at one end of a range that runs through one-shot and few-shot prompting to fine-tuning, and adding a few examples to the prompt is the usual next step when zero-shot accuracy falls short.",
+    whyItMatters: "A business can test sorting, tagging or summarizing documents with an off-the-shelf model before it collects or labels any data of its own, then measure accuracy on a sample it has checked by hand before relying on the output.",
+    systemsContext: "Zero-shot sits at one end of a range that runs through one-shot and few-shot prompting to fine-tuning on training data, so adding a few examples through prompt engineering is the usual next step when accuracy falls short, and tasks such as named entity recognition, language detection and sentiment analysis are common first uses.",
   },
 ];

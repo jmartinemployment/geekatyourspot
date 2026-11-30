@@ -1,3 +1,4 @@
+import { GlossaryLink } from "@/components/glossary/glossary-link";
 
 export default function ImplementingSection() {
   const body = (
@@ -32,8 +33,7 @@ export default function ImplementingSection() {
         inquiry needs a human touch, a teammate can step in at any time, and the AI will hand control back
         when asked.</p>
       <p className="text-base text-white shadow-text pt-3">
-        The&nbsp;CRM&nbsp;component is included from the start. Unlike
-        legacy systems where you need to bolt on a&nbsp;CRM&nbsp;or
+        The&nbsp;CRM&nbsp;component is included from the start. Unlike <GlossaryLink slug="legacy-systems">legacy systems</GlossaryLink> where you need to bolt on a&nbsp;CRM&nbsp;or
         pay for extra seats, My AI Front Desk builds
         your&nbsp;CRM&nbsp;as conversations happen. Every call, text,
         email, and chat is transcribed, summarized, and saved to the right contact record. No more manual data

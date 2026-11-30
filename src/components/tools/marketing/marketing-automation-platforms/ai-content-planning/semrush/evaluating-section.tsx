@@ -1,3 +1,4 @@
+import { GlossaryLink } from "@/components/glossary/glossary-link";
 export default function EvaluatingSection() {
   const body = (
     <>
@@ -41,7 +42,7 @@ export default function EvaluatingSection() {
       </ul>
       <p className="text-base text-white shadow-text pt-3">
         Semrush is not a fit for every business. If your marketing is highly custom, needs deep code-level
-        integrations, or depends on a stack of legacy systems, you may find the platform’s configuration model
+        integrations, or depends on a stack of <GlossaryLink slug="legacy-systems" className="text-[#0B162A] hover:underline">legacy systems</GlossaryLink>, you may find the platform’s configuration model
         limiting. There is no open SDK for custom scripting, extensions are added through the App Center, not
         built from scratch. For most small businesses, this is a strength: it keeps the platform simple,
         stable, and predictable in cost.</p>

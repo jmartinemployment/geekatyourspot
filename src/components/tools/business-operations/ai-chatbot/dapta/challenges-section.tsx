@@ -1,3 +1,4 @@
+import { GlossaryLink } from "@/components/glossary/glossary-link";
 
 export default function ChallengesSection() {
   const body = (
@@ -22,7 +23,7 @@ export default function ChallengesSection() {
         answers, especially for urgent work, are left waiting. Meanwhile, web chat requests can sit for hours
         in a browser tab or an app no one is watching. WhatsApp messages may be checked by one staffer,
         Facebook DMs by another. There is no single view, so the same customer might get three different
-        answers depending on who is available. This is not just a customer service issue. It is a direct hit
+        answers depending on who is available. This is not just a <GlossaryLink slug="customer-service">customer service</GlossaryLink> issue. It is a direct hit
         to conversion rates and reputation.</p>
       <p className="text-base text-white shadow-text pt-3">
         Manual appointment booking is another pain point. Prospects who want to book a service or meeting are

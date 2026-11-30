@@ -10,7 +10,7 @@ export default function StatusQuoSection() {
       <p className="text-base text-white shadow-text pt-3">
         Start with the hours: segmenting lists by hand, writing custom emails for each contact, and tracking who
         replied and who did not is a slow, repetitive job. For a team of two or three, this can easily absorb hours
-        every week, time that cannot be spent on sales, fulfillment, or customer service. When staff are busy
+        every week, time that cannot be spent on sales, fulfillment, or <GlossaryLink slug="customer-service" className="text-[#0B162A] hover:underline">customer service</GlossaryLink>. When staff are busy
         juggling calls, invoices, and in-person work, email follow-up slips to the bottom of the priority list.
         Missed follow-ups mean leads go cold, appointments are lost, and potential buyers never hear back.</p>
       <p className="text-base text-white shadow-text pt-3">

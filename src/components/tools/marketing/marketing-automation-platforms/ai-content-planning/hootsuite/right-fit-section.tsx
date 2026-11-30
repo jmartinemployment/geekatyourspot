@@ -1,3 +1,4 @@
+import { GlossaryLink } from "@/components/glossary/glossary-link";
 import Link from "next/link";
 export default function RightFitSection() {
   const body = (idSuffix = "") => (
@@ -26,8 +27,7 @@ export default function RightFitSection() {
       <p className="text-base text-white shadow-text pt-3">
         Where Hootsuite is not the right fit is for organizations that need advanced collaboration features,
         deep customer care routing, or productivity reporting at the team level. If your marketing operation
-        is already running with multiple layers of review, heavy reporting requirements, or specialized
-        customer service queues, you may need to look at Hootsuite’s Advanced or Enterprise plans, or even a
+        is already running with multiple layers of review, heavy reporting requirements, or specialized <GlossaryLink slug="customer-service">customer service</GlossaryLink> queues, you may need to look at Hootsuite’s Advanced or Enterprise plans, or even a
         different platform entirely. Hootsuite Professional, for example, is not built for organizations with
         complex, multi-step collaboration needs or those that require detailed productivity analytics for
         large teams.</p>

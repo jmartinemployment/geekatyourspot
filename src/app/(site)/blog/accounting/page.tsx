@@ -175,17 +175,17 @@ export default async function Page() {
                 </p>
                 <ul className="list-disc list-outside pl-5 space-y-2 text-base font-normal text-white shadow-text pt-4">
                   <li>
-                    <Link href="/blog/accounting/how-ai-is-revolutionizing-tax-compliance-what-you-need-to-know" className="text-[#C83803] font-bold hover:underline">
+                    <Link href="/blog/accounting/how-ai-is-revolutionizing-tax-compliance-what-you-need-to-know" className="text-[#0B162A] font-bold hover:underline">
                       AI Tax Compliance, What to Know
                     </Link>
                   </li>
                   <li>
-                    <Link href="/blog/accounting/tax-compliance-regulations/payroll-tax-worker-misclassification-what-miami-must-know-before-choosing-compliance-solutions" className="text-[#C83803] font-bold hover:underline">
+                    <Link href="/blog/accounting/tax-compliance-regulations/payroll-tax-worker-misclassification-what-miami-must-know-before-choosing-compliance-solutions" className="text-[#0B162A] font-bold hover:underline">
                       Misclassified Workers &amp; Payroll Tax
                     </Link>
                   </li>
                   <li>
-                    <Link href="/blog/accounting/tax-compliance-regulations/multi-state-sales-tax-nexus-what-south-florida-need-to-know-and-fix-before-expanding" className="text-[#C83803] font-bold hover:underline">
+                    <Link href="/blog/accounting/tax-compliance-regulations/multi-state-sales-tax-nexus-what-south-florida-need-to-know-and-fix-before-expanding" className="text-[#0B162A] font-bold hover:underline">
                       Sales Tax Nexus Before You Expand
                     </Link>
                   </li>

@@ -1,3 +1,4 @@
+import { GlossaryLink } from "@/components/glossary/glossary-link";
 export default function PhaseFourSection() {
   const body = (
     <>
@@ -6,7 +7,7 @@ export default function PhaseFourSection() {
       </h3>
       <p className="text-base text-white shadow-text pt-3">
         This phase is a staged rollout. The automated system runs on an <strong>isolated test group</strong> in
-        parallel with your existing process. Every output is reconciled against the legacy system through
+        parallel with your existing process. Every output is reconciled against the <GlossaryLink slug="legacy-systems" className="text-[#0B162A] hover:underline">legacy system</GlossaryLink> through
         a <strong>dual system verification pipeline</strong> before anyone approves the cutover.</p>
       <h3 className="text-white pt-2 text-[5vw] sm:text-3xl lg:text-3xl leading-[0.95] font-black font-[var(--font-sora)] shadow-text">
         The Fear It Answers

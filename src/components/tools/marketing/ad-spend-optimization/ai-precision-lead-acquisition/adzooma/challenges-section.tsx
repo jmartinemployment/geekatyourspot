@@ -1,3 +1,4 @@
+import { GlossaryLink } from "@/components/glossary/glossary-link";
 export default function ChallengesSection() {
   const body = () => (
     <>
@@ -35,8 +36,7 @@ export default function ChallengesSection() {
         what should be a growth engine into a source of frustration and lost opportunity.</p>
       <p className="text-base text-white shadow-text pt-3">
         The manual approach also locks you into a cycle of reactive work. Every time you spot a problem, you have to log
-        into each platform, hunt for the issue, and make the fix by hand. This eats up time that could go to sales,
-        customer service, or strategy. For a small business, every hour spent on admin is an hour not spent growing the
+        into each platform, hunt for the issue, and make the fix by hand. This eats up time that could go to sales, <GlossaryLink slug="customer-service">customer service</GlossaryLink>, or strategy. For a small business, every hour spent on admin is an hour not spent growing the
         business.</p>
       <p className="text-base text-white shadow-text pt-3">
         The final price is measured in lost growth. Without automation and a unified view, you cannot see which ads are

@@ -1,3 +1,4 @@
+import { GlossaryLink } from "@/components/glossary/glossary-link";
 
 export default function StatusQuoSection() {
   const body = (
@@ -13,8 +14,7 @@ export default function StatusQuoSection() {
         Start with time. Even a lean, two-person finance team can spend five to ten hours a month tracking sales
         by state, checking thresholds, and preparing filings. That figure explodes when sales channels multiply.
         Add one new marketplace or a second payment processor, and suddenly the manual reconciliation process
-        can take an entire day or more. That is a full workday spent on compliance, not on sales, product, or
-        customer service. For a business that wants to scale, these hours are pure overhead.</p>
+        can take an entire day or more. That is a full workday spent on compliance, not on sales, product, or <GlossaryLink slug="customer-service" className="text-[#0B162A] hover:underline">customer service</GlossaryLink>. For a business that wants to scale, these hours are pure overhead.</p>
       <p className="text-base text-white shadow-text pt-3">
         But time is only the surface. Errors are where the real costs show up. Missing a transaction count
         threshold in a state means you do not register when you should. By the time the mistake is caught, the

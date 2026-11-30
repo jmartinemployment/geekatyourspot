@@ -16,8 +16,7 @@ export default function OverviewSection() {
         Consider the case of a local business owner who spends hours each week deciphering state tax laws, only
         to discover that a single misstep has led to costly penalties. The owner’s anxiety grows with each new
         state that requires registration, filing, and remittance. This situation isn’t sustainable, and the
-        constant worry about compliance failures can stifle a business’s ability to focus on growth and customer
-        service. This is where many businesses find themselves stuck, caught in a cycle of reactive measures and
+        constant worry about compliance failures can stifle a business’s ability to focus on growth and <GlossaryLink slug="customer-service">customer service</GlossaryLink>. This is where many businesses find themselves stuck, caught in a cycle of reactive measures and
         mounting stress.</p>
       <p className="text-base text-white shadow-text pt-3">
         The solution lies in leveraging AI-powered managed services like Zamp. By integrating advanced

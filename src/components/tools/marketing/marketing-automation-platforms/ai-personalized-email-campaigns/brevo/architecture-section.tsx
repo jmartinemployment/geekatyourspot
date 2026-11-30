@@ -54,7 +54,7 @@ export default function ArchitectureSection() {
       <p className="text-base text-white shadow-text pt-3">
         Security and privacy are addressed at every layer. Brevo’s client portal supports secure document uploads
         and proper management of sensitive files. Every request, document, and message is logged against the client
-        record, so you have a full audit trail for compliance and customer service. The platform supports multiple
+        record, so you have a full audit trail for compliance and <GlossaryLink slug="customer-service" className="text-[#0B162A] hover:underline">customer service</GlossaryLink>. The platform supports multiple
         user roles and permissions, so teams can collaborate without risking data leaks or unauthorized access.</p>
       <p className="text-base text-white shadow-text pt-3">
         Brevo’s architecture is designed for growth. The system can handle large volumes of contacts, emails, and

@@ -25,14 +25,14 @@ export default function TransformsSection() {
         through.</p>
       <p className="text-base text-white shadow-text pt-3">
         Budget management becomes proactive instead of reactive. Bir&rsquo;s rules do not just pause ads, they adjust
-        budgets up or down based on real-time performance. If a campaign is hitting its <GlossaryLink slug="cost-per-acquisition">cost-per-acquisition</GlossaryLink>
+        budgets up or down based on real-time performance. If a campaign is hitting its <GlossaryLink slug="cost-per-acquisition" className="text-[#0B162A] hover:underline">cost-per-acquisition</GlossaryLink>
         target, Bir can boost the budget by a set percentage, as often as every twelve hours, ensuring you capitalize on
         winning ads while they are hot. If performance dips or costs spike, budgets are cut automatically, protecting
         your bottom line without manual intervention. This approach avoids the instability of big, sudden changes that
         push campaigns into learning phases; instead, Bir makes micro-adjustments that keep everything running
         smoothly.</p>
       <p className="text-base text-white shadow-text pt-3">
-        <GlossaryLink slug="ad-fatigue">Creative fatigue</GlossaryLink> and ad rotation are handled without extra effort
+        <GlossaryLink slug="ad-fatigue" className="text-[#0B162A] hover:underline">Creative fatigue</GlossaryLink> and ad rotation are handled without extra effort
         from your team. Bir&rsquo;s automation rules compare short-term performance signals against longer baselines,
         spotting when an ad is starting to lose its edge. Declining assets are rotated out before they drag down
         results. For teams that run frequent creative tests, Bir can instantly increase budgets for ads that show strong
@@ -51,7 +51,7 @@ export default function TransformsSection() {
         can filter, rank, and apply conditions using custom metrics and even external data, so your automation is as
         precise as your business needs.</p>
       <p className="text-base text-white shadow-text pt-3">
-        Bir&rsquo;s approach to <GlossaryLink slug="predictive-analytics">predictive analytics</GlossaryLink> for
+        Bir&rsquo;s approach to <GlossaryLink slug="predictive-analytics" className="text-[#0B162A] hover:underline">predictive analytics</GlossaryLink> for
         advertising goes beyond standard reporting. You can build custom metrics, set exact performance windows, and
         track trends over time with visual tools. The platform&rsquo;s AI can audit your current setup, highlight rules
         that are not firing, and find opportunities to prevent wasted spend. This gives you the confidence that your
@@ -59,11 +59,11 @@ export default function TransformsSection() {
         triggers.</p>
       <p className="text-base text-white shadow-text pt-3">
         The results are clear in the time and effort saved. Cocosolis, a beauty brand managing over twenty ad accounts,
-        saved up to 102 hours of manual work each month after switching to Bir (<a id={`tools-marketing-ai-precision-lead-acquisition-bir-transforms-source-cocosolis${idSuffix}`} href="https://bir.ch/case-studies/cocosolis" target="_blank" rel="noopener noreferrer" className="text-[#C83803] hover:underline">Bir</a>,
+        saved up to 102 hours of manual work each month after switching to Bir (<a id={`tools-marketing-ai-precision-lead-acquisition-bir-transforms-source-cocosolis${idSuffix}`} href="https://bir.ch/case-studies/cocosolis" target="_blank" rel="noopener noreferrer" className="text-[#0B162A] hover:underline">Bir</a>,
         as of Oct 25, 2026). Webtopia scaled ad spend from $1,000 a day to $30,000 a day by using structured automation
-        to adjust budgets and pause underperformers without manual checks (<a id={`tools-marketing-ai-precision-lead-acquisition-bir-transforms-source-webtopia${idSuffix}`} href="https://bir.ch/case-studies/webtopia" target="_blank" rel="noopener noreferrer" className="text-[#C83803] hover:underline">Bir</a>,
+        to adjust budgets and pause underperformers without manual checks (<a id={`tools-marketing-ai-precision-lead-acquisition-bir-transforms-source-webtopia${idSuffix}`} href="https://bir.ch/case-studies/webtopia" target="_blank" rel="noopener noreferrer" className="text-[#0B162A] hover:underline">Bir</a>,
         as of Oct 25, 2026). Loop Earplugs saw campaign scaling speed up by 200 percent, with budgets and bids adjusted
-        in real time to match performance (<a id={`tools-marketing-ai-precision-lead-acquisition-bir-transforms-source-loop-earplugs${idSuffix}`} href="https://bir.ch/case-studies/loop-earplugs" target="_blank" rel="noopener noreferrer" className="text-[#C83803] hover:underline">Bir</a>,
+        in real time to match performance (<a id={`tools-marketing-ai-precision-lead-acquisition-bir-transforms-source-loop-earplugs${idSuffix}`} href="https://bir.ch/case-studies/loop-earplugs" target="_blank" rel="noopener noreferrer" className="text-[#0B162A] hover:underline">Bir</a>,
         as of Oct 25, 2026).</p>
       <blockquote cite="https://bir.ch/case-studies/webtopia" className="mt-3 border-l-4 border-white/60 pl-4 italic text-base text-white shadow-text">
         Birch is a safety net that runs in the background ensuring nothing goes wrong with your account at any time of

@@ -48,7 +48,7 @@ export default function BenefitsSection() {
         effectiveness.</p>
       <h4 id={`automated-customer-support${idSuffix}`} className="text-white pt-2 text-[4vw] sm:text-2xl lg:text-2xl leading-[0.95] font-black font-[var(--font-sora)] shadow-text">Automated Customer Support</h4>
       <p className="pt-3 text-base font-normal text-white shadow-text">AI-driven chatbots and virtual assistants provide 24/7 customer support, addressing queries instantly. This
-        automation reduces the need for extensive customer service teams and allows businesses to provide continuous support
+        automation reduces the need for extensive <GlossaryLink slug="customer-service" className="text-[#0B162A] hover:underline">customer service</GlossaryLink> teams and allows businesses to provide continuous support
         without additional costs.</p>
       <p className="pt-3 text-base font-normal text-white shadow-text">Geek @ Your Spot LLC helps small businesses integrate chatbot solutions that handle routine inquiries, freeing human
         agents to focus on complex issues. This not only improves response times but also enhances customer satisfaction.

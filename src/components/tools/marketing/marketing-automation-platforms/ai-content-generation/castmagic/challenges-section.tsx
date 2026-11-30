@@ -1,3 +1,4 @@
+import { GlossaryLink } from "@/components/glossary/glossary-link";
 export default function ChallengesSection() {
   const body = (
     <>
@@ -14,7 +15,7 @@ export default function ChallengesSection() {
         The first place this breaks down is the blank page. Every week, small teams waste hours staring at
         empty documents, trying to turn a few notes or a half-remembered conversation into a full blog post,
         social caption, or email campaign. This is not just a creative block, it is a workflow bottleneck that
-        steals time from billing, customer service, and everything else that actually moves the business
+        steals time from billing, <GlossaryLink slug="customer-service">customer service</GlossaryLink>, and everything else that actually moves the business
         forward. When the pressure is on, content creation gets pushed to the end of the list, and the website
         or social profiles start to look abandoned. This is not just a missed marketing opportunity; it is a
         signal to potential clients that the business is standing still.</p>

@@ -31,7 +31,7 @@ export default function ConfiguringSection() {
       <p className="text-base text-white shadow-text pt-3">
         Reporting and performance tracking are also set up during configuration. Plai&rsquo;s dashboards show live
         performance across all your channels, with metrics tailored to what your team needs to see, cost per lead,
-        conversion rate, <GlossaryLink slug="return-on-ad-spend">ROAS</GlossaryLink>, or whatever drives your business.
+        conversion rate, <GlossaryLink slug="return-on-ad-spend" className="text-[#0B162A] hover:underline">ROAS</GlossaryLink>, or whatever drives your business.
         Geek @ Your Spot ensures your reporting lines up with your sales data, so you can finally see which ads are
         actually bringing in customers and which are just burning budget.</p>
       <p className="text-base text-white shadow-text pt-3">

@@ -1,3 +1,4 @@
+import { GlossaryLink } from "@/components/glossary/glossary-link";
 import Link from "next/link";
 export default function RightFitSection() {
   const body = (idSuffix = "") => (
@@ -46,7 +47,7 @@ export default function RightFitSection() {
         when&nbsp;<a href="#consultationAppointment2xl" id={`tools-marketing-ai-chatbot-tidio-right-fit-booking-your-free-consultation${idSuffix}`} className="text-[#C83803] hover:underline">booking
         your free consultation</a>.</p>
       <ul className="list-disc list-outside pl-3 space-y-2 text-base font-normal text-white shadow-text pt-3">
-        <li>How many inquiries, customer service requests and routine questions do you get a week?</li>
+        <li>How many inquiries, <GlossaryLink slug="customer-service">customer service</GlossaryLink> requests and routine questions do you get a week?</li>
         <li>Would you want to be able to answer routine questions? How do you route callers, inquiries and customer service requests today?</li>
         <li>Do you use any software tools to track routine questions, inquiries or customer service requests?</li>
       </ul>

@@ -1,10 +1,11 @@
+import { GlossaryLink } from "@/components/glossary/glossary-link";
 export default function ChallengesSection() {
   const body = (
     <>
       <p className="text-base text-white shadow-text pt-3">
         For small businesses in Miami-Dade, Broward, and West Palm Beach, manual content creation is a time
         sink that drains resources and stalls growth. The typical owner or office manager wears many hats,
-        operations, sales, customer service, and content creation is just one more task that never gets enough
+        operations, sales, <GlossaryLink slug="customer-service">customer service</GlossaryLink>, and content creation is just one more task that never gets enough
         attention. Staring at a blank page, trying to come up with a social update or a blog post, turns into
         hours lost. That is not just frustrating; it is expensive. Those are hours that could go to billing,
         client meetings, or closing new business.</p>

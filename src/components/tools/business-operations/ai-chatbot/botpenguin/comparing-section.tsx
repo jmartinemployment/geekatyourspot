@@ -1,3 +1,4 @@
+import { GlossaryLink } from "@/components/glossary/glossary-link";
 import Link from "next/link";
 
 export default function ComparingSection() {
@@ -5,7 +6,7 @@ export default function ComparingSection() {
     <>
       <p className="text-base text-white shadow-text pt-3">
         Most small businesses in South Florida start their search for an AI chatbot with a short
-        list: the big-name tools promising to unify every chat channel, the free live chat widgets, and the
+        list: the big-name tools promising to unify every chat channel, the <GlossaryLink slug="free-web-chat" className="text-[#0B162A] hover:underline">free live chat</GlossaryLink> widgets, and the
         platforms built for a single messaging app. BotPenguin sits in the middle of that landscape, but what
         sets it apart is not just the list of channels or the price. The difference is in how it handles the
         messy reality of real conversations across WhatsApp, Instagram, Facebook Messenger, Telegram, SMS, and

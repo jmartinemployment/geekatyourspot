@@ -1,3 +1,4 @@
+import { GlossaryLink } from "@/components/glossary/glossary-link";
 import { GUSTO_AFFILIATE_URL } from "@/components/tools/accounting/tax-compliance-regulations/ai-payroll-tax/gusto/affiliate-link";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import {
@@ -64,7 +65,7 @@ export default function EvaluatingSection() {
         may need to look at more customizable, enterprise-grade solutions.</p>
       <p className="text-base text-white shadow-text pt-3">
         Another consideration is support. Gusto’s support is designed for small business owners, not just
-        accountants. You get access to customer service and a knowledge base, but if you want hands-on, local
+        accountants. You get access to <GlossaryLink slug="customer-service" className="text-[#0B162A] hover:underline">customer service</GlossaryLink> and a knowledge base, but if you want hands-on, local
         expertise, especially for South Florida’s seasonal workforce, working with Geek @ Your Spot LLC as your implementer means you get the configuration and data mapping right from the start.
         They make sure your Gusto setup fits your real payroll cycles and tax requirements, which is not
         something the platform’s generic onboarding covers.</p>

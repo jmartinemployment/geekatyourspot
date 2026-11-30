@@ -18,7 +18,7 @@ export default function TransformsSection() {
         Cometly&rsquo;s server-side tracking fills the gaps left by browser pixels. It captures conversions that ad
         blockers and privacy settings would miss, including phone calls, form completions, and offline sales. This means
         you see 15&ndash;30% more conversions than browser-only tracking, so your data reflects reality, not just what
-        the platforms can see (<a id={`tools-marketing-ai-precision-lead-acquisition-cometly-transforms-source-cometly-com${idSuffix}`} href="https://www.cometly.com/post/conversion-data-not-matching-reality" target="_blank" rel="noopener noreferrer" className="text-[#C83803] hover:underline">Cometly</a>,
+        the platforms can see (<a id={`tools-marketing-ai-precision-lead-acquisition-cometly-transforms-source-cometly-com${idSuffix}`} href="https://www.cometly.com/post/conversion-data-not-matching-reality" target="_blank" rel="noopener noreferrer" className="text-[#0B162A] hover:underline">Cometly</a>,
         as of Oct 29, 2026). The algorithms behind your ad platforms also get better data, because Cometly sends
         verified, enriched conversion events straight to Meta and Google through their APIs. This helps the platforms
         optimize for real customers, not just clicks or form fills.</p>
@@ -33,10 +33,10 @@ export default function TransformsSection() {
         Creative analytics in Cometly separate financial conversions from vanity clicks. You see which images, videos,
         and copy variations drive real sales, not just engagement. This lets you test new creative efficiently, cut
         losers fast, and double down on what works. Alerts for significant metric changes mean you catch problems before
-        they snowball. The result is fewer errors, less wasted spend, and a clearer path to higher <GlossaryLink slug="return-on-ad-spend">return
+        they snowball. The result is fewer errors, less wasted spend, and a clearer path to higher <GlossaryLink slug="return-on-ad-spend" className="text-[#0B162A] hover:underline">return
         on ad spend</GlossaryLink>.</p>
       <p className="text-base text-white shadow-text pt-3">
-        Cometly also tracks <GlossaryLink slug="customer-lifetime-value">client lifetime value</GlossaryLink> by
+        Cometly also tracks <GlossaryLink slug="customer-lifetime-value" className="text-[#0B162A] hover:underline">client lifetime value</GlossaryLink> by
         acquisition source. Instead of optimizing for the lowest cost per lead, you see which channels bring in
         customers who stay longer and spend more. This lets you shift budget toward high-value sources and away from
         channels that only bring in one-time buyers. Over time, your marketing spend becomes more efficient, and your

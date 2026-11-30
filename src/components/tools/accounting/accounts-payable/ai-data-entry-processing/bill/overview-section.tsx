@@ -20,7 +20,7 @@ export default function OverviewSection() {
       <p className="text-base text-white shadow-text pt-3">
         For businesses like Bill&#39;s, this transformation isn&#39;t just about saving time; it&#39;s about
         paving the way for a more efficient and profitable future. Imagine reallocating those wasted hours
-        into strategic planning or customer service improvements. The benefits are clear: reduced costs,
+        into strategic planning or <GlossaryLink slug="customer-service">customer service</GlossaryLink> improvements. The benefits are clear: reduced costs,
         improved accuracy, and a more dynamic business environment. As small and medium-sized businesses look
         to implement AI, the question isn&#39;t whether they can afford to automate, but whether they can
         afford not to.</p>

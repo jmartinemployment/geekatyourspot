@@ -41,7 +41,7 @@ export default function ArchitectureSection() {
         supports&nbsp;<GlossaryLink slug="api" className="text-[#0B162A] hover:underline">API</GlossaryLink>&nbsp;access,
         TaxValet connects directly to pull transactions. If not, their team works with you to download and
         format data for import, so no sales are left out of the compliance process. This flexibility is
-        important for businesses with a mix of modern and legacy systems, or those that add new channels as they
+        important for businesses with a mix of modern and <GlossaryLink slug="legacy-systems" className="text-[#0B162A] hover:underline">legacy systems</GlossaryLink>, or those that add new channels as they
         grow.</p>
       <p className="text-base text-white shadow-text pt-3">
         TaxValet’s architecture is also designed for ongoing monitoring. As state laws change or as your sales

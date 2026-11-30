@@ -1,3 +1,4 @@
+import { GlossaryLink } from "@/components/glossary/glossary-link";
 
 export default function EvaluatingSection() {
   const body = (
@@ -30,8 +31,7 @@ export default function EvaluatingSection() {
         provide training to ensure your team is comfortable using the tool.</p>
       <p className="text-base text-white shadow-text pt-3">
         In conclusion, evaluating TaxCloud involves assessing its fit for your business&#39;s specific tax
-        compliance needs and understanding its pricing model. With its scalable features and supportive customer
-        service, TaxCloud offers a compelling solution for businesses looking to simplify their tax compliance
+        compliance needs and understanding its pricing model. With its scalable features and supportive <GlossaryLink slug="customer-service" className="text-[#0B162A] hover:underline">customer service</GlossaryLink>, TaxCloud offers a compelling solution for businesses looking to simplify their tax compliance
         processes. Geek @ Your Spot LLC&#39;s implementation services further enhance the platform&#39;s value,
         ensuring a smooth transition and effective use of the tool.</p>
     </>

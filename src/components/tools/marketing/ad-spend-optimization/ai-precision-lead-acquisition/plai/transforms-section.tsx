@@ -10,7 +10,7 @@ export default function TransformsSection() {
         thing most teams notice is hours returned to their week, reporting, budget checks and performance reviews all
         happen inside Plai, with no need to stitch together spreadsheets or chase down missing data.</p>
       <p className="text-base text-white shadow-text pt-3">
-        Plai automates tasks that would otherwise take a dedicated analyst. It sets up <GlossaryLink slug="conversion-tracking">conversion
+        Plai automates tasks that would otherwise take a dedicated analyst. It sets up <GlossaryLink slug="conversion-tracking" className="text-[#0B162A] hover:underline">conversion
         tracking</GlossaryLink> across platforms so you do not have to worry about missing pixels or broken analytics. If
         you have struggled to see which campaigns actually drive sales, Plai solves that by pulling performance data
         together and translating complex metrics into simple, actionable insights. You do not need to know what ROAS

@@ -1,3 +1,4 @@
+import { GlossaryLink } from "@/components/glossary/glossary-link";
 export default function ChallengesSection() {
   const body = (
     <>
@@ -5,7 +6,7 @@ export default function ChallengesSection() {
         For small businesses in Miami-Dade, Broward, and West Palm Beach, the price of manual content creation
         is not just measured in lost time. It is the cost of missed growth. When an owner or office manager
         juggles marketing with everything else, the &quot;blank page&quot; problem eats away at productive
-        hours. That time should go to billing, customer service, or operations. Instead, it vanishes into
+        hours. That time should go to billing, <GlossaryLink slug="customer-service">customer service</GlossaryLink>, or operations. Instead, it vanishes into
         half-finished blog drafts and social posts that never go live. The result is more than a slow week. It
         is a pattern that keeps the business stuck behind bigger competitors, those with teams or agencies who
         never stop publishing.</p>

@@ -61,7 +61,7 @@ export default function ChallengesSection() {
         its own to fix it.</p>
       <p className="text-base text-white shadow-text pt-3">
         The opportunity cost is real. Every hour spent on compliance is an hour not spent on sales, product
-        development, or customer service. The risk of missing a filing, misclassifying a product, or ignoring a
+        development, or <GlossaryLink slug="customer-service">customer service</GlossaryLink>. The risk of missing a filing, misclassifying a product, or ignoring a
         notice is not theoretical. It is a constant, low-level threat that can turn into a major crisis with one
         letter or audit. For small businesses, the cost of trying to manage multi-state sales tax by hand is
         measured in lost time, increased risk, and stunted growth. This is where Zamp breaks the cycle, by

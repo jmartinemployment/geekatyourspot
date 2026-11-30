@@ -1,3 +1,4 @@
+import { GlossaryLink } from "@/components/glossary/glossary-link";
 export default function RolesSection() {
   const body = (
     <>
@@ -15,7 +16,7 @@ export default function RolesSection() {
         allowing team members to focus on resolving disputes and managing high-risk accounts. This shift enhances
         their role from mere transaction processors to strategic partners in financial management.</p>
       <p className="text-base text-white shadow-text pt-3">
-        Customer service teams also experience changes. Automation tools like Versapay enable seamless communication
+        <GlossaryLink slug="customer-service" className="text-[#0B162A] hover:underline">Customer service</GlossaryLink> teams also experience changes. Automation tools like Versapay enable seamless communication
         with clients through integrated payment portals. This allows customer service representatives to spend less
         time fielding payment inquiries and more time enhancing customer relationships. The ability to offer
         multiple payment options and self-service portals improves the customer experience and reduces friction in

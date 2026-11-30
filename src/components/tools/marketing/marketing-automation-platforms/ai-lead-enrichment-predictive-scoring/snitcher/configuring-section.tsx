@@ -44,7 +44,7 @@ export default function ConfiguringSection() {
         Snitcher’s configuration is not a one-time event. As your business grows or your sales priorities
         shift, the rules and automations can be adjusted, without a new contract or a technical overhaul. Geek @ Your Spot LLC stays involved to review performance, refine filters, and update scoring logic based on
         what is actually driving conversions in your pipeline. If you want to bring in your
-        own&nbsp;<GlossaryLink slug="intent-data" className="text-[#0B162A] hover:underline">intent data</GlossaryLink>&nbsp;or custom attributes,
+        own&nbsp;<GlossaryLink slug="intent-data" className="text-[#0B162A] hover:underline">intent data</GlossaryLink>&nbsp;or <GlossaryLink slug="custom-attributes" className="text-[#0B162A] hover:underline">custom attributes</GlossaryLink>,
         Snitcher supports it. You can sharpen the score by layering in external signals, ensuring your team
         always sees the hottest leads first.</p>
       <p className="text-base text-white shadow-text pt-3">

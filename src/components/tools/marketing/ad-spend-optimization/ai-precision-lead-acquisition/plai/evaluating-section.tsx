@@ -13,7 +13,7 @@ export default function EvaluatingSection() {
         separate dashboards, and you are losing track of which ad is driving results, Plai&rsquo;s unified dashboard and
         automation logic are a strong match. The platform is designed to be accessible for non-technical owners, no
         code, no custom scripting, just configuration of rules and templates. If you need deep customization, or have a
-        complex stack of legacy systems to integrate, Plai&rsquo;s lack of an open API may be a limitation. But for most
+        complex stack of <GlossaryLink slug="legacy-systems" className="text-[#0B162A] hover:underline">legacy systems</GlossaryLink> to integrate, Plai&rsquo;s lack of an open API may be a limitation. But for most
         small teams, its out-of-the-box integrations and workspace structure will handle the majority of use cases.</p>
       <p className="text-base text-white shadow-text pt-3">
         The learning curve with Plai is low. Campaigns are set up using templates, audience packs are prebuilt, and

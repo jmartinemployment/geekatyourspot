@@ -1,3 +1,4 @@
+import { GlossaryLink } from "@/components/glossary/glossary-link";
 export default function TransformsSection() {
   const body = (
     <>
@@ -27,8 +28,7 @@ export default function TransformsSection() {
         Ramp&#39;s Accounting Agent automatically codes transactions the moment they post, moving in-policy
         spend through a zero-touch lane. This feature ensures that only exceptions are surfaced for review,
         allowing your team to maintain control over financial decisions without being bogged down by routine
-        tasks. By automating transaction coding, Ramp handles 3.5 times more transactions automatically than
-        legacy systems, significantly reducing the workload on your team.</p>
+        tasks. By automating transaction coding, Ramp handles 3.5 times more transactions automatically than <GlossaryLink slug="legacy-systems" className="text-[#0B162A] hover:underline">legacy systems</GlossaryLink>, significantly reducing the workload on your team.</p>
     </>
   );
 

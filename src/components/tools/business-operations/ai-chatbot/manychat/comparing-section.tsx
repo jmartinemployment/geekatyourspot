@@ -13,7 +13,7 @@ export default function ComparingSection() {
       <p className="text-base text-white shadow-text pt-3">
         Most alternatives in this space fall into two camps. First, there are chatbots built for website
         support. These tools focus on answering questions on your site, routing tickets, or deflecting support
-        requests. They may offer integrations with email or SMS, but their DNA is customer service, not
+        requests. They may offer integrations with email or SMS, but their DNA is <GlossaryLink slug="customer-service" className="text-[#0B162A] hover:underline">customer service</GlossaryLink>, not
         marketing or lead capture. For a small business whose customers reach out on Instagram, WhatsApp, or
         Facebook Messenger, these tools miss the mark. They treat each channel as a separate workflow,
         sometimes with bolt-on connectors, but they do not keep the conversation or context connected when a

@@ -35,7 +35,7 @@ export default function ConfiguringSection() {
         overload.</p>
       <p className="text-base text-white shadow-text pt-3">
         Creative optimization is another layer of logic. Triplewhale&rsquo;s Moby Agents analyze hundreds of ad
-        variations, rating each by real financial outcomes, conversion value, click-through rate, and <GlossaryLink slug="return-on-ad-spend">return
+        variations, rating each by real financial outcomes, conversion value, click-through rate, and <GlossaryLink slug="return-on-ad-spend" className="text-[#0B162A] hover:underline">return
         on ad spend</GlossaryLink> (ROAS). The platform doesn&rsquo;t just show you which creative is popular; it tells
         you which one drives sales or leads. This is a major shift from platforms that only report surface-level
         engagement. With the Creative Cockpit, you can audit every creative asset, spot fatigue early, and generate new

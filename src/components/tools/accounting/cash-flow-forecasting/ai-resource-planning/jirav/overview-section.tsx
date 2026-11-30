@@ -16,7 +16,7 @@ export default function OverviewSection() {
         This disconnect is more than a bookkeeping nuisance. It blocks every forward-looking decision: when to
         hire, whether to invest, how to manage a seasonal lull. Instead of seeing your runway, you get old data
         that misses what matters now. Even the best team cannot deliver reliable plans if they are stuck
-        reformatting and reconciling information from legacy systems and manual processes. For small businesses,
+        reformatting and reconciling information from <GlossaryLink slug="legacy-systems">legacy systems</GlossaryLink> and manual processes. For small businesses,
         these delays and errors cost real money. Hundreds of billable hours can vanish just mapping your messy
         records into the structure an&nbsp;<GlossaryLink slug="erp">ERP</GlossaryLink>&nbsp;system needs, often
         before you see any benefit from the software itself.</p>

@@ -20,7 +20,7 @@ export default function ChallengesSection() {
         answer chats at different times, the information is inconsistent. One person might offer a price or
         answer a question one way, another gives a different answer. This confusion kills trust and makes the
         business look unprofessional. Worse, when a lead is finally ready to buy, their details might be stuck
-        in a DM or lost in a chat log that no one checked. Sales teams end up chasing cold leads instead of
+        in a DM or lost in a <GlossaryLink slug="chat-logs">chat log</GlossaryLink> that no one checked. Sales teams end up chasing cold leads instead of
         focusing on the ones that are ready now.</p>
       <p className="text-base text-white shadow-text pt-3">
         The cost is not just in missed opportunities. It is also in wasted staff hours. Copying names,

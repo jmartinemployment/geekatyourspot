@@ -35,7 +35,7 @@ export default function TransformsSection() {
         where your money is going, and move budget to the ads and channels that are driving real results.</p>
       <p className="text-base text-white shadow-text pt-3">
         The platform also scans for hidden issues that drain budgets behind the scenes. It automatically identifies
-        low-performing partner networks, missing ad extensions, or <GlossaryLink slug="negative-keywords">negative
+        low-performing partner networks, missing ad extensions, or <GlossaryLink slug="negative-keywords" className="text-[#0B162A] hover:underline">negative
         keyword</GlossaryLink> conflicts that can quietly waste spend. Fixes are surfaced as clear, actionable steps,
         and you can apply many of them directly in Adzooma without switching platforms. This cuts out the guesswork and
         the risk of missing a setting that could cost you hundreds over a month.</p>
@@ -59,10 +59,10 @@ export default function TransformsSection() {
         Adzooma&rsquo;s automation extends to creative and bidding as well. The platform can suggest negative keywords,
         pause underperforming ads, and adjust bidding caps automatically. This cuts out repetitive manual work and
         ensures you are not wasting spend on ads that are not converting. The system also highlights when ad frequency
-        is too high or <GlossaryLink slug="ad-fatigue">creative fatigue</GlossaryLink> is setting in, so you can refresh
+        is too high or <GlossaryLink slug="ad-fatigue" className="text-[#0B162A] hover:underline">creative fatigue</GlossaryLink> is setting in, so you can refresh
         your ads before results drop.</p>
       <p className="text-base text-white shadow-text pt-3">
-        <GlossaryLink slug="predictive-analytics">Predictive analytics</GlossaryLink> is built into Adzooma&rsquo;s
+        <GlossaryLink slug="predictive-analytics" className="text-[#0B162A] hover:underline">Predictive analytics</GlossaryLink> is built into Adzooma&rsquo;s
         approach. The platform evaluates your campaigns using AI and surfaces optimization opportunities based on real
         performance data. This means you are not just reacting to what happened last month, you are making decisions
         based on where your campaigns are headed. For a small business, this kind of forward-looking insight is what

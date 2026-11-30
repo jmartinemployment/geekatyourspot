@@ -13,15 +13,15 @@ export default function ConfiguringSection() {
         The core of Adzooma&rsquo;s setup is its automation engine. This is where you define what the platform should
         watch for and what actions it can recommend or take. Adzooma&rsquo;s automation covers several areas: pausing
         underperforming ads, flagging pacing issues, alerting on overspend, and surfacing quick wins based on real-time
-        performance data. For example, you can set up a rule that pauses any ad with a <GlossaryLink slug="click-through-rate">click-through
+        performance data. For example, you can set up a rule that pauses any ad with a <GlossaryLink slug="click-through-rate" className="text-[#0B162A] hover:underline">click-through
         rate (CTR)</GlossaryLink> below your chosen threshold, or one that notifies you if daily spend spikes beyond a
         set amount. Silver and Gold plans allow more custom alert rules and higher frequency monitoring, but even the
         Free plan lets you activate up to three alerts and basic automations.</p>
       <p className="text-base text-white shadow-text pt-3">
         The most common rules configured by small teams are those that catch wasted spend and flag problems early.
-        Adzooma&rsquo;s dashboard lets you set up alerts for overspend, underspend, and <GlossaryLink slug="ad-fatigue">ad
+        Adzooma&rsquo;s dashboard lets you set up alerts for overspend, underspend, and <GlossaryLink slug="ad-fatigue" className="text-[#0B162A] hover:underline">ad
         fatigue</GlossaryLink>, and configure when and how you get notified, by email or Slack, on a schedule that fits
-        your business hours. You can also choose which metrics to monitor, such as <GlossaryLink slug="cost-per-click">cost
+        your business hours. You can also choose which metrics to monitor, such as <GlossaryLink slug="cost-per-click" className="text-[#0B162A] hover:underline">cost
         per click</GlossaryLink>, conversion rate, or budget pacing, and set thresholds that reflect your specific risk
         tolerance or campaign goals. This is not a one-size-fits-all setup: Geek @ Your Spot works with you to map your
         campaigns, agree on what counts as a problem, and build rules that fit your real budget and workflow.</p>
@@ -39,7 +39,7 @@ export default function ConfiguringSection() {
         committing. Geek @ Your Spot configures these recommendations to match your real priorities, whether that is
         cutting wasted spend, improving ad relevance, or scaling up high-performing campaigns.</p>
       <p className="text-base text-white shadow-text pt-3">
-        For Shopping campaigns, Adzooma checks product feed quality, missing attributes, budget gaps, and <GlossaryLink slug="negative-keywords">negative
+        For Shopping campaigns, Adzooma checks product feed quality, missing attributes, budget gaps, and <GlossaryLink slug="negative-keywords" className="text-[#0B162A] hover:underline">negative
         keyword</GlossaryLink> opportunities. It supports both Google Ads and Microsoft Ads Shopping campaigns, letting
         you manage and optimize across both from the same dashboard. Many recommendations can be actioned without
         leaving Adzooma, while others provide step-by-step guidance for changes that must be made in the native ad

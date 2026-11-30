@@ -26,7 +26,7 @@ export default function RightFitSection() {
         content into publish-ready assets, will not be a fit. If you only need short, one-off pieces of copy
         or have a dedicated staff writer who already handles all content creation, a simpler AI writing tool
         or a classic transcription service may be enough. Castmagic is also not designed for businesses that
-        require deep custom integrations with legacy systems beyond its supported sources. It connects with
+        require deep custom integrations with <GlossaryLink slug="legacy-systems">legacy systems</GlossaryLink> beyond its supported sources. It connects with
         Zoom, YouTube, Google Drive, and RSS feeds, but it is not a full custom development platform.</p>
       <p className="text-base text-white shadow-text pt-3">
         Teams that need granular control over every word, or who want to handcraft every blog post, may find

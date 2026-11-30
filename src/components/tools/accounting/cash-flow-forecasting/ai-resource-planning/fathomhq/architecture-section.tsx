@@ -1,3 +1,4 @@
+import { GlossaryLink } from "@/components/glossary/glossary-link";
 
 export default function ArchitectureSection() {
   const body = (
@@ -8,7 +9,7 @@ export default function ArchitectureSection() {
         a flexible data model that supports both financial and non-financial metrics. The result is a system
         that does not require businesses to rip out their existing tools, instead, it sits on top, pulling data
         from sources like Xero, QuickBooks, MYOB, Sage 50, Excel, and Google Sheets. This integration-first
-        approach is what makes Fathom practical for teams with mixed or legacy systems.</p>
+        approach is what makes Fathom practical for teams with mixed or <GlossaryLink slug="legacy-systems" className="text-[#0B162A] hover:underline">legacy systems</GlossaryLink>.</p>
       <p className="text-base text-white shadow-text pt-3">
         The first layer is the integration engine. Fathom supports native connections to popular accounting
         platforms, with daily automated syncs that keep numbers up to date. For QuickBooks Online and Desktop,
@@ -33,7 +34,7 @@ export default function ArchitectureSection() {
         as headcount, square footage, or customer satisfaction scores) via spreadsheet or Google Sheets. All
         these metrics are stored in the same system, so dashboards and reports can blend financial and
         non-financial drivers in a single view. For businesses that want to track performance across sales,
-        operations, and customer service, this flexibility is essential.</p>
+        operations, and <GlossaryLink slug="customer-service" className="text-[#0B162A] hover:underline">customer service</GlossaryLink>, this flexibility is essential.</p>
       <p className="text-base text-white shadow-text pt-3">
         Reporting and visualization are core to how Fathom is built. The platform’s reporting engine uses
         pre-built templates that can be customized and reused across entities, periods, or clients. Visual

@@ -78,11 +78,17 @@ function escapeRegExp(text: string): string {
   return text.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
 }
 
-/** A term's name as a whole word or phrase, case-insensitive, plural allowed. */
+/**
+ * A term's name as a whole word or phrase, case-insensitive, plural allowed. A space and a hyphen
+ * count as the same, so "low-code platforms" in a term's text names Low Code Platforms.
+ */
 const NAME_PATTERNS: ReadonlyMap<string, RegExp> = new Map(
   GLOSSARY_TERMS.map((term) => [
     term.slug,
-    new RegExp(`(^|[^A-Za-z0-9])${escapeRegExp(term.title)}s?(?![A-Za-z0-9])`, "i"),
+    new RegExp(
+      `(^|[^A-Za-z0-9])${escapeRegExp(term.title).replace(/[\s-]+/g, "[\\s-]+")}s?(?![A-Za-z0-9])`,
+      "i",
+    ),
   ]),
 );
 

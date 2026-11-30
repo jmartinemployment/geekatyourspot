@@ -48,7 +48,7 @@ export default function TransformsSection() {
         or stale creative. The platform&rsquo;s algorithms test variations and push micro-budgets toward the
         top-performing combinations, so your ads stay fresh and effective without constant manual intervention.</p>
       <p className="text-base text-white shadow-text pt-3">
-        Reporting on <GlossaryLink slug="return-on-ad-spend">return on ad spend</GlossaryLink> (ROAS) is built in,
+        Reporting on <GlossaryLink slug="return-on-ad-spend" className="text-[#0B162A] hover:underline">return on ad spend</GlossaryLink> (ROAS) is built in,
         especially when you connect your CRM. This lets you see not just which ads get clicks, but which ones drive
         revenue. You can track performance by location if you have more than one, and focus your budget where it
         delivers the best return. Integration with systems like HubSpot, Liine, ServiceTitan, and Yardi means your

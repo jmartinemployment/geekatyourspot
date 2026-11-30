@@ -15,8 +15,7 @@ export default function ChallengesSection() {
         Manual intake is slow and error-prone, especially when staff are pulled in many directions. Calls come
         in after hours or while someone is on another line. The office manager tries to catch up, but every
         hand-off from phone to paper to&nbsp;<GlossaryLink slug="crm">CRM</GlossaryLink>&nbsp;is a chance for
-        mistakes or lost details. Even the best staff miss things when forced to juggle intake, scheduling, and
-        customer service all at once. The cost here is not just the time spent on repetitive work. It is the
+        mistakes or lost details. Even the best staff miss things when forced to juggle intake, scheduling, and <GlossaryLink slug="customer-service">customer service</GlossaryLink> all at once. The cost here is not just the time spent on repetitive work. It is the
         opportunity cost of not capturing every lead, not qualifying prospects correctly, and not following up
         fast enough to win the job.</p>
       <p className="text-base text-white shadow-text pt-3">

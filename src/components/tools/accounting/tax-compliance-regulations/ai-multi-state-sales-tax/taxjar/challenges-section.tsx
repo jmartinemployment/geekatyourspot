@@ -1,3 +1,4 @@
+import { GlossaryLink } from "@/components/glossary/glossary-link";
 export default function ChallengesSection() {
   const body = (
     <>
@@ -40,7 +41,7 @@ export default function ChallengesSection() {
         Regional tax rules add another layer of risk. Shipping fees might be taxable in Georgia but not in
         Florida. A warranty on a product could be taxed in one state and exempt in another. Without a granular
         engine to apply the right rules at checkout, the business either under-collects (and pays the difference
-        later) or over-collects (and creates customer service headaches). The team spends time researching state
+        later) or over-collects (and creates <GlossaryLink slug="customer-service">customer service</GlossaryLink> headaches). The team spends time researching state
         laws, updating settings, and still worries they missed something.</p>
       <p className="text-base text-white shadow-text pt-3">
         Executive visibility is usually the last thing to go. Owners and managers lose sight of where tax

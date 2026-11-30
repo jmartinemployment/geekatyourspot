@@ -1,3 +1,4 @@
+import { GlossaryLink } from "@/components/glossary/glossary-link";
 
 export default function ChallengesSection() {
   const body = (
@@ -33,8 +34,7 @@ export default function ChallengesSection() {
         copying numbers, checking formulas, and hoping nothing was missed. Too often, the answer comes too late
         to act on it.</p>
       <p className="text-base text-white shadow-text pt-3">
-        The most hidden cost is the drain on staff time and morale. Instead of focusing on growth, customer
-        service, or process improvement, valuable team members spend their days shuffling data and fixing
+        The most hidden cost is the drain on staff time and morale. Instead of focusing on growth, <GlossaryLink slug="customer-service">customer service</GlossaryLink>, or process improvement, valuable team members spend their days shuffling data and fixing
         errors. For a business that wants to scale, this is unsustainable. Hundreds of billable hours can vanish
         just trying to map messy records into the structure
         an&nbsp;ERP&nbsp;system needs, often before the software even

@@ -1,3 +1,4 @@
+import { GlossaryLink } from "@/components/glossary/glossary-link";
 import Link from "next/link";
 export default function RightFitSection() {
   const body = (idSuffix = "") => (
@@ -28,8 +29,7 @@ export default function RightFitSection() {
         and does not cross state lines, the complexity TaxJar solves is not present. If you have a dedicated tax
         department or already use a global tax engine with broader international coverage, TaxJar may duplicate
         what you have. It is also not a substitute for legal advice or for handling payroll tax, property tax,
-        or other non-sales-tax obligations. For businesses with highly customized workflows or legacy systems
-        that cannot integrate with TaxJar’s&nbsp;API&nbsp;or partner
+        or other non-sales-tax obligations. For businesses with highly customized workflows or <GlossaryLink slug="legacy-systems">legacy systems</GlossaryLink> that cannot integrate with TaxJar’s&nbsp;API&nbsp;or partner
         platforms, implementation may be more complex and require additional technical resources.</p>
       <p className="text-base text-white shadow-text pt-3">
         For teams in West Palm Beach, Broward, or Miami-Dade who are unsure if they need TaxJar, the next step

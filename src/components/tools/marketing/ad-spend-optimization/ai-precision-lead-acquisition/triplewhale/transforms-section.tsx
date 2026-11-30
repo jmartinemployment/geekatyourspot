@@ -12,7 +12,7 @@ export default function TransformsSection() {
       <p className="text-base text-white shadow-text pt-3">
         Instead of exporting data to spreadsheets and chasing down mismatched numbers, Triplewhale brings all your
         revenue, ad spend, and customer data into one real-time dashboard. Every key metric, cost per acquisition,
-        <GlossaryLink slug="return-on-ad-spend"> return on ad spend</GlossaryLink>, new customer performance, creative
+        <GlossaryLink slug="return-on-ad-spend" className="text-[#0B162A] hover:underline"> return on ad spend</GlossaryLink>, new customer performance, creative
         results, is updated as it happens. You do not have to wait until next week to see which campaign is working. The
         moment a sale closes, you see exactly which ad, channel, and creative brought it in. This means you can move
         budget away from underperformers and double down on winners before the window closes.</p>
@@ -22,7 +22,7 @@ export default function TransformsSection() {
         which ad variations are pulling their weight and which are draining your budget. That lets you cut losing
         creative fast and scale up what works, without wasting money on guesswork or waiting for a quarterly review. The
         time saved here is not theoretical, case studies show real teams cutting 5 hours of weekly analysis down to 10
-        minutes, and others saving 10 hours a week on reporting alone (<a id={`tools-marketing-ai-precision-lead-acquisition-triplewhale-transforms-source-dixxon-flannel${idSuffix}`} href="https://www.triplewhale.com/case-studies/dixxon-flannel-company" target="_blank" rel="noopener noreferrer" className="text-[#C83803] hover:underline">Triplewhale</a>,
+        minutes, and others saving 10 hours a week on reporting alone (<a id={`tools-marketing-ai-precision-lead-acquisition-triplewhale-transforms-source-dixxon-flannel${idSuffix}`} href="https://www.triplewhale.com/case-studies/dixxon-flannel-company" target="_blank" rel="noopener noreferrer" className="text-[#0B162A] hover:underline">Triplewhale</a>,
         as of Oct 29, 2026).</p>
       <p className="text-base text-white shadow-text pt-3">
         Triplewhale&rsquo;s approach to attribution goes beyond the basic first-click or last-click models. It offers a
@@ -51,7 +51,7 @@ export default function TransformsSection() {
         across their client portfolio.</blockquote>
       <p className="text-base text-white shadow-text pt-3">
         For small businesses in South Florida, the impact is direct. Teams that once spent hours each week on manual
-        reporting now have that time back for sales, customer service, or new marketing initiatives. The risk of paying
+        reporting now have that time back for sales, <GlossaryLink slug="customer-service" className="text-[#0B162A] hover:underline">customer service</GlossaryLink>, or new marketing initiatives. The risk of paying
         twice for the same lead is gone, replaced by a single source of truth that everyone can trust. Budget decisions
         move from gut feel to data-backed confidence, and the business grows on the strength of campaigns that are proven
         to work. Triplewhale does not just automate the busywork, it changes the way you manage and scale your ad spend,

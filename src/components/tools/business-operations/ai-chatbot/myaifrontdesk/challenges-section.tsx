@@ -1,3 +1,4 @@
+import { GlossaryLink } from "@/components/glossary/glossary-link";
 export default function ChallengesSection() {
   const body = (
     <>
@@ -12,7 +13,7 @@ export default function ChallengesSection() {
         When a customer texts your main number at lunch, that message might sit unread for hours because it is
         in a different inbox from your email. If someone calls after hours, the phone rings out to voicemail.
         By Monday, the team is piecing together who called, what was asked, and whether anyone followed up.
-        Information is scattered, notes in one system, chat logs in another, voicemails on a phone that only
+        Information is scattered, notes in one system, <GlossaryLink slug="chat-logs">chat logs</GlossaryLink> in another, voicemails on a phone that only
         one person checks. This patchwork approach does not just slow you down; it means real money left on
         the table. High-value leads can go days without a reply, and your best prospects move on to a
         competitor before you even know they reached out.</p>

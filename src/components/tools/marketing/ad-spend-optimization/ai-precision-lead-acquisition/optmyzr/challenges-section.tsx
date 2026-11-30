@@ -1,3 +1,4 @@
+import { GlossaryLink } from "@/components/glossary/glossary-link";
 export default function ChallengesSection() {
   const body = (idSuffix = "") => (
     <>
@@ -28,7 +29,7 @@ export default function ChallengesSection() {
       <p className="text-base text-white shadow-text pt-3">
         As a result, small businesses pay twice: once in hard dollars spent on non-performing ads, and again in staff
         time wasted on repetitive, low-value work. Every hour spent managing ad budgets by hand is an hour not spent on
-        strategic growth, customer service, or new campaigns. Worse, the lack of clear attribution between ad spend and
+        strategic growth, <GlossaryLink slug="customer-service">customer service</GlossaryLink>, or new campaigns. Worse, the lack of clear attribution between ad spend and
         real sales means decisions are often based on gut feel or incomplete data. This is why many small businesses
         find their ad budgets vanish without a clear sense of what is working.</p>
       <p className="text-base text-white shadow-text pt-3">

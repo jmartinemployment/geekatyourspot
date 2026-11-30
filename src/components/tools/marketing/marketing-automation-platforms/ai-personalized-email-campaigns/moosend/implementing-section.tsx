@@ -24,7 +24,7 @@ export default function ImplementingSection() {
       <p className="text-base text-white shadow-text pt-3">
         Once the data is in, you map fields to Moosend’s structure, names, emails, tags, custom fields, and create
         your first segments. Segmentation is where Moosend stands out: you can group contacts by behavior, purchase
-        history, engagement level, or any custom attribute you track. This is not a manual process for every
+        history, engagement level, or any <GlossaryLink slug="custom-attributes">custom attribute</GlossaryLink> you track. This is not a manual process for every
         message. Instead, you set rules that sort new and existing contacts into segments automatically, so each
         campaign targets the right audience without extra work.</p>
       <p className="text-base text-white shadow-text pt-3">

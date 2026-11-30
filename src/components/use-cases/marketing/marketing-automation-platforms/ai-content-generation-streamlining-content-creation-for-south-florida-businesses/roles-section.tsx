@@ -1,3 +1,4 @@
+import { GlossaryLink } from "@/components/glossary/glossary-link";
 export default function RolesSection() {
   const body = (
     <>
@@ -35,7 +36,7 @@ export default function RolesSection() {
       <p className="text-base text-white shadow-text pt-3">
         Even staff who aren’t in marketing feel the difference. The sales rep who used to chase down
         testimonials or rewrite service descriptions now sees those stories surface automatically in new
-        campaigns. The customer service lead can flag frequently asked questions, and Frase or Scalenut will
+        campaigns. The <GlossaryLink slug="customer-service" className="text-[#0B162A] hover:underline">customer service</GlossaryLink> lead can flag frequently asked questions, and Frase or Scalenut will
         ensure those get answered in the next round of content. The knowledge that used to live in staff
         emails or meeting notes becomes part of the business’s official voice.</p>
       <p className="text-base text-white shadow-text pt-3">

@@ -26,8 +26,7 @@ export default function OverviewSection() {
         reduces the risk of human error. The automated system ensures that the data used for&nbsp;<GlossaryLink
         slug="cash-flow-forecasting">cash flow forecasting</GlossaryLink>&nbsp;is always current, allowing
         businesses to respond swiftly to market changes. By freeing up resources from manual tasks, companies
-        can reallocate their efforts to areas that directly impact their bottom line, such as customer service
-        or expansion efforts.</p>
+        can reallocate their efforts to areas that directly impact their bottom line, such as <GlossaryLink slug="customer-service">customer service</GlossaryLink> or expansion efforts.</p>
       <p className="text-base text-white shadow-text pt-3">
         For small businesses aiming to stay competitive, embracing AI spreadsheet data is not just an
         option but a necessity. It transforms the way financial data is handled, providing a clear, real-time

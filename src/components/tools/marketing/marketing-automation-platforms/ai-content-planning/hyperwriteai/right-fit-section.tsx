@@ -1,3 +1,4 @@
+import { GlossaryLink } from "@/components/glossary/glossary-link";
 import Link from "next/link";
 export default function RightFitSection() {
   const body = (idSuffix = "") => (
@@ -21,8 +22,7 @@ export default function RightFitSection() {
       <p className="text-base text-white shadow-text pt-3">
         That said, HyperWrite is not for everyone. If your business only needs to publish a handful of pieces
         a month, or if your main challenge is not writing speed but distribution, you may not see the full
-        benefit. Teams that rely on long-form documentation or need deep integrations with legacy systems
-        might find the platform less suited to their needs. HyperWrite is also not built for businesses
+        benefit. Teams that rely on long-form documentation or need deep integrations with <GlossaryLink slug="legacy-systems">legacy systems</GlossaryLink> might find the platform less suited to their needs. HyperWrite is also not built for businesses
         looking for a one-off content fix; its value grows over time as the AI learns from your brand and
         workflow. If you want to run everything offline or outside the browser, or if you expect a tool to
         handle every aspect of content marketing without any human input, this is not the right fit.</p>

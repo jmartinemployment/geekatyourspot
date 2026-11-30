@@ -33,7 +33,7 @@ export default function DataIntegrationSection() {
         Zamp provide managed compliance services that handle state registrations, filings, and notices. This not
         only streamlines operations but also ensures that businesses meet all regulatory deadlines without
         manual intervention. The integration of such tools into existing workflows can significantly reduce the
-        administrative burden on businesses, freeing up resources to focus on growth and customer service.</p>
+        administrative burden on businesses, freeing up resources to focus on growth and <GlossaryLink slug="customer-service" className="text-[#0B162A] hover:underline">customer service</GlossaryLink>.</p>
       <p className="text-base text-white shadow-text pt-3">
         In conclusion, implementing an effective tax compliance solution requires a comprehensive approach to
         data management and system integration. By ensuring data integrity and leveraging automated tools for

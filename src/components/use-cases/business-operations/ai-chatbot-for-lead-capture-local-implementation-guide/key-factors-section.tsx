@@ -1,3 +1,4 @@
+import { GlossaryLink } from "@/components/glossary/glossary-link";
 
 export default function KeyFactorsSection() {
   const body = (
@@ -44,8 +45,7 @@ export default function KeyFactorsSection() {
         cases. When a conversation gets complex or a high-value lead signals they want a human, the system
         must alert your team and hand off the chat or call, complete with history attached. Dapta and Tidio
         both enable seamless human handoff, but only if you configure the rules and train your staff on when
-        and how to step in. Skipping this step is why many chatbot deployments become customer service
-        headaches rather than sales engines.</p>
+        and how to step in. Skipping this step is why many chatbot deployments become <GlossaryLink slug="customer-service" className="text-[#0B162A] hover:underline">customer service</GlossaryLink> headaches rather than sales engines.</p>
       <p className="text-base text-white shadow-text pt-3">
         What separates an implementation that works from one that fizzles is not a feature checklist or a
         brand name. It’s the discipline to walk the four-phase method in order: align business goals, clean

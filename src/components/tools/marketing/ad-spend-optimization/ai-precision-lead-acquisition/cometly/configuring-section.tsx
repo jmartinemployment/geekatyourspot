@@ -30,9 +30,9 @@ export default function ConfiguringSection() {
       <p className="text-base text-white shadow-text pt-3">
         Creative analytics is another area where Cometly&rsquo;s logic is set up. The platform tracks performance at the
         individual ad creative level, not just at the campaign or ad set. You can see which images, videos, or copy
-        variations drive real conversions, and the system can flag when <GlossaryLink slug="ad-fatigue">creative
+        variations drive real conversions, and the system can flag when <GlossaryLink slug="ad-fatigue" className="text-[#0B162A] hover:underline">creative
         fatigue</GlossaryLink> is driving up your acquisition costs. Alerts for significant metric changes, like a spike
-        in cost per call or a sudden drop in <GlossaryLink slug="conversion-rate">conversion rate</GlossaryLink>, are
+        in cost per call or a sudden drop in <GlossaryLink slug="conversion-rate" className="text-[#0B162A] hover:underline">conversion rate</GlossaryLink>, are
         configured as part of the onboarding. These alerts are what let you act before wasted spend adds up, rather than
         after the fact.</p>
       <p className="text-base text-white shadow-text pt-3">

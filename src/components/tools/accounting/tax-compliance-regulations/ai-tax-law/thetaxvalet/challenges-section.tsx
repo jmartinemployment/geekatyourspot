@@ -1,3 +1,4 @@
+import { GlossaryLink } from "@/components/glossary/glossary-link";
 
 export default function ChallengesSection() {
   const body = (
@@ -31,7 +32,7 @@ export default function ChallengesSection() {
         TaxValet offers a solution by providing a 100% audit-free guarantee backed by human experts. Unlike
         software that requires constant monitoring and manual intervention, TaxValet provides a dedicated team
         that takes full accountability for your compliance safety. This hands-off approach allows businesses to
-        focus on growth and customer service, knowing that their sales tax compliance is in expert hands.</p>
+        focus on growth and <GlossaryLink slug="customer-service">customer service</GlossaryLink>, knowing that their sales tax compliance is in expert hands.</p>
     </>
   );
 

@@ -1,3 +1,4 @@
+import { GlossaryLink } from "@/components/glossary/glossary-link";
 export default function ChallengesSection() {
   const body = (
     <>
@@ -11,7 +12,7 @@ export default function ChallengesSection() {
       </h3>
       <p className="text-base text-white shadow-text pt-3">
         One of the primary challenges in implementing tax automation is the technical integration with existing
-        systems. Many organizations operate on legacy systems that are not readily compatible with modern AI
+        systems. Many organizations operate on <GlossaryLink slug="legacy-systems" className="text-[#0B162A] hover:underline">legacy systems</GlossaryLink> that are not readily compatible with modern AI
         solutions. This can result in significant integration work, requiring custom development and data
         migration efforts.</p>
       <p className="text-base text-white shadow-text pt-3">

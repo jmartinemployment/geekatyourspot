@@ -1,3 +1,4 @@
+import { GlossaryLink } from "@/components/glossary/glossary-link";
 export default function ChallengesSection() {
   const body = (
     <>
@@ -24,7 +25,7 @@ export default function ChallengesSection() {
         should have been passed to sales. The result is duplicated effort, repeated questions, and a support
         queue that never really clears.</p>
       <p className="text-base text-white shadow-text pt-3">
-        Trying to fix this with manual workarounds, like forwarding emails, copying chat logs, or keeping a
+        Trying to fix this with manual workarounds, like forwarding emails, copying <GlossaryLink slug="chat-logs">chat logs</GlossaryLink>, or keeping a
         shared spreadsheet, only adds to the chaos. These stopgaps are error-prone and hard to scale. They
         turn your team into data entry clerks instead of letting them focus on what matters: building
         relationships and closing sales. Even when you invest in separate tools for each channel, you end up

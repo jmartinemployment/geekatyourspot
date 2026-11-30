@@ -1,10 +1,11 @@
+import { GlossaryLink } from "@/components/glossary/glossary-link";
 export default function TransformsSection() {
   const body = (
     <>
       <p className="text-base text-white shadow-text pt-3">
         Bill revolutionizes the AI accounts receivable process by automating tasks that traditionally consume
         significant time and resources. By implementing Bill, businesses can automate invoicing, reminders, and
-        payment collection, freeing up valuable time for owners and staff to focus on growth and customer service.</p>
+        payment collection, freeing up valuable time for owners and staff to focus on growth and <GlossaryLink slug="customer-service" className="text-[#0B162A] hover:underline">customer service</GlossaryLink>.</p>
       <p className="text-base text-white shadow-text pt-3">
         One of the standout features of Bill is its ability to automate invoice generation and delivery. This
         feature ensures that invoices are sent out promptly and consistently, reducing the risk of delays caused by

@@ -13,7 +13,7 @@ export default function HowItWorksSection() {
       <p className="text-base text-white shadow-text pt-3">
         The mechanics start with contact management. Brevo lets you import, store, and organize unlimited contacts,
         even on the free plan. You can group these contacts by behavior (like past purchases, web visits, or
-        engagement history), by demographics, or by any custom attribute you track. This means a business can
+        engagement history), by demographics, or by any <GlossaryLink slug="custom-attributes" className="text-[#0B162A] hover:underline">custom attribute</GlossaryLink> you track. This means a business can
         segment its audience into groups as specific as “recent buyers who opened the last two emails but did not
         click” or as broad as “all local customers.” The moment a contact matches the rules for a segment, Brevo
         updates their status automatically, so lists stay current without manual intervention.</p>

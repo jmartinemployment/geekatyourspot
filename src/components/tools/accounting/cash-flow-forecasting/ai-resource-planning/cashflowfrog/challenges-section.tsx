@@ -17,7 +17,7 @@ export default function ChallengesSection() {
         cash gaps. Even a small slip can leave a team scrambling to cover shortfalls on a Friday afternoon. This
         is not rare; for most small businesses, it is the norm. The finance lead is not a full-time accountant.
         They are often the owner or a manager who has other jobs to do. Each time they drop back into the books,
-        they are pulled away from sales, customer service, or growth.</p>
+        they are pulled away from sales, <GlossaryLink slug="customer-service">customer service</GlossaryLink>, or growth.</p>
       <p className="text-base text-white shadow-text pt-3">
         The real pain shows up when the business tries to grow. As sales pick up, so does the volume of
         transactions, more invoices, more bills, and more moving parts. The spreadsheet that worked for a single

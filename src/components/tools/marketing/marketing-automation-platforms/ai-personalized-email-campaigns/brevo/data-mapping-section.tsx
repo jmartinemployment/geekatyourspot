@@ -39,7 +39,7 @@ export default function DataMappingSection() {
         data hygiene. Regular data cleaning, removing duplicates, standardizing formats, updating stale records,
         keeps your automations relevant and your sender reputation strong.</p>
       <p className="text-base text-white shadow-text pt-3">
-        For businesses with multiple lists or legacy systems, merging data is a common early challenge. Brevo’s
+        For businesses with multiple lists or <GlossaryLink slug="legacy-systems">legacy systems</GlossaryLink>, merging data is a common early challenge. Brevo’s
         import tools can deduplicate by email address and <GlossaryLink slug="merge-tag">merge fields</GlossaryLink>,
         but you need to decide which system is your source of truth for each attribute. Geek @ Your Spot helps you
         audit data sources, resolve conflicts, and set up syncs or imports that keep Brevo’s contact records

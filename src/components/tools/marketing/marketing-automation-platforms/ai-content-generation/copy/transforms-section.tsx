@@ -1,3 +1,4 @@
+import { GlossaryLink } from "@/components/glossary/glossary-link";
 export default function TransformsSection() {
   const body = (
     <>
@@ -6,7 +7,7 @@ export default function TransformsSection() {
         creation into a repeatable, automated workflow. For a small business owner, this means the blank page
         bottleneck disappears. Instead of spending hours trying to write a single blog post or social update,
         Copy.ai generates drafts in seconds, using the business’s real facts and voice. The time once spent
-        staring at a screen is now returned to billing, customer service, or simply closing the office on
+        staring at a screen is now returned to billing, <GlossaryLink slug="customer-service" className="text-[#0B162A] hover:underline">customer service</GlossaryLink>, or simply closing the office on
         time.</p>
       <p className="text-base text-white shadow-text pt-3">
         Copy.ai’s Content Agent Studio is built for more than just writing. It automates the multi-step
