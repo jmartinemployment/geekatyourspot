@@ -141,6 +141,7 @@ export const BLOG_MENU: SiteMenuConfiguration = {
           label: "Marketing Automation Platforms (MAP)",
           href: "/blog/marketing",
           items: [
+            { href: "/blog/marketing/how-ai-marketing-systems-transform-small-business-growth", label: "AI Marketing Systems for Growth" },
             { href: "/blog/marketing/marketing-automation-platforms/intelligent-content-planning-how-south-florida-can-save-hours-and-drive-more-sales", label: "Content Planning That Saves Hours" },
             { href: "/blog/marketing/marketing-automation-platforms/intelligent-content-generation-for-miami-how-to-save-time-and-scale-without-extra-hires", label: "Content Generation Without New Hires" },
             { href: "/blog/marketing/how-to-streamline-your-content-workflow-with-ai", label: "Streamline Content Workflows with AI" },

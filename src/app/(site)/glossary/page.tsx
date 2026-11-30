@@ -227,6 +227,44 @@ export default async function GlossaryPage({
             </Link>
           ))}
         </div>
+
+        {/*
+          Every term, one click from /glossary. The letter pages carry a query string and Google had
+          crawled few of them (Search Console, 2026-11-30), which left the terms that only they link
+          uncrawled. The list is on the first letter's page only, the bare /glossary.
+        */}
+        {active === DEFAULT_LETTER && (
+          <div className="pt-16">
+            <div className="flex items-baseline gap-x-4">
+              <h2 className="text-3xl font-black font-(--font-sora) text-white shadow-text lg:text-4xl">
+                All Terms
+              </h2>
+              <p className="text-base font-normal text-white/70">{`${String(terms.length)} terms`}</p>
+            </div>
+            {pages
+              .filter((page) => groups.has(page))
+              .map((page) => (
+                <div key={page} className="pt-8">
+                  <h3 className="text-2xl font-black font-(--font-sora) text-white shadow-text">
+                    {page}
+                  </h3>
+                  <ul className="flex flex-wrap gap-3 pt-4">
+                    {groups.get(page)?.map((term) => (
+                      <li key={term.slug}>
+                        <Link
+                          href={`/glossary/${term.slug}`}
+                          prefetch={false}
+                          className="inline-flex rounded-lg bg-[#0B162A] px-4 py-2 text-base font-bold text-white transition-colors hover:bg-[#132340]"
+                        >
+                          {term.title}
+                        </Link>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              ))}
+          </div>
+        )}
       </section>
 
       <SchedulerShell />

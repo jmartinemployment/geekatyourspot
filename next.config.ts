@@ -1,4 +1,6 @@
 import type { NextConfig } from "next";
+import { BREADCRUMB_LEVELS } from "./src/data/navigation/breadcrumb-levels";
+import { LINKED_LEVELS } from "./src/lib/navigation/linked-levels";
 
 // Addresses Search Console reported as Not found (404) on 2026-11-23. None has a replacement page,
 // so each answers 410 Gone, the status for a page removed on purpose. The four accounting tool
@@ -56,6 +58,14 @@ const GONE_PATHS = [
   "/use-cases/marketing/seo-blog-and-article-generation",
   "/use-cases/marketing/smart-chatbots-for-marketing",
 ];
+
+// Levels of the URL hierarchy that have no page of their own, such as /tools/accounting/accounts-payable.
+// Google read their addresses from the breadcrumbs and reported two as 404 (Search Console,
+// 2026-11-30), so each answers 410. The list is worked out from the app directory on every build:
+// a level that gets a page leaves it by itself, so a 410 can never hide a page that exists.
+const LEVELS_WITHOUT_A_PAGE = [...BREADCRUMB_LEVELS.keys()].filter(
+  (level) => !LINKED_LEVELS.includes(level),
+);
 
 // Pages that moved when the tools, blog posts and glossary were reorganised. Search Console listed
 // each old address as excluded (2026-11-24) and the live site answered 404. Each goes to the page
@@ -135,7 +145,10 @@ const nextConfig: NextConfig = {
   // /wp-sitemap-<type>-<name>-<n>.xml per content type, so they all point at the one sitemap.
   async rewrites() {
     return {
-      beforeFiles: GONE_PATHS.map((source) => ({ source, destination: "/api/gone" })),
+      beforeFiles: [...GONE_PATHS, ...LEVELS_WITHOUT_A_PAGE].map((source) => ({
+        source,
+        destination: "/api/gone",
+      })),
     };
   },
 
