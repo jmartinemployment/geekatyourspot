@@ -1,20 +1,15 @@
 import type { Metadata } from "next";
 import Script from "next/script";
-import { Figtree, Sora } from "next/font/google";
+import { Sora } from "next/font/google";
 import "./globals.css";
 import { cn } from "@/lib/utils";
 import { GoogleTagManager } from '@next/third-parties/google'
 import { VisitorPulse } from "@/components/analytics/visitor-pulse";
 
-const sora = Sora({
-  subsets: ["latin"],
-  display: "swap",
-  variable: "--font-sora",
-  weight: ["400", "500", "600", "700"],
-});
+// Sora is the site's one font. It carries every weight it has, to 800, so a heading asked for at 900 is drawn at 800.
+const sora = Sora({ subsets: ["latin"], display: "swap", variable: "--font-sora" });
+const soraText = Sora({ subsets: ["latin"], display: "swap", variable: "--font-sans" });
 import { SHARE_IMAGE } from "@/lib/seo/share-image";
-
-const figtree = Figtree({ subsets: ["latin"], variable: "--font-sans" });
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://geekatyourspot.com"),
@@ -62,7 +57,7 @@ export default function RootLayout({
       suppressHydrationWarning
       className={cn(
         "h-full w-full antialiased font-sans",
-        figtree.variable,
+        soraText.variable,
         sora.variable,
       )} >
       <body className="flex min-h-full flex-col">
