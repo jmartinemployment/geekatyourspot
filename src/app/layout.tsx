@@ -65,6 +65,11 @@ export default function RootLayout({
         figtree.variable,
         sora.variable,
       )} >
+      <head>
+        {/* impact.com site verification, exactly as impact.com issued it: the value sits in a
+            `value` attribute, which the Metadata API's `verification.other` cannot write. */}
+        <meta name="impact-site-verification" value="ae7d2d3b-f033-4c63-b00c-81ad00478c28" />
+      </head>
       <body className="flex min-h-full flex-col">
         {children}
         <GoogleTagManager gtmId="GTM-K5CXSQRP" />
