@@ -24,9 +24,6 @@ const PAGE_TITLE = "Glossary";
 const PAGE_DESCRIPTION =
   "Plain-language definitions of the AI, automation, marketing, and accounting terms that come up when a small business starts putting AI to work.";
 
-/** Matches the term pages, so the index and its entries expire together. */
-export const revalidate = 3600;
-
 const BLURB_MAX = 170;
 
 /** Trim to a word boundary so a card never ends mid-word. */

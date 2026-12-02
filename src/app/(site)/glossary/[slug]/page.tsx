@@ -17,8 +17,11 @@ import { safeJsonLd } from "@/lib/seo/json-ld";
 import { SHARE_IMAGE } from "@/lib/seo/share-image";
 import { BreadcrumbTrail } from "@/components/shared/breadcrumb-trail";
 
-export const revalidate = 3600;
-export const dynamicParams = true;
+/**
+ * Every term comes from the glossary file in this repository, so each page is built once with the site
+ * and served as it is. An address that is not a term answers 404 without running anything.
+ */
+export const dynamicParams = false;
 
 /**
  * "Term Definition" while it fits the 36 characters the title template leaves under 60; a term
