@@ -41,6 +41,15 @@ function toBlogItems(): BlogIndexItem[] {
   return [...exported, ...handCoded].sort(byDateDesc);
 }
 
+/**
+ * Page 1 is the bare /blog; every later page has an address of its own, built once with the site.
+ * The page number was once a query string (/blog?page=2), which made Vercel build the page on every
+ * request; next.config.ts moves those old addresses here.
+ */
+export function blogPageHref(page: number): string {
+  return page <= 1 ? "/blog" : `/blog/page/${String(page)}`;
+}
+
 export function getTotalPages(): number {
   return Math.max(1, Math.ceil(toBlogItems().length / POSTS_PER_PAGE));
 }

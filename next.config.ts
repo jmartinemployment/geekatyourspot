@@ -1,6 +1,8 @@
 import type { NextConfig } from "next";
 import { BREADCRUMB_LEVELS } from "./src/data/navigation/breadcrumb-levels";
 import { LINKED_LEVELS } from "./src/lib/navigation/linked-levels";
+import { GLOSSARY_TERMS } from "./src/data/glossary/terms";
+import { DEFAULT_LETTER, NON_ALPHA_KEY, groupByLetter, letterHref } from "./src/lib/glossary-letters";
 
 // Addresses Search Console reported as Not found (404) on 2026-11-23. None has a replacement page,
 // so each answers 410 Gone, the status for a page removed on purpose. The four accounting tool
@@ -133,6 +135,33 @@ const MOVED_PAGES: ReadonlyArray<readonly [string, string]> = [
   ["/tools/marketing/apollo", "/tools/marketing/marketing-automation-platforms/ai-lead-enrichment-predictive-scoring/apollo"],
 ];
 
+// The blog index and the glossary letter pages once carried their page in the query string
+// (/blog?page=2, /glossary?letter=B), which made Vercel build them on every request. Each now has an
+// address of its own, built once with the site, and the old addresses move there. Page 1 and A are
+// /blog and /glossary themselves, which serve the first page whatever the query says.
+const QUERY_PAGE_REDIRECTS = [
+  {
+    source: "/blog",
+    has: [{ type: "query" as const, key: "page", value: "(?<number>[2-9]|[1-9][0-9]+)" }],
+    destination: "/blog/page/:number",
+    permanent: true,
+  },
+  ...[...groupByLetter([...GLOSSARY_TERMS]).keys()]
+    .filter((letter) => letter !== DEFAULT_LETTER)
+    .map((letter) => ({
+      source: "/glossary",
+      has: [
+        {
+          type: "query" as const,
+          key: "letter",
+          value: letter === NON_ALPHA_KEY ? NON_ALPHA_KEY : `[${letter}${letter.toLowerCase()}]`,
+        },
+      ],
+      destination: letterHref(letter),
+      permanent: true,
+    })),
+];
+
 const nextConfig: NextConfig = {
   images: {
     formats: ['image/avif', 'image/webp'],
@@ -160,6 +189,7 @@ const nextConfig: NextConfig = {
       // close match here. The old addresses with no equivalent page answer 410 Gone, see GONE_PATHS.
       { source: "/cookie-policy", destination: "/privacy-policy", permanent: true },
       ...MOVED_PAGES.map(([source, destination]) => ({ source, destination, permanent: true })),
+      ...QUERY_PAGE_REDIRECTS,
       {
         source: "/blog/search-engine-marketing-for-south-florida-dominating-google-in-broward-and-palm-beach-county",
         destination: "/blog/marketing/ad-spend-optimization/how-south-florida-businesses-can-stop-wasting-ad-spend",

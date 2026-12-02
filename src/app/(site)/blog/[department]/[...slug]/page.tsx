@@ -15,6 +15,12 @@ type BlogArticleProps = Readonly<{
 }>;
 
 /**
+ * Every post is built once with the site. An address here that is not a post answers 404 without
+ * running anything, instead of Vercel building a not-found page for each one a crawler tries.
+ */
+export const dynamicParams = false;
+
+/**
  * A post is either /blog/<department>/<slug> or, when the export files it under
  * a category, /blog/<department>/<category>/<slug>. The catch-all covers both,
  * so `slug` is the path after the department.

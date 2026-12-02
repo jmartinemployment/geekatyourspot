@@ -4,13 +4,14 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
-    "build": "npm run check:nav && npm run check:dates && next build && npm run check:faq",
+    "build": "npm run check:nav && npm run check:dates && next build && npm run check:static && npm run check:faq",
     "start": "next start",
     "lint": "eslint",
     "urls": "node --no-warnings --experimental-strip-types --import ./scripts/resolve-src-alias.mjs scripts/list-content-urls.ts",
     "figures": "node --no-warnings --experimental-strip-types scripts/list-figures.ts",
     "indexnow": "node --no-warnings --experimental-strip-types scripts/indexnow-submit.ts",
     "check:faq": "node --no-warnings --experimental-strip-types scripts/check-faq-schema.ts",
+    "check:static": "node --no-warnings --experimental-strip-types scripts/check-static.ts",
     "check:nav": "node --no-warnings --experimental-strip-types --import ./scripts/resolve-src-alias.mjs scripts/check-nav.ts",
     "check:dates": "node --no-warnings --experimental-strip-types --import ./scripts/resolve-src-alias.mjs scripts/page-dates.ts",
     "dates": "node --no-warnings --experimental-strip-types --import ./scripts/resolve-src-alias.mjs scripts/page-dates.ts --write"

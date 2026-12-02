@@ -36,22 +36,25 @@ export function groupByLetter(terms: GlossaryTerm[]): Map<string, GlossaryTerm[]
   return groups;
 }
 
-/**
- * The requested letter when it exists, otherwise A. An unknown or empty letter resolves to A
- * rather than an empty page, so /glossary and /glossary?letter=A are the same page, which is why
- * A alone carries the bare canonical.
- */
-export function resolveLetter(
-  requested: string | undefined,
-  groups: Map<string, GlossaryTerm[]>,
-): string {
-  if (!requested) return DEFAULT_LETTER;
-  const upper = requested.trim().toUpperCase();
-  return groups.has(upper) ? upper : DEFAULT_LETTER;
+/** "#" cannot sit in an address, so its page is /glossary/letter/0-9. */
+const NON_ALPHA_SEGMENT = "0-9";
+
+/** The address segment of a letter page: b for B, 0-9 for #. */
+export function letterSegment(letter: string): string {
+  return letter === NON_ALPHA_KEY ? NON_ALPHA_SEGMENT : letter.toLowerCase();
 }
 
+/** The letter a segment stands for, or null when the segment is not one letterSegment writes. */
+export function letterFromSegment(segment: string): string | null {
+  if (segment === NON_ALPHA_SEGMENT) return NON_ALPHA_KEY;
+  return /^[a-z]$/.test(segment) ? segment.toUpperCase() : null;
+}
+
+/**
+ * A is the bare /glossary; every other letter has a page of its own, built once with the site.
+ * The letter was once a query string (/glossary?letter=B), which made Vercel build the page on
+ * every request; next.config.ts moves those old addresses here.
+ */
 export function letterHref(letter: string): string {
-  return letter === DEFAULT_LETTER
-    ? "/glossary"
-    : `/glossary?letter=${encodeURIComponent(letter)}`;
+  return letter === DEFAULT_LETTER ? "/glossary" : `/glossary/letter/${letterSegment(letter)}`;
 }
