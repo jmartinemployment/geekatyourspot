@@ -77,6 +77,7 @@ npm run lint      # Run linter
 
 ## Do
 
+- Always commit and push changes to `main` after making changes, once they build (`npm run build` passes)
 - Write descriptive commit messages
 - Add tests for new features
 - Update documentation when changing APIs
@@ -84,7 +85,6 @@ npm run lint      # Run linter
 
 ## Don't
 
-- Commit directly to main branch
 - Use `any` type without justification
 - Leave console.log statements in production code
 - Skip error handling
