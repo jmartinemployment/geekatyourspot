@@ -85,7 +85,14 @@ export default async function Page() {
             />
             <ToolsHeroSection path="/tools/marketing/zapier"
                 title={title}
-                summary={heroSummary} />
+                summary={heroSummary}
+                heroImage={{
+                    src: "/images/marketing/tools/zapier/zapier-still-reposting.avif",
+                    alt: "Friendly robot pointing to a badge asking if you are still reposting content by hand",
+                    width: 1024,
+                    height: 1024
+                }}
+            />
             <OverviewToolSection />
             <KeyCapabilitiesSection />
             <ImplementationSection />
