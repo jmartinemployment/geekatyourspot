@@ -1,4 +1,6 @@
 import type { NextConfig } from "next";
+import { existsSync } from "node:fs";
+import { join } from "node:path";
 import { BREADCRUMB_LEVELS } from "./src/data/navigation/breadcrumb-levels";
 import { LINKED_LEVELS } from "./src/lib/navigation/linked-levels";
 import { GLOSSARY_TERMS } from "./src/data/glossary/terms";
@@ -162,6 +164,30 @@ const QUERY_PAGE_REDIRECTS = [
     })),
 ];
 
+// Short links to a tool's own page, printed on the Geek-Social ads and in their captions (owner,
+// 2026-12-09): the full /tools/ address is too long to read on a picture. Each is temporary (307),
+// so the tool page keeps its own address in search and a short link can point elsewhere later.
+// A short link never takes the place of a page: the build stops if one names a top-level page or folder.
+const TOOL_SHORT_LINKS: ReadonlyArray<readonly [string, string]> = [
+  ["/gohighlevel", "/tools/business-operations/ai-customer-relationship-management-crm/gohighlevel"],
+  ["/gusto", "/tools/accounting/tax-compliance-regulations/ai-payroll-tax/gusto"],
+  ["/dapta", "/tools/business-operations/ai-receptionist/dapta"],
+  ["/activecampaign", "/tools/marketing/marketing-automation-platforms/ai-personalized-email-campaigns/activecampaign"],
+  ["/melio", "/tools/accounting/accounts-payable/ai-payment-execution/melio"],
+  ["/quickbooks", "/tools/accounting/cash-flow-forecasting/ai-resource-planning/quickbooks"],
+  ["/botpenguin", "/tools/business-operations/ai-chatbot/botpenguin"],
+];
+
+for (const [source, destination] of TOOL_SHORT_LINKS) {
+  const name = source.slice(1);
+  if (existsSync(join("src", "app", "(site)", name)) || existsSync(join("src", "app", name))) {
+    throw new Error(`The short link ${source} names a page or folder of its own; choose another.`);
+  }
+  if (!existsSync(join("src", "app", "(site)", ...destination.slice(1).split("/")))) {
+    throw new Error(`The short link ${source} points to ${destination}, which has no page.`);
+  }
+}
+
 const nextConfig: NextConfig = {
   images: {
     formats: ['image/avif', 'image/webp'],
@@ -183,6 +209,7 @@ const nextConfig: NextConfig = {
 
   async redirects() {
     return [
+      ...TOOL_SHORT_LINKS.map(([source, destination]) => ({ source, destination, permanent: false })),
       { source: "/wp-sitemap.xml", destination: "/sitemap.xml", permanent: true },
       { source: "/:file(wp-sitemap-.*\\.xml)", destination: "/sitemap.xml", permanent: true },
       // Old WordPress pages that Search Console still reports as 404 (2026-11-06) and that have a
