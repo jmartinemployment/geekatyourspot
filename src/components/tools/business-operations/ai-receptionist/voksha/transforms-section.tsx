@@ -47,7 +47,7 @@ export default function TransformsSection() {
         so you can keep working.</blockquote>
       <p className="text-base text-white shadow-text pt-3">
         The impact is not just about coverage, it is about freeing your team to focus on the work that matters.
-        The front desk stops being a call center and starts being a customer experience center. Staff handle
+        The front desk stops being a call center and starts being a <GlossaryLink slug="customer-experience" className="text-[#0B162A] hover:underline">customer experience</GlossaryLink> center. Staff handle
         walk-ins, process payments, and keep the day moving without being interrupted by every new ring. For
         owners, the peace of mind comes from knowing that every lead is captured, every question is answered,
         and every opportunity is recorded, whether you are in the office or out on a job.</p>

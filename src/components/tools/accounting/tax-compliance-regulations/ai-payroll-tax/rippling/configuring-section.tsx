@@ -68,7 +68,7 @@ export default function ConfiguringSection() {
         For businesses that want to connect Rippling to other systems, such as QuickBooks, Xero, or
         NetSuite, Rippling offers over 650 pre-built integrations. These are not just data exports; they allow
         for real-time, two-way syncing so payroll, HR, and accounting data stay up to date everywhere. There is
-        no open&nbsp;<GlossaryLink slug="api" className="text-[#0B162A] hover:underline">API</GlossaryLink>&nbsp;or developer SDK for building custom
+        no open&nbsp;<GlossaryLink slug="api" className="text-[#0B162A] hover:underline">API</GlossaryLink>&nbsp;or developer <GlossaryLink slug="software-development-kit" className="text-[#0B162A] hover:underline">SDK</GlossaryLink> for building custom
         modules, but the Workflow Studio gives Geek @ Your Spot LLC the ability to automate nearly any process
         within Rippling’s environment. This includes custom approval chains, automated evidence collection for
         audits, and one-click remediation for compliance issues. The result is a system that adapts to your

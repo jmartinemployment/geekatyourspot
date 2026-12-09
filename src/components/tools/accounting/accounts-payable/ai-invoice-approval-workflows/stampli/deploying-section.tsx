@@ -30,7 +30,7 @@ export default function DeployingSection() {
         reliance on external support.</p>
       <p className="text-base text-white shadow-text pt-3">
         Moreover, Stampli&#39;s config-only approach means there are no complex coding requirements or need
-        for an SDK. This makes it an ideal solution for small businesses looking to implement&nbsp;
+        for an <GlossaryLink slug="software-development-kit" className="text-[#0B162A] hover:underline">SDK</GlossaryLink>. This makes it an ideal solution for small businesses looking to implement&nbsp;
         AI&nbsp;without the
         overhead of extensive technical resources. The platform&#39;s intuitive interface and robust support
         from Geek @ Your Spot LLC ensure that your team can quickly adapt to the new system and start seeing

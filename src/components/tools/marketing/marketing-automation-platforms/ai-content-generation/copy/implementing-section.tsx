@@ -1,3 +1,4 @@
+import { GlossaryLink } from "@/components/glossary/glossary-link";
 
 export default function ImplementingSection() {
   const body = (
@@ -25,8 +26,8 @@ export default function ImplementingSection() {
       <p className="text-base text-white shadow-text pt-3">
         Next is the setup of Content Agent Studio. Here, Geek @ Your Spot LLC works with you to codify your
         brand’s tone and structure. Instead of training staff on prompt engineering or writing style guides,
-        you provide a handful of strong content samples. Copy.ai learns from these, creating reusable AI
-        agents that generate consistent, on-brand content for every channel. This is the point where the
+        you provide a handful of strong content samples. Copy.ai learns from these, creating reusable <GlossaryLink slug="ai-agent">AI
+        agents</GlossaryLink> that generate consistent, on-brand content for every channel. This is the point where the
         “blank page” problem disappears, your team can request new content and get drafts that sound like you,
         every time.</p>
       <p className="text-base text-white shadow-text pt-3">

@@ -38,7 +38,7 @@ export default function ArchitectureSection() {
         without manual checks.</p>
       <p className="text-base text-white shadow-text pt-3">
         The platform&rsquo;s architecture is designed for both transparency and control. Every rule, alert, and report
-        is logged, and you can review the full history of changes for compliance or troubleshooting. For agencies or
+        is logged, and you can review the full history of changes for compliance or <GlossaryLink slug="troubleshooting" className="text-[#0B162A] hover:underline">troubleshooting</GlossaryLink>. For agencies or
         businesses managing multiple brands, the All Accounts Dashboard gives you a portfolio view, one place to monitor
         Google, Microsoft, Meta, LinkedIn, and Amazon together. This is especially useful for teams with lean staff who
         cannot afford to miss a budget spike or a broken ad across dozens of accounts.</p>

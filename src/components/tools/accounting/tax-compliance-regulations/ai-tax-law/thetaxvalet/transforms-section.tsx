@@ -1,3 +1,4 @@
+import { GlossaryLink } from "@/components/glossary/glossary-link";
 
 export default function TransformsSection() {
   const body = (
@@ -26,7 +27,7 @@ export default function TransformsSection() {
         remain compliant across all jurisdictions. This eliminates the need for business owners to constantly
         update and monitor sales tax settings, freeing up valuable time and resources.</p>
       <p className="text-base text-white shadow-text pt-3">
-        With a dedicated team of experts, TaxValet provides personalized support tailored to each business&#39;s
+        With a dedicated team of experts, TaxValet provides <GlossaryLink slug="personalized-support" className="text-[#0B162A] hover:underline">personalized support</GlossaryLink> tailored to each business&#39;s
         unique needs. This hands-on approach means that businesses no longer have to worry about the nuances of
         sales tax compliance. Instead, they can rely on TaxValet to manage all aspects of their compliance
         strategy, from filings and payments to audit protection and nexus monitoring.</p>

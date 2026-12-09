@@ -27,7 +27,7 @@ export default function PreparingSection() {
         platforms, Adzooma stands out by bringing every channel into one dashboard. No more logging in to five places
         to check if a campaign is burning cash overnight, Adzooma and Wask both give you real-time alerts and unified
         reporting, so you never miss a problem. If your campaigns are more complex, spanning Google, Meta, and local
-        search, Bir and Optmyzr offer advanced automation, running custom scripts and 15-minute check rules that catch
+        search, Bir and Optmyzr offer advanced automation, running <GlossaryLink slug="custom-script">custom scripts</GlossaryLink> and 15-minute check rules that catch
         volatility before it can snowball into a bigger loss.</p>
       <p className="text-base text-white shadow-text pt-3">
         If your business has specific needs, such as hyper-local targeting or strict budget controls, tools like

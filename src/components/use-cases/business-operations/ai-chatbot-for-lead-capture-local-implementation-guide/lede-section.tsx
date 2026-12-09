@@ -18,7 +18,7 @@ export default function LedeSection() {
         chat box, even the phone. Each new inquiry floats in its own inbox, with no shared record, no context,
         and no way to see the full story. A promising lead might ask a question in chat and then call an hour
         later, forced to repeat their details because your team has no way to know it’s the same person. When
-        volume picks up or you step away, replies get delayed, details get missed, and the hottest prospects
+        volume picks up or you step away, replies get delayed, details get missed, and the hottest <GlossaryLink slug="prospects">prospects</GlossaryLink>{" "}
         move on to a competitor who answered first.</p>
       <p className="text-base text-white shadow-text pt-3">
         An AI Chatbot stops that leak. Instead of scattered threads, you get one AI assistant that
@@ -36,7 +36,7 @@ export default function LedeSection() {
         what you should expect when you put it to work in your own operation.</p>
       <p className="text-base text-white shadow-text pt-3">
         Most small businesses now field more messages than ever, but still manage them the old way, one app,
-        one inbox, one reply at a time. You have social DMs, web chat, phone calls, and text messages all
+        one inbox, one reply at a time. You have social DMs, <GlossaryLink slug="web-chat">web chat</GlossaryLink>, phone calls, and text messages all
         coming in from people who expect an answer now, not later. The reality is that every time you ask a
         prospect to repeat their details or wait for a callback, you risk losing the deal. Your team spends
         hours copying notes from one system to another, tracking down contact info, and trying to remember if

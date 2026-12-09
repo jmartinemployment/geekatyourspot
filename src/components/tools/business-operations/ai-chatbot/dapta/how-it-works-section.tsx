@@ -1,3 +1,4 @@
+import { GlossaryLink } from "@/components/glossary/glossary-link";
 
 export default function HowItWorksSection() {
   const body = (
@@ -29,7 +30,7 @@ export default function HowItWorksSection() {
         For teams that need more than just chat, Dapta stands out for its voice capability. It answers and
         makes real phone calls, not just text replies, and handles inbound and outbound calls with the same
         intelligence as chat. This is especially valuable for businesses in Miami-Dade, Broward, and West Palm
-        Beach, where customers expect bilingual service and may reach out by phone, WhatsApp, or web form
+        Beach, where customers expect bilingual service and may reach out by phone, WhatsApp, or <GlossaryLink slug="webforms" className="text-[#0B162A] hover:underline">web form</GlossaryLink>{" "}
         interchangeably. Dapta’s voice agent routes emergency calls per your rules, books appointments during
         calls, and confirms details by text, all in the same workflow.</p>
       <p className="text-base text-white shadow-text pt-3">

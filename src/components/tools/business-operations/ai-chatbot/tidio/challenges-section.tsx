@@ -6,7 +6,7 @@ export default function ChallengesSection() {
         Small businesses in South Florida face a daily grind when it comes to customer messaging. Each new
         lead comes in through a different channel: WhatsApp, website chat, Instagram, Facebook Messenger, or
         email. Every message lands in a separate inbox. The result is a fragmented process that eats up hours
-        and leaves your team scrambling to keep up. Important details get lost. Prospects are forced to repeat
+        and leaves your team scrambling to keep up. Important details get lost. <GlossaryLink slug="prospects">Prospects</GlossaryLink> are forced to repeat
         themselves. Your staff wastes time copying contact info from one system to another, and the same
         question is answered three times by three different people. Even with the best intentions, leads slip
         through the cracks or go cold before anyone follows up.</p>

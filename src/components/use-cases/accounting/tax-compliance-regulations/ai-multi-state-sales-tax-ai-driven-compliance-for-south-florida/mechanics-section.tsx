@@ -99,7 +99,7 @@ export default function MechanicsSection() {
         every threshold, every registration requirement, and every filing deadline. If the system throws an
         alert for a state you thought you were clear in, that&#39;s a win: you want to catch that in the
         sandbox, not after a letter from a state auditor. During this pilot, Zamp and TaxValet often stand out
-        for managed onboarding, taking responsibility for mapping your SKUs, importing historical data, and
+        for managed onboarding, taking responsibility for mapping your <GlossaryLink slug="stock-keeping-unit" className="text-[#0B162A] hover:underline">SKUs</GlossaryLink>, importing historical data, and
         setting up alerts. TaxCloud and Quaderno, meanwhile, provide direct integrations for batch or real-time
         data pulls, so you can see immediately if the engine is working as intended.</p>
       <p className="text-base text-white shadow-text pt-3">

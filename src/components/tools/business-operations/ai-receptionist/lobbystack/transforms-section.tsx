@@ -1,3 +1,4 @@
+import { GlossaryLink } from "@/components/glossary/glossary-link";
 export default function TransformsSection() {
   const body = (
     <>
@@ -16,7 +17,7 @@ export default function TransformsSection() {
         to your on-call technician, while routine requests are booked into your calendar or sent as structured
         messages for follow-up.</p>
       <p className="text-base text-white shadow-text pt-3">
-        Appointment booking is handled during the call, not after. LobbyStack integrates with Google Calendar,
+        Appointment booking is handled during the call, not after. LobbyStack integrates with <GlossaryLink slug="google-calendar" className="text-[#0B162A] hover:underline">Google Calendar</GlossaryLink>,
         so when a customer wants to schedule a job, the system checks your availability, offers times, and books
         the appointment, all while the caller is still on the line. No more playing phone tag or losing jobs to
         businesses that answer faster. Confirmation details are sent to the caller immediately, and your team
@@ -25,7 +26,7 @@ export default function TransformsSection() {
         Routine questions and intake are automated. LobbyStack uses your knowledge base, service hours, pricing,
         policies, and FAQs, to answer common inquiries without tying up your staff. You can update these answers
         yourself, in plain English, whenever your business changes. There is no waiting on a developer or vendor
-        support ticket. If a call does not fit the script or needs a human touch, LobbyStack can take a message
+        {" "}<GlossaryLink slug="support-ticket" className="text-[#0B162A] hover:underline">support ticket</GlossaryLink>. If a call does not fit the script or needs a human touch, LobbyStack can take a message
         or escalate to a real person, following the rules you set.</p>
       <p className="text-base text-white shadow-text pt-3">
         For teams that need complete control, LobbyStack’s open-source core means you can run the entire system

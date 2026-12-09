@@ -12,7 +12,7 @@ export default function HowItWorksSection() {
         for the people who actually make decisions. The result is a pipeline where every contact is actionable
         and every score is grounded in current, live data.</p>
       <p className="text-base text-white shadow-text pt-3">
-        Start with the basics: Lusha’s engine ingests your static lists, web form entries, or
+        Start with the basics: Lusha’s engine ingests your static lists, <GlossaryLink slug="webforms" className="text-[#0B162A] hover:underline">web form</GlossaryLink> entries, or
         new&nbsp;CRM&nbsp;leads. For each, it runs a multi-step
         enrichment process. First, it matches the record against its global database to fill in missing
         details, direct dials, verified emails, job titles, company size, industry, and more. This is not just

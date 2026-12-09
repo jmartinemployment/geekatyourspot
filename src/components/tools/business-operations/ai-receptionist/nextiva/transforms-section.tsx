@@ -1,3 +1,4 @@
+import { GlossaryLink } from "@/components/glossary/glossary-link";
 export default function TransformsSection() {
   const body = (
     <>
@@ -40,14 +41,14 @@ export default function TransformsSection() {
         absorbs the surge, so staff can focus on the work that matters.</p>
       <p className="text-base text-white shadow-text pt-3">
         For marketing and lead capture, Nextiva’s AI chatbot works around the clock, qualifying leads and
-        routing them to the right person. It scores prospects based on real-time intent and firmographics, so
+        routing them to the right person. It scores <GlossaryLink slug="prospects" className="text-[#0B162A] hover:underline">prospects</GlossaryLink> based on real-time intent and firmographics, so
         the sales team spends time only on the leads most likely to convert. The pipeline fills up without
         anyone having to chase down every inquiry by hand.</p>
       <p className="text-base text-white shadow-text pt-3">
         Voice assistants give the business a true 24/7 front desk. Customers can get answers, book appointments,
         and get routed to the right person any time, day or night. The system is always on, always accurate, and
-        always available, so no one waits for a callback or gets lost in a queue. This lifts customer
-        satisfaction and keeps revenue growing without the overhead of extra staff.</p>
+        always available, so no one waits for a callback or gets lost in a queue. This lifts <GlossaryLink slug="customer-satisfaction" className="text-[#0B162A] hover:underline">customer
+        satisfaction</GlossaryLink> and keeps revenue growing without the overhead of extra staff.</p>
       <p className="text-base text-white shadow-text pt-3">
         The West Palm Beach HVAC team, by the next Friday, has stopped worrying about missed calls and lost
         chats. Every lead is logged, every customer gets a real answer, and the team has hours back to spend on

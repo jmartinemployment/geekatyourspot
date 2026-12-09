@@ -28,7 +28,7 @@ export default function TransformsSection() {
         on irrelevant clicks. For teams that struggle to keep up with manual reviews, this alone can save hours every
         month and return real dollars to your bottom line.</p>
       <p className="text-base text-white shadow-text pt-3">
-        Budget pacing and cross-platform visibility are built in. Optmyzr tracks spend and performance across Google,
+        <GlossaryLink slug="budget-pacing" className="text-[#0B162A] hover:underline">Budget pacing</GlossaryLink> and cross-platform visibility are built in. Optmyzr tracks spend and performance across Google,
         Microsoft, Meta, LinkedIn, and Amazon Ads, showing you where your budget is going and whether it is working.
         Automated alerts notify you when spend is off track or a campaign is underperforming, so you can react before
         small issues become big ones. No more tab-hopping or piecing together spreadsheets, Optmyzr centralizes your

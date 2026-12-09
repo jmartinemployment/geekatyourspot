@@ -50,7 +50,7 @@ export default function ConfiguringSection() {
         communication preferences into these workflows, ensuring consistency and reducing the risk of duplicate or
         missed messages.</p>
       <p className="text-base text-white shadow-text pt-3">
-        Brevo’s extension mechanism is primarily configuration-based rather than custom scripting or SDKs.
+        Brevo’s extension mechanism is primarily configuration-based rather than custom scripting or <GlossaryLink slug="software-development-kit" className="text-[#0B162A] hover:underline">SDKs</GlossaryLink>.
         Integrations are handled through connectors and webhooks, such as triggering surveys from Contentsquare or
         syncing data from platforms like Shopify or Airtable. For most small businesses, this means you can connect
         your website forms, CRM, or e-commerce platform without writing code or hiring a developer. Geek @ Your Spot
@@ -58,7 +58,7 @@ export default function ConfiguringSection() {
       <p className="text-base text-white shadow-text pt-3">
         Deliverability and sender reputation are protected through built-in tools: Brevo supports DKIM, SPF, and
         DMARC authentication, offers optional dedicated IPs, and provides deliverability testing and inbox warm-up
-        features. These are configured during onboarding, not left for later troubleshooting. Geek @ Your Spot
+        features. These are configured during onboarding, not left for later <GlossaryLink slug="troubleshooting" className="text-[#0B162A] hover:underline">troubleshooting</GlossaryLink>. Geek @ Your Spot
         ensures these technical settings are correct from day one, so your campaigns reach the inbox and your sender
         reputation is not put at risk by misconfiguration.</p>
       <p className="text-base text-white shadow-text pt-3">

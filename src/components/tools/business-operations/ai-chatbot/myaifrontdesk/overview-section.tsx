@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { GlossaryLink } from "@/components/glossary/glossary-link";
 
 export default function OverviewSection() {
   const body = (idSuffix = "") => (
@@ -12,7 +13,7 @@ export default function OverviewSection() {
         conversations, and realizing half of last week’s hot leads slipped through the cracks without a reply.</p>
       <p className="text-base text-white shadow-text pt-3">
         Even when your team hustles, off-hours and busy times mean calls ring out to voicemail or messages go
-        unanswered for hours. Prospects move on. Lead tracking gets patchy. High-value opportunities stall
+        unanswered for hours. <GlossaryLink slug="prospects">Prospects</GlossaryLink> move on. Lead tracking gets patchy. High-value opportunities stall
         when you cannot see the full history, what was said, what each customer wants, who already followed
         up. It is not just frustrating; it is expensive. Every missed or delayed response means lost revenue
         that does not come back, and you have no easy way to know where the breakdown happened.</p>

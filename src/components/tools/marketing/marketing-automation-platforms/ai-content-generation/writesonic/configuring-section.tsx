@@ -35,7 +35,7 @@ export default function ConfiguringSection() {
         own blog posts, landing pages, and even email campaigns. Each client gets a unique voice profile, so
         your business does not sound like every other company using AI. This is more than just swapping out a
         few words, brand safety and tone are enforced at every step, and the pipeline holds this voice across
-        all formats. Geek @ Your Spot LLC handles the training data mapping, so the AI learns from what actually
+        all formats. Geek @ Your Spot LLC handles the <GlossaryLink slug="training-data" className="text-[#0B162A] hover:underline">training data</GlossaryLink> mapping, so the AI learns from what actually
         worked for your business, not from generic samples.</p>
       <p className="text-base text-white shadow-text pt-3">
         For businesses with multi-language needs or technical content, Writesonic’s pipeline can be set to
@@ -58,7 +58,7 @@ export default function ConfiguringSection() {
       <p className="text-base text-white shadow-text pt-3">
         On extension and integration, Writesonic is config-driven but offers direct integrations with
         platforms like Sanity and CMSs such as WordPress, Webflow, and Contentful. You can push content live
-        with one click or have it staged for approval. While Writesonic does not offer a public scripting SDK,
+        with one click or have it staged for approval. While Writesonic does not offer a public scripting <GlossaryLink slug="software-development-kit" className="text-[#0B162A] hover:underline">SDK</GlossaryLink>,
         its integrations and&nbsp;<GlossaryLink slug="api" className="text-[#0B162A] hover:underline">API</GlossaryLink>&nbsp;endpoints are enough for
         most small business needs, especially when Geek @ Your Spot LLC handles the mapping and testing.</p>
       <p className="text-base text-white shadow-text pt-3">

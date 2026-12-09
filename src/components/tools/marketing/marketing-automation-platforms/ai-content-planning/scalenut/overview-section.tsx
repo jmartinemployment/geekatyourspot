@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { GlossaryLink } from "@/components/glossary/glossary-link";
 
 export default function OverviewSection() {
   const body = (idSuffix = "") => (
@@ -10,7 +11,7 @@ export default function OverviewSection() {
         is back to guessing what might work next. Every piece of content starts with a blank screen or a
         recycled idea, and every effort to plan ahead dissolves into another round of manual edits, email
         threads and approval bottlenecks. When someone checks the search results, they see their posts on page
-        one, but never in the answers from ChatGPT, Perplexity or Gemini. It feels like shouting into a void.</p>
+        one, but never in the answers from <GlossaryLink slug="chatgpt">ChatGPT</GlossaryLink>, Perplexity or <GlossaryLink slug="gemini">Gemini</GlossaryLink>. It feels like shouting into a void.</p>
       <p className="text-base text-white shadow-text pt-3">
         This is the real cost of running on a content treadmill. Hours lost to brainstorm debates and
         spreadsheet wrangling. Days wasted producing posts that generate no traffic, never get cited, and fail

@@ -10,7 +10,7 @@ export default function TransformsSection() {
         handles the follow-up, personalization, and delivery details that make campaigns actually work.</p>
       <p className="text-base text-white shadow-text pt-3">
         Start with segmentation. Brevo lets you group contacts by behavior, such as past purchases or website
-        visits, and by attributes like location or engagement. This means you target each segment with messages that
+        visits, and by <GlossaryLink slug="attributes" className="text-[#0B162A] hover:underline">attributes</GlossaryLink> like location or engagement. This means you target each segment with messages that
         fit their interests, all set up once and running automatically. You do not need to export lists or update
         them by hand. When a customer takes an action, like clicking a link or making a purchase, Brevo updates
         their segment and can <GlossaryLink slug="trigger" className="text-[#0B162A] hover:underline">trigger</GlossaryLink> a

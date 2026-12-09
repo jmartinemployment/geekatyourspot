@@ -1,3 +1,4 @@
+import { GlossaryLink } from "@/components/glossary/glossary-link";
 
 export default function RightFitSection() {
   const body = (
@@ -31,11 +32,11 @@ export default function RightFitSection() {
         advanced mapping is overkill.</p>
       <p className="text-base text-white shadow-text pt-3">
         Scalenut is for the local business that needs to break out of traditional Google-only thinking and be
-        cited in AI-driven platforms like ChatGPT, Gemini, or Perplexity. If your traffic is flat or dropping,
+        cited in AI-driven platforms like ChatGPT, <GlossaryLink slug="gemini" className="text-[#0B162A] hover:underline">Gemini</GlossaryLink>, or Perplexity. If your traffic is flat or dropping,
         and you keep hearing that your brand is invisible in AI answers, Scalenut’s cluster strategy and AI
         visibility tracking are the right fit. This is especially useful if your business has multiple
         locations, or if you need to dominate specific service or geographic niches, like tech consultancies
-        targeting Brickell or Fort Lauderdale. If your entire business is word-of-mouth and you do not care
+        targeting Brickell or Fort Lauderdale. If your entire business is <GlossaryLink slug="word-of-mouth" className="text-[#0B162A] hover:underline">word-of-mouth</GlossaryLink> and you do not care
         about digital visibility, Scalenut’s value is limited.</p>
       <p className="text-base text-white shadow-text pt-3">
         Hootsuite is the call when your team is drowning in social media chaos, random posting times, missed

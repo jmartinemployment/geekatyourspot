@@ -1,3 +1,4 @@
+import { GlossaryLink } from "@/components/glossary/glossary-link";
 
 export default function SequenceSection() {
   const body = (
@@ -22,7 +23,7 @@ export default function SequenceSection() {
         beneficial here, as it normalizes sales data from various platforms into a single audit-ready format.</p>
       <p className="text-base text-white shadow-text pt-3">
         The implementation process also includes a pilot phase, where the systems are tested in a controlled
-        environment to ensure they function as expected. This phase allows for adjustments and fine-tuning
+        environment to ensure they function as expected. This phase allows for adjustments and <GlossaryLink slug="fine-tuning">fine-tuning</GlossaryLink>{" "}
         before full deployment. It’s at this stage that businesses can measure the return on investment and
         ensure that the solution meets the predefined business objectives.</p>
       <p className="text-base text-white shadow-text pt-3">

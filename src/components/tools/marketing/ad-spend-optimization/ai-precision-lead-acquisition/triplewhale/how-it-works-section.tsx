@@ -46,7 +46,7 @@ export default function HowItWorksSection() {
         Triplewhale also includes a suite of predictive analytics and AI-powered recommendations. The system&rsquo;s
         Compass module connects attribution, marketing mix modeling (MMM), and incrementality testing in one loop. This
         means you&rsquo;re not just seeing what happened, but getting guidance on where to allocate budget next for the
-        highest return. The platform&rsquo;s AI agents surface step-by-step recommendations and explain what is driving
+        highest return. The platform&rsquo;s <GlossaryLink slug="ai-agent" className="text-[#0B162A] hover:underline">AI agents</GlossaryLink> surface step-by-step recommendations and explain what is driving
         changes in your results.</p>
       <p className="text-base text-white shadow-text pt-3">
         For small businesses that run lean teams, Triplewhale automates the most time-consuming parts of campaign

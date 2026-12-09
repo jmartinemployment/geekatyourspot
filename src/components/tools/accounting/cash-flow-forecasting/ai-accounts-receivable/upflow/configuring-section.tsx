@@ -29,7 +29,7 @@ export default function ConfiguringSection() {
         overburdening the team.</p>
       <p className="text-base text-white shadow-text pt-3">
         Upflow&#39;s extension mechanism is limited to configuration, meaning that it does not offer
-        an&nbsp;<GlossaryLink slug="api" className="text-[#0B162A] hover:underline">API</GlossaryLink>&nbsp;or SDK for custom development. However, its robust
+        an&nbsp;<GlossaryLink slug="api" className="text-[#0B162A] hover:underline">API</GlossaryLink>&nbsp;or <GlossaryLink slug="software-development-kit" className="text-[#0B162A] hover:underline">SDK</GlossaryLink> for custom development. However, its robust
         integration capabilities with major ERPs like NetSuite and QuickBooks ensure that it fits seamlessly into
         existing financial systems. Geek @ Your Spot LLC leverages these integrations to provide a comprehensive
         solution that addresses all aspects of accounts receivable management.</p>

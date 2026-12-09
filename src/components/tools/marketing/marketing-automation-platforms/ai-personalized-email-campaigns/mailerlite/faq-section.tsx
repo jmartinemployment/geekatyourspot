@@ -1,3 +1,4 @@
+import { GlossaryLink } from "@/components/glossary/glossary-link";
 export default function FaqSection() {
   return (
     <section className="min-h-screen bg-[#024059] text-white py-5">
@@ -116,7 +117,7 @@ export default function FaqSection() {
             </h3>
             <ul className="list-disc list-outside pl-3 space-y-2 text-base font-normal text-white shadow-text pt-3">
               <li>The built-in AI assistant generates and improves campaign copy inside the MailerLite editor.</li>
-              <li>MCP lets an external AI tool, like ChatGPT or Claude, interact with your MailerLite account.</li>
+              <li>MCP lets an external AI tool, like <GlossaryLink slug="chatgpt">ChatGPT</GlossaryLink> or <GlossaryLink slug="claude-ai">Claude</GlossaryLink>, interact with your MailerLite account.</li>
               <li>The assistant is for writing and editing content. MCP is for broader tasks, such as comparing campaigns or
                 creating drafts from outside MailerLite.</li>
               <li>The assistant depends on your plan and credits. MCP depends on account authorization and what your connected

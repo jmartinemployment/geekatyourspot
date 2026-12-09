@@ -1,3 +1,4 @@
+import { GlossaryLink } from "@/components/glossary/glossary-link";
 
 export default function EvaluatingSection() {
   const body = (
@@ -39,7 +40,7 @@ export default function EvaluatingSection() {
         or staff, Jirav’s model supports rolling forecasts and scenario planning that adapt as your business
         changes. You do not need to rebuild your budget model every time your business shifts. Geek @ Your Spot LLC
         configures templates and rules that scale with you, so you can focus on growth instead of
-        troubleshooting broken spreadsheets.</p>
+        {" "}<GlossaryLink slug="troubleshooting" className="text-[#0B162A] hover:underline">troubleshooting</GlossaryLink> broken spreadsheets.</p>
       <ul className="list-disc list-outside pl-3 space-y-2 text-base font-normal text-white shadow-text pt-3">
         <li>You need to automate&nbsp;cash flow forecasting&nbsp;and AI resource planning, but cannot afford a full&nbsp;ERP&nbsp;deployment.</li>
         <li>Your team is losing hours to manual data entry and spreadsheet reconciliation.</li>

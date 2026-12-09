@@ -26,7 +26,7 @@ export default function OverviewSection() {
         small business owners from the intricate maze of local tax laws. TaxJar continuously monitors and
         applies the latest tax code changes, ensuring accurate sales tax calculations for each transaction. This
         not only reduces the risk of non-compliance but also allows business owners to redirect their efforts
-        towards growth and customer satisfaction. With TaxJar, Emma can finally reclaim her weekends, confident
+        towards growth and <GlossaryLink slug="customer-satisfaction">customer satisfaction</GlossaryLink>. With TaxJar, Emma can finally reclaim her weekends, confident
         that her store&#39;s tax obligations are handled with precision.</p>
     </>
   );

@@ -23,7 +23,7 @@ export default function ConfiguringSection() {
         the manpower to handle these tasks manually.</p>
       <p className="text-base text-white shadow-text pt-3">
         Invoiced also provides an extension mechanism that supports further customization. While it does not offer
-        an&nbsp;<GlossaryLink slug="api" className="text-[#0B162A] hover:underline">API</GlossaryLink>&nbsp;or SDK, its configuration options are extensive
+        an&nbsp;<GlossaryLink slug="api" className="text-[#0B162A] hover:underline">API</GlossaryLink>&nbsp;or <GlossaryLink slug="software-development-kit" className="text-[#0B162A] hover:underline">SDK</GlossaryLink>, its configuration options are extensive
         enough to meet the needs of most small businesses. Geek @ Your Spot LLC,
         an&nbsp;AI&nbsp;implementation consultancy, plays a vital role in
         configuring these features to fit seamlessly into your existing systems. They ensure that Invoiced

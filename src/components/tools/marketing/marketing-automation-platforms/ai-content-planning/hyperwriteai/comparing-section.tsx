@@ -1,3 +1,4 @@
+import { GlossaryLink } from "@/components/glossary/glossary-link";
 
 export default function ComparingSection() {
   const body = (
@@ -24,7 +25,7 @@ export default function ComparingSection() {
         But as soon as the workflow stretches across more than one channel or requires coordination between
         team members, the cracks show. Each tool has its own interface, its own learning curve, and its own
         data silo. The result is a stack that keeps growing, but the work does not get much easier. Teams
-        still spend time copying, pasting, and troubleshooting why one tool&#39;s output does not fit the next
+        still spend time copying, pasting, and <GlossaryLink slug="troubleshooting" className="text-[#0B162A] hover:underline">troubleshooting</GlossaryLink> why one tool&#39;s output does not fit the next
         one&#39;s input.</p>
       <p className="text-base text-white shadow-text pt-3">
         Integrated platforms like HyperWrite change the equation by handling the entire content lifecycle in

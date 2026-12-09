@@ -33,7 +33,7 @@ export default function ArchitectureSection() {
         automation, and secure access controls.</p>
       <p className="text-base text-white shadow-text pt-3">
         At its foundation, QuickBooks organizes data into ledgers, lists, and workflow objects. Every invoice,
-        bill, payment, or inventory movement is an object with its own attributes, amount, date, vendor,
+        bill, payment, or inventory movement is an object with its own <GlossaryLink slug="attributes" className="text-[#0B162A] hover:underline">attributes</GlossaryLink>, amount, date, vendor,
         approval status, and so on. These objects are linked to the chart of accounts, locations, classes, and
         projects, which means any transaction can be sliced and analyzed across multiple dimensions. This is not
         a flat spreadsheet or a collection of disconnected files. It is a relational structure that lets the

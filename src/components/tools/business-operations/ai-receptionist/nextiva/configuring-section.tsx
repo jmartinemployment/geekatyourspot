@@ -26,7 +26,7 @@ export default function ConfiguringSection() {
         integrations with your calendar or scheduling tool, books the slot, and sends instant text confirmations
         and reminders to the customer. This closes the loop without a human ever needing to follow up. The
         workflow editor also lets you set up escalation logic: if a caller is upset, uses certain keywords, or
-        requests a specific service, the AI can transfer them to a live agent with a full summary of the
+        requests a specific service, the AI can transfer them to a <GlossaryLink slug="live-agent" className="text-[#0B162A] hover:underline">live agent</GlossaryLink> with a full summary of the
         conversation so the handoff is seamless. These rules are not static, admins can update scripts, change
         routing, and add new triggers as the business grows or pivots.</p>
       <p className="text-base text-white shadow-text pt-3">

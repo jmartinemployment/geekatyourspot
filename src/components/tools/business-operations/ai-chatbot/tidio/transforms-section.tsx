@@ -20,7 +20,7 @@ export default function TransformsSection() {
         questions, no lost details. For a small team, this is how you answer like a company twice your size,
         without adding headcount.</p>
       <p className="text-base text-white shadow-text pt-3">
-        Tidio’s AI agent, Lyro, takes routine questions off your plate. It reads from your own support
+        Tidio’s <GlossaryLink slug="ai-agent" className="text-[#0B162A] hover:underline">AI agent</GlossaryLink>, Lyro, takes routine questions off your plate. It reads from your own support
         content, help articles, FAQs, product catalogs, and answers customers in natural language. When
         someone asks about a return policy or a product detail, Lyro responds instantly, using the same
         knowledge your team relies on. This is not a rigid script that fails when a customer phrases a
@@ -45,7 +45,7 @@ export default function TransformsSection() {
         The result is a measurable reduction in wasted effort. Repetitive inquiries are handled automatically,
         freeing your team to focus on complex sales or support issues. Tidio’s reporting tools show you how
         many questions the AI resolves, how fast your team replies, and where conversations drop off. This
-        data helps you refine your flows, improve customer experience, and spot opportunities for follow-up.</p>
+        data helps you refine your flows, improve <GlossaryLink slug="customer-experience" className="text-[#0B162A] hover:underline">customer experience</GlossaryLink>, and spot opportunities for follow-up.</p>
       <blockquote cite="https://www.tidio.com/industry/saas/" className="mt-3 border-l-4 border-white/60 pl-4 italic text-base text-white shadow-text">
         Our customers average a 75% resolution rate with our conversational AI, giving your team more time for
         retention and expansion.</blockquote>

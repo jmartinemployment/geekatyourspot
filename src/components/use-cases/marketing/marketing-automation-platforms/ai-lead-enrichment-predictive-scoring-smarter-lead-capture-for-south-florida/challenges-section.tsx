@@ -24,7 +24,7 @@ export default function ChallengesSection() {
       <p className="text-base text-white shadow-text pt-3">
         The next failure is failing to know who is actually interested right now. Most businesses have no way
         to see which local companies are on their website, looking at pricing or service pages, or comparing
-        you to a competitor. Every day, high-intent prospects visit, look around, and leave with no trace.
+        you to a competitor. Every day, high-intent <GlossaryLink slug="prospects">prospects</GlossaryLink> visit, look around, and leave with no trace.
         There is no system to resolve anonymous traffic into real companies, so sales teams keep working cold
         lists while warm, ready-to-buy accounts slip away.
         Both&nbsp;<Link id={`use-cases-marketing-ai-lead-enrichment-predictive-scoring-challenges-snitcher${idSuffix}`} href="/tools/marketing/marketing-automation-platforms/ai-lead-enrichment-predictive-scoring/snitcher" className="text-[#C83803] hover:underline">Snitcher</Link>&nbsp;and&nbsp;<Link id={`use-cases-marketing-ai-lead-enrichment-predictive-scoring-challenges-leadfeeder${idSuffix}`} href="/tools/marketing/marketing-automation-platforms/ai-lead-enrichment-predictive-scoring/leadfeeder" className="text-[#C83803] hover:underline">Leadfeeder</Link>&nbsp;are

@@ -24,7 +24,7 @@ export default function ConfiguringSection() {
         the accuracy of forecasts.</p>
       <p className="text-base text-white shadow-text pt-3">
         Cashflowfrog does not currently offer an extension mechanism like
-        an&nbsp;<GlossaryLink slug="api" className="text-[#0B162A] hover:underline">API</GlossaryLink>&nbsp;or SDK for custom development. However, its robust
+        an&nbsp;<GlossaryLink slug="api" className="text-[#0B162A] hover:underline">API</GlossaryLink>&nbsp;or <GlossaryLink slug="software-development-kit" className="text-[#0B162A] hover:underline">SDK</GlossaryLink> for custom development. However, its robust
         configuration options provide significant flexibility. Geek @ Your Spot LLC leverages these features to ensure
         that Cashflowfrog integrates seamlessly with other tools your business may use, such as QuickBooks or Zoho
         Books, via existing integrations.</p>

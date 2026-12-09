@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { GlossaryLink } from "@/components/glossary/glossary-link";
 
 export default function FaqSection() {
   return (
@@ -57,7 +58,7 @@ export default function FaqSection() {
               Can we use AI agents and voice alongside the chatbot?
             </h3>
             <p className="text-base text-white shadow-text pt-3">
-              Yes. You can combine chatbots with AI agents and voice features for multi-step workflows,
+              Yes. You can combine chatbots with <GlossaryLink slug="ai-agent">AI agents</GlossaryLink> and voice features for multi-step workflows,
               inbound calls, lead qualification, and routing. Regulated decisions, approvals, and financial
               advice can stay with your human team.</p>
             <hr className="border-t-1 border-[#C83803] my-6 text-[#C83803] w-full" />
@@ -65,7 +66,7 @@ export default function FaqSection() {
               What support is available after launch?
             </h3>
             <p className="text-base text-white shadow-text pt-3">
-              You get dedicated support for setup, platform adoption, troubleshooting, and ongoing use.
+              You get dedicated support for setup, platform adoption, <GlossaryLink slug="troubleshooting">troubleshooting</GlossaryLink>, and ongoing use.
               BotPenguin’s team can help you refine workflows, adjust automation, and maintain your chatbot as
               your financial services business grows or changes.</p>
             <hr className="border-t-1 border-[#C83803] my-6 text-[#C83803] w-full" />
@@ -83,7 +84,7 @@ export default function FaqSection() {
             </h3>
             <p className="text-base text-white shadow-text pt-3">
               BotPenguin does not calculate complex tax metrics on its own, but it works as a smart front-end.
-              It can guide customers through payment links, collect billing details, log support tickets for
+              It can guide customers through payment links, collect billing details, log <GlossaryLink slug="support-ticket">support tickets</GlossaryLink> for
               your accounting team, and update customer profiles through webhook connections to your payment
               gateways.</p>
             <hr className="border-t-1 border-[#C83803] my-6 text-[#C83803] w-full" />
@@ -100,7 +101,7 @@ export default function FaqSection() {
             </h3>
             <p className="text-base text-white shadow-text pt-3">
               Yes. BotPenguin is an official Meta Business Partner for WhatsApp AI chatbot and Facebook
-              solutions. Your business gets access to the official WhatsApp Business API, which means high
+              solutions. Your business gets access to the official <GlossaryLink slug="whatsapp-api">WhatsApp Business API</GlossaryLink>, which means high
               message delivery, compliance, and use of official interactive messaging templates without
               risking account bans.</p>
             <hr className="border-t-1 border-[#C83803] my-6 text-[#C83803] w-full" />

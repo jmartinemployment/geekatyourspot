@@ -10,7 +10,7 @@ export default function DataMappingSection() {
         right means your rules and reports work as intended, and your optimization logic matches your actual business
         goals.</p>
       <p className="text-base text-white shadow-text pt-3">
-        Optmyzr pulls in your existing account hierarchy, campaigns, ad sets (or ad groups), ads, and keywords, directly
+        Optmyzr pulls in your existing account hierarchy, campaigns, ad sets (or <GlossaryLink slug="ad-group">ad groups</GlossaryLink>), ads, and keywords, directly
         from each connected platform. The tool does not require you to rebuild your structure, but it does depend on
         logical, consistent naming and grouping to deliver meaningful insights. For example, if your Google Ads
         campaigns are organized by product line or service type, Optmyzr can break down performance at that level and

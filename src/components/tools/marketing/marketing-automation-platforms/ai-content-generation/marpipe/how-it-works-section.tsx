@@ -25,7 +25,7 @@ export default function HowItWorksSection() {
         loop</GlossaryLink> and reducing wasted spend.</p>
       <p className="text-base text-white shadow-text pt-3">
         Marpipe automates deployment by connecting templates directly to your product catalog. As products are added
-        or updated, the system pulls in new images and text, applies your design logic, and ensures every SKU gets a
+        or updated, the system pulls in new images and text, applies your design logic, and ensures every <GlossaryLink slug="stock-keeping-unit" className="text-[#0B162A] hover:underline">SKU</GlossaryLink> gets a
         tailored creative treatment. For products with multiple images, Marpipe’s multi-image layout engine
         automatically populates both primary and secondary images; if only one image is available, it falls back
         cleanly to a single-image layout. Dynamic text fields let you display real-time prices, names, and even star

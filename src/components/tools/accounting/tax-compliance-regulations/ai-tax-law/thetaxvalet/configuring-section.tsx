@@ -30,7 +30,7 @@ export default function ConfiguringSection() {
         your compliance strategy is always up-to-date.</p>
       <p className="text-base text-white shadow-text pt-3">
         While TaxValet does not offer an extension mechanism like
-        an&nbsp;<GlossaryLink slug="api" className="text-[#0B162A] hover:underline">API</GlossaryLink>&nbsp;or SDK, its robust configuration capabilities
+        an&nbsp;<GlossaryLink slug="api" className="text-[#0B162A] hover:underline">API</GlossaryLink>&nbsp;or <GlossaryLink slug="software-development-kit" className="text-[#0B162A] hover:underline">SDK</GlossaryLink>, its robust configuration capabilities
         are sufficient for most small businesses. Geek @ Your Spot LLC, as a local implementation partner, ensures
         that TaxValet is tailored to your specific business environment. They handle the initial setup,
         including data mapping and integration with your existing systems, to ensure a seamless transition. This

@@ -45,9 +45,9 @@ export default function ConfiguringSection() {
         time.</p>
       <p className="text-base text-white shadow-text pt-3">
         Cashflowfrog is a configuration-driven platform, not a code-first tool. There is no open scripting
-        interface or developer SDK. All extension happens through supported integrations, accounting software,
+        interface or developer <GlossaryLink slug="software-development-kit" className="text-[#0B162A] hover:underline">SDK</GlossaryLink>. All extension happens through supported integrations, accounting software,
         bank feeds, Zapier, and AI connectors. This makes deployment simpler for small businesses: there is less
-        risk of a misconfigured custom script breaking the forecast, and Geek @ Your Spot LLC can focus on mapping
+        risk of a misconfigured <GlossaryLink slug="custom-script" className="text-[#0B162A] hover:underline">custom script</GlossaryLink> breaking the forecast, and Geek @ Your Spot LLC can focus on mapping
         your business logic to the platform’s built-in rules and automations.</p>
       <p className="text-base text-white shadow-text pt-3">
         The final step is configuring alerts and exception handling. Cashflowfrog can flag low balance warnings,

@@ -32,7 +32,7 @@ export default function ArchitectureSection() {
         what order, no logic trees or programming required. This makes it possible for owners or managers to
         adjust intake flows on the fly. For example, an HVAC company can set up different flows for emergency
         calls versus routine maintenance, and a real estate agent can tweak qualification questions between open
-        houses. Changes are live immediately, so you are not stuck waiting for a support ticket or a developer
+        houses. Changes are live immediately, so you are not stuck waiting for a <GlossaryLink slug="support-ticket" className="text-[#0B162A] hover:underline">support ticket</GlossaryLink> or a developer
         to update your scripts.</p>
       <p className="text-base text-white shadow-text pt-3">
         Security and compliance are built into the data layer. All call data is encrypted and logged, with
@@ -46,7 +46,7 @@ export default function ArchitectureSection() {
         so you can see how much noise is being filtered before it ever reaches your staff.</p>
       <p className="text-base text-white shadow-text pt-3">
         The platform supports businesses with one location or many. For multi-location operations, you can
-        deploy specialized AI agents for different departments or sites, all managed from a single dashboard.
+        deploy specialized <GlossaryLink slug="ai-agent" className="text-[#0B162A] hover:underline">AI agents</GlossaryLink> for different departments or sites, all managed from a single dashboard.
         Each agent can have its own call flow, script, and routing logic, so your sales line, support line, and
         appointment desk all run on the same platform but handle calls differently. This centralization means
         you do not have to juggle multiple vendors or dashboards as you grow.</p>

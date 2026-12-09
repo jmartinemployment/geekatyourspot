@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { GlossaryLink } from "@/components/glossary/glossary-link";
 
 export default function OverviewSection() {
   const body = (idSuffix = "") => (
@@ -10,7 +11,7 @@ export default function OverviewSection() {
         after hours. Each chat lands in its own corner, no shared view, no single pipeline, and no one person
         with the full story. Every platform becomes its own silo. As the day unfolds, your team spends hours
         toggling between apps, copy-pasting names and details, and trying to keep track of half-finished
-        conversations that could have been promising leads. In the gaps, prospects drift away, follow-ups
+        conversations that could have been promising leads. In the gaps, <GlossaryLink slug="prospects">prospects</GlossaryLink> drift away, follow-ups
         happen too late, and the real cost shows up as missed sales and wasted staff time.</p>
       <p className="text-base text-white shadow-text pt-3">
         This isn’t just a workflow headache, it’s a revenue problem. Without a&nbsp;<Link id={`tools-marketing-ai-chatbot-botpenguin-overview-ai-chatbot${idSuffix}`} href="/use-cases/business-operations/ai-chatbot" className="text-[#C83803] hover:underline">AI Chatbot</Link>&nbsp;handling

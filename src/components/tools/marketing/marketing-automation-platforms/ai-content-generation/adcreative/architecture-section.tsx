@@ -38,7 +38,7 @@ export default function ArchitectureSection() {
         solo business owners, but for small teams and agencies managing multiple clients.</p>
       <p className="text-base text-white shadow-text pt-3">
         AdCreative’s data layer is designed for feedback and continuous improvement. Each creative is scored by a
-        proprietary Creative Scoring AI, which predicts conversion potential using a convolutional neural network
+        proprietary Creative Scoring AI, which predicts conversion potential using a convolutional <GlossaryLink slug="neural-network" className="text-[#0B162A] hover:underline">neural network</GlossaryLink>{" "}
         trained on real campaign results. This scoring system helps you prioritize the best-performing assets before
         launch, reducing wasted spend on untested ideas. Once your ads are live, Creative Insights AI monitors
         performance in real time, flags underperforming creatives, and recommends when to refresh assets or test new

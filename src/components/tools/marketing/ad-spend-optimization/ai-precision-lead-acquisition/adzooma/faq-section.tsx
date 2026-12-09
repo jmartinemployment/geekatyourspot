@@ -1,3 +1,4 @@
+import { GlossaryLink } from "@/components/glossary/glossary-link";
 export default function FaqSection() {
   return (
     <section className="min-h-screen bg-[#024059] text-white py-5">
@@ -151,7 +152,7 @@ export default function FaqSection() {
               Am I wasting advertising money without realizing it?
             </h3>
             <p className="text-base text-white shadow-text pt-3">
-              Adzooma helps you find pay-per-click problems that may be hidden in your advertising accounts.</p>
+              Adzooma helps you find <GlossaryLink slug="pay-per-click">pay-per-click</GlossaryLink> problems that may be hidden in your advertising accounts.</p>
             <hr className="border-t-1 border-[#C83803] my-6 text-[#C83803] w-full" />
             <h3 className="text-white pt-2 text-[5vw] sm:text-3xl lg:text-3xl leading-[0.95] font-black font-[var(--font-sora)] shadow-text">
               How would this make campaign management easier?

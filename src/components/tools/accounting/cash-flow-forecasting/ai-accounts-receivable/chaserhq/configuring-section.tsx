@@ -25,7 +25,7 @@ export default function ConfiguringSection() {
         Chaserhq&#39;s extension mechanism is primarily through its integration capabilities. The platform
         integrates seamlessly with systems like Xero and Stripe, allowing for a unified financial management
         experience. While Chaserhq does not offer a
-        traditional&nbsp;<GlossaryLink slug="api" className="text-[#0B162A] hover:underline">API</GlossaryLink>&nbsp;or SDK for custom development, its
+        traditional&nbsp;<GlossaryLink slug="api" className="text-[#0B162A] hover:underline">API</GlossaryLink>&nbsp;or <GlossaryLink slug="software-development-kit" className="text-[#0B162A] hover:underline">SDK</GlossaryLink> for custom development, its
         existing integrations and configurable options provide ample flexibility for most small business needs.</p>
       <p className="text-base text-white shadow-text pt-3">
         Geek @ Your Spot LLC plays a vital role in configuring these features to match the unique needs of each client.

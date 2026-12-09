@@ -1,3 +1,4 @@
+import { GlossaryLink } from "@/components/glossary/glossary-link";
 
 export default function DataMappingSection() {
   const body = (
@@ -13,7 +14,7 @@ export default function DataMappingSection() {
         industry, company size, location, revenue range, and tech stack. If your team works accounts by
         vertical, industry tags are critical. If you segment by size or geography, those fields must be mapped
         to the right fields in your&nbsp;CRM. Geek @ Your Spot LLC works
-        with you to define which attributes are required, optional, or should be ignored entirely. This avoids
+        with you to define which <GlossaryLink slug="attributes">attributes</GlossaryLink> are required, optional, or should be ignored entirely. This avoids
         cluttering your&nbsp;CRM&nbsp;with irrelevant data and keeps
         your lead views focused on what actually drives conversion.</p>
       <p className="text-base text-white shadow-text pt-3">

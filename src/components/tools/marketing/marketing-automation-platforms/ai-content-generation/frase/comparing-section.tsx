@@ -1,3 +1,4 @@
+import { GlossaryLink } from "@/components/glossary/glossary-link";
 export default function ComparingSection() {
   const body = (
     <>
@@ -48,7 +49,7 @@ export default function ComparingSection() {
       <p className="text-base text-white shadow-text pt-3">
         Some platforms in this category advertise similar features, but the difference is in the details.
         Frase tracks not only Google rankings but also whether AI engines like ChatGPT, Perplexity, Gemini,
-        and Claude are actually citing your content. It ties those insights directly to recommended fixes, so
+        and <GlossaryLink slug="claude-ai" className="text-[#0B162A] hover:underline">Claude</GlossaryLink> are actually citing your content. It ties those insights directly to recommended fixes, so
         you are not left with another dashboard to interpret. This goes beyond reporting, it is about taking
         action that actually moves the needle for your visibility and lead generation.</p>
       <p className="text-base text-white shadow-text pt-3">

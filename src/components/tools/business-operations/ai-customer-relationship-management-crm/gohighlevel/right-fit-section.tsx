@@ -9,6 +9,7 @@ import {
   faUser,
   faUsers,
 } from "@fortawesome/free-solid-svg-icons";
+import { GlossaryLink } from "@/components/glossary/glossary-link";
 
 export default function RightFitSection() {
   const groups = [
@@ -34,7 +35,7 @@ export default function RightFitSection() {
   const body = (idSuffix = "") => (
     <>
       <p className="text-base text-white shadow-text pt-3">
-        GoHighLevel is built for small businesses that win work through conversations and appointments, and that lose it when a reply comes too late. If you run a home services company, a clinic or salon, a real estate or insurance office, or any local business where the phone, texts and web forms bring in the leads, the platform’s inbox, calendar and automation are aimed at your day.</p>
+        GoHighLevel is built for small businesses that win work through conversations and appointments, and that lose it when a reply comes too late. If you run a home services company, a clinic or salon, a real estate or insurance office, or any local business where the phone, texts and <GlossaryLink slug="webforms">web forms</GlossaryLink> bring in the leads, the platform’s inbox, calendar and automation are aimed at your day.</p>
       <p className="text-base text-white shadow-text pt-3">
         It is a strong fit when more than one person talks to customers, because the history stays with the customer, and when you want the first reply, the reminder and the review request to happen without anyone remembering to send them. It is also a good fit if you currently pay for several separate tools and want to consolidate.</p>
       <p className="text-base text-white shadow-text pt-3">

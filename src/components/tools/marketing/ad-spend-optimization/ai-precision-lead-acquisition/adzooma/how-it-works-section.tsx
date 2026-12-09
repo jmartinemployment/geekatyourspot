@@ -11,7 +11,7 @@ export default function HowItWorksSection() {
         minutes.</p>
       <p className="text-base text-white shadow-text pt-3">
         Once you connect your ad accounts, Adzooma begins with a full account audit. This process scans every campaign,
-        ad group, and creative for common issues: outdated ads, missing tracking, budget pacing errors, and
+        {" "}<GlossaryLink slug="ad-group" className="text-[#0B162A] hover:underline">ad group</GlossaryLink>, and creative for common issues: outdated ads, missing tracking, budget pacing errors, and
         low-performing placements. The audit covers all campaign types, Search, Display, Shopping, Performance Max, and
         more, across platforms. It checks for missing extensions, broken tracking pixels, and gaps in targeting. This is
         not a one-off review; the audit refreshes on a schedule that matches your plan, monthly for Free, weekly for
@@ -39,7 +39,7 @@ export default function HowItWorksSection() {
         secondary channel.</p>
       <p className="text-base text-white shadow-text pt-3">
         For <GlossaryLink slug="shopping-ads" className="text-[#0B162A] hover:underline">Shopping campaigns</GlossaryLink>,
-        Adzooma audits product feed quality, checks for missing attributes, and flags budget gaps or negative keyword
+        Adzooma audits product feed quality, checks for missing <GlossaryLink slug="attributes" className="text-[#0B162A] hover:underline">attributes</GlossaryLink>, and flags budget gaps or negative keyword
         opportunities. Agencies and multi-account users can manage several Shopping campaigns at once, prioritize fixes
         by impact, and roll out optimizations across multiple accounts in bulk. The system supports daily opportunity
         analysis and real-time health diagnostics, so teams can act on issues before they become expensive problems.</p>

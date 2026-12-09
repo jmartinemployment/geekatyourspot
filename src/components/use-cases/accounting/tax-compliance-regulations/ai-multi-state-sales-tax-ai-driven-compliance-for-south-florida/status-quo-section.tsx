@@ -33,7 +33,7 @@ export default function StatusQuoSection() {
         erodes customer trust. Over-collecting tax in the wrong jurisdiction leads to customer complaints and
         lost sales. Under-collecting exposes the business to audit risk and can mean paying tax out of pocket
         for sales already completed. The administrative burden is not just a problem for the finance team. It
-        drags down the entire business, from sales to customer support.</p>
+        drags down the entire business, from sales to <GlossaryLink slug="customer-support" className="text-[#0B162A] hover:underline">customer support</GlossaryLink>.</p>
       <p className="text-base text-white shadow-text pt-3">
         Who absorbs all this? Not the tax software vendor, not the platform provider, and not the state. The
         business owner and their staff carry the burden. When a plugin breaks, the team is responsible for

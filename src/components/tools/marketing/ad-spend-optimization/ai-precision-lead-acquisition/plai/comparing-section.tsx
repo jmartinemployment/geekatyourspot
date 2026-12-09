@@ -40,7 +40,7 @@ export default function ComparingSection() {
         the workflow, updating as soon as new data comes in, and making it easy for non-technical owners to track
         results.</p>
       <p className="text-base text-white shadow-text pt-3">
-        Other platforms may offer some form of AI optimization, but often require you to set up custom scripts, manage
+        Other platforms may offer some form of AI optimization, but often require you to set up <GlossaryLink slug="custom-script" className="text-[#0B162A] hover:underline">custom scripts</GlossaryLink>, manage
         integrations, and keep an eye on each rule. Plai&rsquo;s automation is built for the realities of small teams: it
         sets up tracking pixels without code, recommends audience targets based on proven small business results, and
         uses historical trends to optimize bidding schedules around your highest-value days. The system is designed so

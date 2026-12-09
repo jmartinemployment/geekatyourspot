@@ -57,7 +57,7 @@ export default function ImplementingSection() {
       <p className="text-base text-white shadow-text pt-3">
         Finally, the&nbsp;<GlossaryLink slug="feedback-loop">feedback loop</GlossaryLink>&nbsp;is short.
         Because HyperWrite’s changes are visible right inside the team’s daily tools, it is easy to spot what
-        is working and what needs adjustment. Geek @ Your Spot LLC monitors adoption, gathers user feedback, and
+        is working and what needs adjustment. Geek @ Your Spot LLC monitors adoption, gathers <GlossaryLink slug="user-feedback">user feedback</GlossaryLink>, and
         tweaks automation rules or templates as needed. The system improves with use, and the team quickly
         moves from manual drafting to a guided, automated workflow that feels familiar but moves much faster.</p>
     </>

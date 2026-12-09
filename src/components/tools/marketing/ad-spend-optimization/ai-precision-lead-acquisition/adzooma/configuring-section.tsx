@@ -7,7 +7,7 @@ export default function ConfiguringSection() {
         Adzooma is set up by configuring automation rules, alert thresholds, and optimization logic specific to each ad
         account and business goal. For a small business in South Florida, this means connecting Google, Meta, and
         Microsoft ad accounts, then tailoring Adzooma&rsquo;s built-in rules and automation to the campaigns and budgets
-        you actually run. The platform does not offer a scripting API or SDK for custom extensions; all configuration is
+        you actually run. The platform does not offer a scripting API or <GlossaryLink slug="software-development-kit" className="text-[#0B162A] hover:underline">SDK</GlossaryLink> for custom extensions; all configuration is
         handled through its own dashboard and rule templates.</p>
       <p className="text-base text-white shadow-text pt-3">
         The core of Adzooma&rsquo;s setup is its automation engine. This is where you define what the platform should

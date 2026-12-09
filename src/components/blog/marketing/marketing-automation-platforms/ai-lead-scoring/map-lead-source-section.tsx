@@ -30,7 +30,7 @@ export default function MapLeadSourceSection() {
         Integrating with ActiveCampaign
       </h4>
       <p className="pt-3 text-base font-normal text-white shadow-text">
-        ActiveCampaign&apos;s strength lies in its ability to automate every marketing channel. By connecting your CRM with tools like ChatGPT and Claude, you can take action on your marketing data directly within these platforms. This eliminates the need for data export and manual updates, saving you time and reducing errors.
+        ActiveCampaign&apos;s strength lies in its ability to automate every marketing channel. By connecting your CRM with tools like <GlossaryLink slug="chatgpt">ChatGPT</GlossaryLink> and <GlossaryLink slug="claude-ai">Claude</GlossaryLink>, you can take action on your marketing data directly within these platforms. This eliminates the need for data export and manual updates, saving you time and reducing errors.
       </p>
       <h4 id={`visualizing-leads-with-pipedrive${idSuffix}`} className="text-white pt-2 text-[4vw] sm:text-2xl lg:text-2xl leading-[0.95] font-black font-[var(--font-sora)] shadow-text">
         Visualizing Leads with Pipedrive

@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { GlossaryLink } from "@/components/glossary/glossary-link";
 
 export default function OverviewSection() {
   const body = (idSuffix = "") => (
@@ -13,7 +14,7 @@ export default function OverviewSection() {
         keep up.</p>
       <p className="text-base text-white shadow-text pt-3">
         This is what fractured communication looks like for small businesses across Miami-Dade, Broward, and
-        Palm Beach counties. Calls, texts, and web chats sit in disconnected silos, so no one has the full
+        Palm Beach counties. Calls, texts, and <GlossaryLink slug="web-chat">web chats</GlossaryLink> sit in disconnected silos, so no one has the full
         picture. Staff are forced to monitor multiple platforms at once, which means leads slip through the
         cracks when the shop is busy, after hours, or someone is out sick. The cost is real: lost appointments,
         unhappy customers, and revenue that never hits the books. For the average local service provider,

@@ -1,3 +1,4 @@
+import { GlossaryLink } from "@/components/glossary/glossary-link";
 export default function ArchitectureSection() {
   const body = (
     <>
@@ -41,7 +42,7 @@ export default function ArchitectureSection() {
         languages without relying on brittle translation tools. Brand voice and editorial standards hold
         across every language and format.</p>
       <p className="text-base text-white shadow-text pt-3">
-        Writesonic also tracks your content’s performance across AI engines like ChatGPT, Gemini, Claude, and
+        Writesonic also tracks your content’s performance across AI engines like ChatGPT, Gemini, <GlossaryLink slug="claude-ai" className="text-[#0B162A] hover:underline">Claude</GlossaryLink>, and
         Perplexity. It measures prompt-level visibility, share of voice, sentiment, and citation sources. If
         your brand is missing from key AI answers or if competitors are getting cited instead, the platform
         flags the gap and suggests concrete fixes. This is not just analytics, it is actionable intelligence

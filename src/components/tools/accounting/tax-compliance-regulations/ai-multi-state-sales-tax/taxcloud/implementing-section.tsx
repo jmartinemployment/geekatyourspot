@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { GlossaryLink } from "@/components/glossary/glossary-link";
 
 export default function ImplementingSection() {
   const body = (idSuffix = "") => (
@@ -47,7 +48,7 @@ export default function ImplementingSection() {
       <p className="text-base text-white shadow-text pt-3">
         What shortens the timeline? Using platforms already on TaxCloud’s supported list, having clean sales and
         customer data, and keeping your product catalog mapped to standard categories. The more your business
-        has standardized SKUs and well-structured records, the less time you spend on manual mapping or
+        has standardized <GlossaryLink slug="stock-keeping-unit">SKUs</GlossaryLink> and well-structured records, the less time you spend on manual mapping or
         exception handling. For most small businesses, the full process, connection, mapping, testing, and
         go-live, can be completed in under two weeks, with no downtime for your storefront or accounting
         operations.</p>

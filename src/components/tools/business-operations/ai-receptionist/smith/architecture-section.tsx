@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { GlossaryLink } from "@/components/glossary/glossary-link";
 
 export default function ArchitectureSection() {
   const body = (idSuffix = "") => (
@@ -23,11 +24,11 @@ export default function ArchitectureSection() {
         tools, CRMs like Clio, MyCase, and Lawmatics; project management platforms; scheduling apps; billing
         systems; and more. Through&nbsp;<Link id={`tools-marketing-ai-receptionist-smith-architecture-zapier${idSuffix}`} href="/tools/marketing/zapier" className="text-[#0B162A] hover:underline">Zapier</Link>&nbsp;and Make, Smith.ai extends compatibility to over 7,000 additional
         apps, covering just about every workflow a small business in South Florida might run. This means call
-        data, intake forms, and appointment bookings flow directly into your existing software, keeping records
+        data, intake forms, and <GlossaryLink slug="appointment-bookings" className="text-[#0B162A] hover:underline">appointment bookings</GlossaryLink> flow directly into your existing software, keeping records
         up to date without manual entry or copy-paste errors.</p>
       <p className="text-base text-white shadow-text pt-3">
         The platform also supports website and mobile app integration. Smith.ai can power live chat, capture
-        leads from web forms, and sync those interactions with
+        leads from <GlossaryLink slug="webforms" className="text-[#0B162A] hover:underline">web forms</GlossaryLink>, and sync those interactions with
         your&nbsp;CRM&nbsp;or
         marketing automation tools. For businesses running WordPress, Smith.ai even works with Ninja Forms to
         screen and qualify leads right from your site, passing on only those that meet your criteria.</p>

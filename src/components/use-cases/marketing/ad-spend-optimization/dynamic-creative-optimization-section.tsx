@@ -35,7 +35,7 @@ export default function DynamicCreativeOptimizationSection() {
       <p className="pt-3 text-base font-normal text-white shadow-text">
         Personalization&nbsp;is a core component of dynamic creative optimization. It involves tailoring ad content to meet the
         specific needs and preferences of individual users. This approach is more than just a buzzword; it&#39;s a practical
-        strategy to enhance customer experience and drive sales.</p>
+        strategy to enhance <GlossaryLink slug="customer-experience">customer experience</GlossaryLink> and drive sales.</p>
       <p className="pt-3 text-base font-normal text-white shadow-text">
         Tools like&nbsp;
         <Link id={`ad-spend-optimization-dco-jasper-ai${idSuffix}`}

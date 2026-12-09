@@ -13,7 +13,7 @@ export default function OverviewSection() {
       <p className="pt-3 text-base font-normal text-white shadow-text">Enter <GlossaryLink slug="marketing-automation">AI marketing systems</GlossaryLink>, a game-changer that streamlines these processes and frees up valuable time. By
         automating routine tasks, AI helps small businesses focus on what truly matters: building relationships and driving
         sales. With features like accelerated deployment and workflow configuration, AI empowers teams to execute marketing
-        campaigns more efficiently and effectively, reducing costs and enhancing customer satisfaction.
+        campaigns more efficiently and effectively, reducing costs and enhancing <GlossaryLink slug="customer-satisfaction">customer satisfaction</GlossaryLink>.
       </p>
       <p className="pt-3 text-base font-normal text-white shadow-text">For a shorter overview, read <Link id={`use-cases-marketing-overview-overview-blog${idSuffix}`} href="/blog/marketing/how-ai-marketing-systems-transform-small-business-growth" className="text-[#C83803] hover:underline">AI Marketing Systems for Growth</Link> on our blog.</p>
       <p className="pt-3 text-base font-normal text-white shadow-text">For a closer look at one part of an AI marketing system, read the <Link id={`use-cases-marketing-overview-overview-content-creation${idSuffix}`} href="/use-cases/marketing/marketing-automation-platforms" className="text-[#C83803] hover:underline">Marketing Automation Platforms (MAP)</Link> guide.</p>

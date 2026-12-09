@@ -9,7 +9,7 @@ export default function HowItWorksSection() {
         type into search engines, forums, and AI assistants. Instead of guessing what your audience wants to
         know, Frase pulls these questions from sources like Google’s People Also Ask, Reddit, Quora, and the
         prompts answer engines such as ChatGPT and Perplexity receive. This means every article, post, or
-        email starts with what your local prospects are actually searching for, not a generic list built from
+        email starts with what your local <GlossaryLink slug="prospects" className="text-[#0B162A] hover:underline">prospects</GlossaryLink> are actually searching for, not a generic list built from
         keywords alone.</p>
       <p className="text-base text-white shadow-text pt-3">
         Once Frase has the questions, it runs a live analysis of the search results for your topic. It reads

@@ -1,3 +1,4 @@
+import { GlossaryLink } from "@/components/glossary/glossary-link";
 
 export default function ComparingSection() {
   const body = (
@@ -54,7 +55,7 @@ export default function ComparingSection() {
         Finally, Tidio is built for the reality of small teams that cannot dedicate a person to chatbot
         management. The platform’s no-code setup, visual builders, and shared inbox mean that a team of three
         can deliver the kind of&nbsp;omnichannel&nbsp;support
-        that usually takes a team of ten. There is no need to train on custom scripts, maintain separate
+        that usually takes a team of ten. There is no need to train on <GlossaryLink slug="custom-script" className="text-[#0B162A] hover:underline">custom scripts</GlossaryLink>, maintain separate
         dashboards, or worry about missing leads because a message arrived on the “wrong” channel. In the
         South Florida market, where speed, context, and personal touch can make or break a sale, Tidio stands
         out by making advanced cross-platform automation practical for small businesses, not just big ones.</p>

@@ -9,7 +9,7 @@ export default function ChallengesSection() {
         dashboards and updating bids by hand, the less time you have to grow your business or serve customers.</p>
       <p className="text-base text-white shadow-text pt-3">
         The core problem is that most small businesses do not have the technical skills or resources to build and
-        maintain custom scripts or automation rules. Setting up automated checks inside Google or Microsoft Ads
+        maintain <GlossaryLink slug="custom-script">custom scripts</GlossaryLink> or automation rules. Setting up automated checks inside Google or Microsoft Ads
         requires a working knowledge of code, platform quirks, and constant updates as interfaces change. Without this,
         you are left to check reports manually, often after the damage is done. When a campaign spends too much on
         irrelevant clicks, or a landing page goes down, you may not notice until you have lost hundreds of dollars and

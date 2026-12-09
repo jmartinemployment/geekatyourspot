@@ -18,7 +18,7 @@ export default function LedeSection() {
         your list grows. Each week, you or your team are forced to choose between blasting everyone with the same
         message (and getting ignored), or spending hours customizing and sending emails one by one. Neither scales,
         and neither gives you the consistent pipeline you need. The cost is real: missed follow-ups, lost
-        appointments, and prospects you never see again.</p>
+        appointments, and <GlossaryLink slug="prospects">prospects</GlossaryLink> you never see again.</p>
       <p className="text-base text-white shadow-text pt-3">
         An automated, AI-assisted approach changes this for good. Instead of treating every contact the same, you
         send the right message at the right time, automatically. Triggers fire based on actions, interests, or

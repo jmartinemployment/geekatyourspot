@@ -34,7 +34,7 @@ export default function ChallengesSection() {
         Brand consistency also suffers in the manual approach. When you build each ad from scratch, it is easy to
         end up with mismatched colors, fonts, or messaging. The result is a feed of ads that look unprofessional or
         off-brand, reducing trust and making it harder to stand out. Worse, if the ad’s message does not match the <GlossaryLink slug="landing-page">landing
-        page</GlossaryLink>, <GlossaryLink slug="bounce-rate">bounce rates</GlossaryLink> spike as prospects lose
+        page</GlossaryLink>, <GlossaryLink slug="bounce-rate">bounce rates</GlossaryLink> spike as <GlossaryLink slug="prospects">prospects</GlossaryLink> lose
         confidence and leave before converting. Every mismatch is a lost sale.</p>
       <p className="text-base text-white shadow-text pt-3">
         Validation is the final, and often invisible, cost. Without a way to test which copy or image actually

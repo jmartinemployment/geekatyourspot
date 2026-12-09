@@ -1,10 +1,11 @@
+import { GlossaryLink } from "@/components/glossary/glossary-link";
 
 export default function DataMappingSection() {
   const body = (
     <>
       <p className="text-base text-white shadow-text pt-3">
         Deploying Lusha is not just about turning on an integration and hoping for the best. The structure of
-        your data, how fields are mapped, which attributes are kept, and how enrichment flows into
+        your data, how fields are mapped, which <GlossaryLink slug="attributes">attributes</GlossaryLink> are kept, and how enrichment flows into
         your&nbsp;CRM, determines whether your team gets real value or
         just another layer of noise. The mapping process is where most enrichment projects either pay off or
         fall apart, and Lusha’s evidence shows exactly what needs to be decided up front.</p>

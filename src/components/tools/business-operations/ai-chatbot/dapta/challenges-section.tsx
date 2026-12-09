@@ -26,7 +26,7 @@ export default function ChallengesSection() {
         answers depending on who is available. This is not just a <GlossaryLink slug="customer-service">customer service</GlossaryLink> issue. It is a direct hit
         to conversion rates and reputation.</p>
       <p className="text-base text-white shadow-text pt-3">
-        Manual appointment booking is another pain point. Prospects who want to book a service or meeting are
+        Manual appointment booking is another pain point. <GlossaryLink slug="prospects">Prospects</GlossaryLink> who want to book a service or meeting are
         sent back and forth between staff, or are left waiting for a call-back. The process is slow, and the
         window to secure the booking closes fast. In a market where customers expect instant confirmation, the
         back-and-forth costs real sales. Even when a booking is made, syncing it to the right calendar

@@ -6,12 +6,12 @@ export default function ArchitectureSection() {
       <p className="text-base text-white shadow-text pt-3">
         Nextiva’s architecture is designed for unified communication, one platform that brings together phone
         calls, SMS, web chat, video, email, and even social media. At its core, Nextiva runs as
-        an&nbsp;<GlossaryLink slug="omnichannel" className="text-[#0B162A] hover:underline">omnichannel</GlossaryLink>&nbsp;contact
-        center, connecting every channel your customers use into a single agent interface. This means your team
+        an&nbsp;<GlossaryLink slug="omnichannel" className="text-[#0B162A] hover:underline">omnichannel</GlossaryLink>&nbsp;<GlossaryLink slug="contact-center" className="text-[#0B162A] hover:underline">contact
+        center</GlossaryLink>, connecting every channel your customers use into a single <GlossaryLink slug="agent-interface" className="text-[#0B162A] hover:underline">agent interface</GlossaryLink>. This means your team
         sees the full picture for every customer, no matter how they reach out.</p>
       <p className="text-base text-white shadow-text pt-3">
-        The system does not just bolt together different tools. It natively supports multiple communication
-        channels, so calls, texts, chats, and emails all flow into the same workspace. This is backed by a
+        The system does not just bolt together different tools. It natively supports multiple <GlossaryLink slug="communication-channel" className="text-[#0B162A] hover:underline">communication
+        channels</GlossaryLink>, so calls, texts, chats, and emails all flow into the same workspace. This is backed by a
         unified inbox, giving teams a single place to manage every conversation. When a customer switches from a
         web chat to a phone call, the context follows them. Your staff do not have to ask the same questions
         twice or dig for old notes, the system shows the full interaction history, including any prior

@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { GlossaryLink } from "@/components/glossary/glossary-link";
 
 export default function ConfiguringSection() {
   const body = (idSuffix = "") => (
@@ -69,7 +70,7 @@ export default function ConfiguringSection() {
         box, Apollo is a toolkit. With the right configuration, it becomes a lead engine that runs itself.
         Geek @ Your Spot LLC brings the experience to know which rules matter, how to avoid common pitfalls (like
         over-scoring or under-filtering), and how to make Apollo work with your existing stack, so you do not
-        spend months tweaking settings or chasing support tickets.</p>
+        spend months tweaking settings or chasing <GlossaryLink slug="support-ticket" className="text-[#0B162A] hover:underline">support tickets</GlossaryLink>.</p>
       <p className="text-base text-white shadow-text pt-3">
         To sum up, configuring Apollo means setting up the filters, scoring models, and automation rules that
         fit your business, connecting your data sources, and extending the platform only where it adds real

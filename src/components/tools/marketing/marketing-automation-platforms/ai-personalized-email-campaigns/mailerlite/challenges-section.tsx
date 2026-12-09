@@ -16,7 +16,7 @@ export default function ChallengesSection() {
         gaps means lost trust and fewer conversions.</p>
       <p className="text-base text-white shadow-text pt-3">
         Mixing all interests into one list makes every campaign generic. A customer who just bought from you gets
-        the same offer as someone who never opened an email. Prospects interested in one service see promotions for
+        the same offer as someone who never opened an email. <GlossaryLink slug="prospects">Prospects</GlossaryLink> interested in one service see promotions for
         another. Over time, this drives unsubscribes and damages your <GlossaryLink slug="sender-reputation">sender
         reputation</GlossaryLink>. The team’s effort goes into damage control, fielding complaints, updating
         spreadsheets, and trying to remember who belongs in which group, rather than building relationships or

@@ -1,3 +1,4 @@
+import { GlossaryLink } from "@/components/glossary/glossary-link";
 export default function ArchitectureSection() {
   const body = (
     <>
@@ -40,7 +41,7 @@ export default function ArchitectureSection() {
       <p className="text-base text-white shadow-text pt-3">
         For teams that need to scale, Scalenut’s bulk draft creation and interlinking features allow for rapid
         production and site-wide optimization. The platform can generate multiple first drafts at once, all
-        aligned to the same brand guidelines, then link related articles to boost SEO and user engagement.
+        aligned to the same brand guidelines, then link related articles to boost SEO and <GlossaryLink slug="user-engagement" className="text-[#0B162A] hover:underline">user engagement</GlossaryLink>.
         Collaboration is built in, with options to share briefs, add writer notes, and manage feedback in one
         place.</p>
       <p className="text-base text-white shadow-text pt-3">

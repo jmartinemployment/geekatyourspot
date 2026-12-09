@@ -58,7 +58,7 @@ export default function ConfiguringSection() {
         and engaging prompts, further streamlining campaign setup.</p>
       <p className="text-base text-white shadow-text pt-3">
         On extensibility, HyperWrite is primarily a configuration-driven platform rather than one that exposes
-        a developer-facing&nbsp;<GlossaryLink slug="api" className="text-[#0B162A] hover:underline">API</GlossaryLink>&nbsp;or scripting SDK for deep
+        a developer-facing&nbsp;<GlossaryLink slug="api" className="text-[#0B162A] hover:underline">API</GlossaryLink>&nbsp;or scripting <GlossaryLink slug="software-development-kit" className="text-[#0B162A] hover:underline">SDK</GlossaryLink> for deep
         custom integrations. Its main extension mechanism is the Chrome browser extension, which brings
         AI-powered drafting and completion to any web app. While it integrates with web access and third-party
         plugins, it does not require or support custom code for most small business use-cases. This lowers the

@@ -1,3 +1,4 @@
+import { GlossaryLink } from "@/components/glossary/glossary-link";
 
 
 export default function ToolsSection() {
@@ -24,7 +25,7 @@ export default function ToolsSection() {
         significantly reducing time-to-value for organizations. Our expertise in data model design ensures optimal mapping
         of financial data, such as aligning cash inflows and outflows with business-specific categories. We configure
         Anaplan workflows to automate approval processes and scenario planning, enhancing decision-making speed and
-        accuracy. Additionally, our team can develop custom scripts using Anaplan&#39;s API to tailor integrations with
+        accuracy. Additionally, our team can develop <GlossaryLink slug="custom-script">custom scripts</GlossaryLink> using Anaplan&#39;s API to tailor integrations with
         existing systems, ensuring seamless data flow and enhanced forecasting capabilities.</p>
       <h3 id={`adaptive-insights${idSuffix}`} className="text-white pt-2 text-[5vw] sm:text-3xl lg:text-3xl leading-[0.95] font-black font-[var(--font-sora)] shadow-text">Adaptive Insights</h3>
       <p className="pt-3 text-base font-normal text-white shadow-text">Adaptive Insights is a business planning cloud platform that offers powerful tools for budgeting, forecasting, and

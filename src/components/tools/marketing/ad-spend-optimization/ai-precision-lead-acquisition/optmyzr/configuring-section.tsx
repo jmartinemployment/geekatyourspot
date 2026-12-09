@@ -1,3 +1,4 @@
+import { GlossaryLink } from "@/components/glossary/glossary-link";
 export default function ConfiguringSection() {
   const body = (idSuffix = "") => (
     <>
@@ -64,7 +65,7 @@ export default function ConfiguringSection() {
         reverse-engineer a technical setup. The platform is designed for ongoing change: you can modify rules, add new
         automation, or expand coverage as your business grows, without starting over or breaking what already works.</p>
       <p className="text-base text-white shadow-text pt-3">
-        There is no SDK or open developer API for building your own modules from scratch, Optmyzr is a
+        There is no <GlossaryLink slug="software-development-kit" className="text-[#0B162A] hover:underline">SDK</GlossaryLink> or open developer API for building your own modules from scratch, Optmyzr is a
         configuration-driven platform. The extension points are through data import (like spreadsheets) and enhanced
         scripts, not through custom coding. This is a deliberate design choice: it keeps the system accessible to
         non-developers and focused on business logic, not technical plumbing. For most small businesses, this is a

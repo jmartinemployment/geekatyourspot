@@ -42,7 +42,7 @@ export default function ConfiguringSection() {
         difference between a process that runs and one that falls apart the moment someone is out sick.</p>
       <p className="text-base text-white shadow-text pt-3">
         Imagine’s extension mechanism is workflow-first, not code-first. Instead of an
-        open&nbsp;<GlossaryLink slug="api" className="text-[#0B162A] hover:underline">API</GlossaryLink>&nbsp;or scripting SDK, the primary way to extend
+        open&nbsp;<GlossaryLink slug="api" className="text-[#0B162A] hover:underline">API</GlossaryLink>&nbsp;or scripting <GlossaryLink slug="software-development-kit" className="text-[#0B162A] hover:underline">SDK</GlossaryLink>, the primary way to extend
         Imagine is by building and modifying node-based workflows on its canvas. For most small businesses,
         this is an advantage: you do not need to write code or hire a developer to adapt the system. If you
         need to automate a new kind of content, add a step for a new format, or change the approval path, you

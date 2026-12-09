@@ -19,7 +19,7 @@ export default function SequenceSection() {
         Next comes the&nbsp;data quality&nbsp;assessment.
         This is where most teams hit their first reality check. You need to pull together every source of
         content data you have, past blog posts, performance analytics, keyword lists, campaign results, and
-        even customer feedback. The team maps where this data lives, how clean or messy it is, and what needs
+        even <GlossaryLink slug="customer-feedback">customer feedback</GlossaryLink>. The team maps where this data lives, how clean or messy it is, and what needs
         to be standardized. At this point, the project lead will spot gaps, missing metadata, duplicate
         topics, or untagged assets, that will block automation or make recommendations unreliable. Cleaning
         this up is tedious but non-negotiable. Without it, the best AI platform in the world will spit out

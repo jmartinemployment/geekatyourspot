@@ -29,8 +29,8 @@ export default function HowItWorksSection() {
         This hands-off execution is not a theoretical promise. Zamp’s managed approach means your team’s role is
         oversight and approval, not daily coordination, follow-up, or troubleshooting. Even when your sales
         channels or tax rules change, such as a Shopify update or a new state law, Zamp incorporates those
-        changes into its workflows automatically. You do not have to reconfigure settings or chase down support
-        tickets.</p>
+        changes into its workflows automatically. You do not have to reconfigure settings or chase down <GlossaryLink slug="support-ticket" className="text-[#0B162A] hover:underline">support
+        tickets</GlossaryLink>.</p>
       <p className="text-base text-white shadow-text pt-3">
         For a business that has just crossed into multi-state nexus, this means no more guessing about when to
         register, which rates to apply, or how to file in states with unique rules. Zamp’s system covers all

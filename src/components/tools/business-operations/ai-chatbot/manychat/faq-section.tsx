@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { GlossaryLink } from "@/components/glossary/glossary-link";
 
 export default function FaqSection() {
   return (
@@ -26,7 +27,7 @@ export default function FaqSection() {
             </h3>
             <p className="text-base text-white shadow-text pt-3">
               Manychat requires an Instagram Business or Creator account, a Facebook Business Page, or a
-              WhatsApp Business account. It cannot be used with personal profiles or private Facebook Groups
+              {" "}<GlossaryLink slug="whatsapp-business-account">WhatsApp Business account</GlossaryLink>. It cannot be used with personal profiles or private Facebook Groups
               because Meta only allows messaging automation for commercial entities.</p>
             <hr className="border-t-1 border-[#C83803] my-6 text-[#C83803] w-full" />
             <h3 className="text-white pt-2 text-[5vw] sm:text-3xl lg:text-3xl leading-[0.95] font-black font-[var(--font-sora)] shadow-text">

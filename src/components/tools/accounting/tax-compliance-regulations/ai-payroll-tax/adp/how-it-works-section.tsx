@@ -1,3 +1,4 @@
+import { GlossaryLink } from "@/components/glossary/glossary-link";
 export default function HowItWorksSection() {
   const body = (
     <>
@@ -31,7 +32,7 @@ export default function HowItWorksSection() {
       <p className="text-base text-white shadow-text pt-3">
         The heart of ADP’s step-by-step process is its combination of automation and expert support. If the
         system flags a classification risk or a payroll tax issue, owners get 24/7 access to certified payroll
-        and compliance practitioners. This is not a generic help desk; it is live, dedicated support that can
+        and compliance practitioners. This is not a generic <GlossaryLink slug="help-desk" className="text-[#0B162A] hover:underline">help desk</GlossaryLink>; it is live, dedicated support that can
         walk through a payroll crisis in real time. If the Miami HVAC owner from the opening example runs into a
         sudden audit or a flagged overtime payment, ADP’s team is ready to step in and resolve it, not just
         point to a help article.</p>

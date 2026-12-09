@@ -1,9 +1,10 @@
+import { GlossaryLink } from "@/components/glossary/glossary-link";
 export default function HowItWorksSection() {
   const body = (
     <>
       <p className="text-base text-white shadow-text pt-3">
         Nextiva is built to remove the chaos of missed calls, lost chats, and scattered messages for small
-        businesses. Its core engine brings every customer touchpoint, phone, SMS, and web chat, into a single,
+        businesses. Its core engine brings every <GlossaryLink slug="customer-touchpoint" className="text-[#0B162A] hover:underline">customer touchpoint</GlossaryLink>, phone, SMS, and web chat, into a single,
         AI-managed workspace. This is not just a digital receptionist that picks up the phone. It is an
         orchestrator that listens, responds, books, and logs every interaction, all at once, with no gaps
         between channels.</p>

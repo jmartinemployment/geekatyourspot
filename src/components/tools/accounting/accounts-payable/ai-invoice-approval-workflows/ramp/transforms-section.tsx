@@ -15,8 +15,8 @@ export default function TransformsSection() {
         expertise.</p>
       <p className="text-base text-white shadow-text pt-3">
         Ramp&#39;s smart approval workflows further streamline processes by routing bills to the appropriate
-        stakeholders based on predefined criteria such as amount, vendor type, or department. This intelligent
-        routing ensures that invoices reach the right decision-makers without unnecessary delays. By
+        stakeholders based on predefined criteria such as amount, vendor type, or department. This <GlossaryLink slug="intelligent-routing" className="text-[#0B162A] hover:underline">intelligent
+        routing</GlossaryLink> ensures that invoices reach the right decision-makers without unnecessary delays. By
         automating these workflows, Ramp reduces the time spent waiting for approvals and minimizes the chance
         of bottlenecks.</p>
       <p className="text-base text-white shadow-text pt-3">

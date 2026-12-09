@@ -1,3 +1,4 @@
+import { GlossaryLink } from "@/components/glossary/glossary-link";
 
 export default function DataMappingSection() {
   const body = (
@@ -11,7 +12,7 @@ export default function DataMappingSection() {
         The first decision is which data sources to connect. Factors is strongest when it sits at the center
         of your sales and marketing stack. That means pulling in website
         activity,&nbsp;CRM&nbsp;records, ad platform signals, and
-        communication channels like Slack or Teams. The more complete the picture, the more accurate the
+        {" "}<GlossaryLink slug="communication-channel">communication channels</GlossaryLink> like Slack or Teams. The more complete the picture, the more accurate the
         scoring and attribution. For many teams, this starts with connecting Salesforce or HubSpot, then
         layering in LinkedIn Ads, Google Ads, and website analytics. If you use Segment CDP, connecting it
         extends visitor identity enrichment and intent tracking across all digital touchpoints.</p>

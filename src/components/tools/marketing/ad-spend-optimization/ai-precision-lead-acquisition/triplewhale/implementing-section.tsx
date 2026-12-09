@@ -14,7 +14,7 @@ export default function ImplementingSection() {
         go-live dates.</p>
       <p className="text-base text-white shadow-text pt-3">
         Triplewhale&rsquo;s setup process is designed to avoid the slowdowns that plague manual reporting tools or
-        generic analytics platforms. Instead of building a new data pipeline from scratch or writing custom scripts,
+        generic analytics platforms. Instead of building a new data pipeline from scratch or writing <GlossaryLink slug="custom-script">custom scripts</GlossaryLink>,
         most South Florida small businesses can use the product&rsquo;s native Shopify connection and direct ad platform
         integrations. This means no waiting for a developer to build a connector, and no need to clean up data exports
         before you see your first reports. For teams used to exporting CSVs and stitching together spreadsheets, the

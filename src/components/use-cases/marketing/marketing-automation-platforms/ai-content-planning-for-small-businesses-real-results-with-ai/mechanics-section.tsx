@@ -41,7 +41,7 @@ export default function MechanicsSection() {
         guidelines.&nbsp;<Link id={`use-cases-marketing-ai-content-planning-mechanics-scalenut${idSuffix}`} href="/tools/marketing/marketing-automation-platforms/ai-content-planning/scalenut" className="text-[#0B162A] hover:underline">Scalenut</Link>&nbsp;comes
         in where cross-channel execution matters. It automates the build-out of clusters, deep, interconnected
         webs of content that signal authority to both Google and AI engines. It also tracks your citation
-        share on platforms like ChatGPT, so you see in real time whether your brand is becoming the answer,
+        share on platforms like <GlossaryLink slug="chatgpt" className="text-[#0B162A] hover:underline">ChatGPT</GlossaryLink>, so you see in real time whether your brand is becoming the answer,
         not just another search result.</p>
       <p className="text-base text-white shadow-text pt-3">
         Once the plan is set and the architecture is in place, the final phase is pilot implementation. Here,

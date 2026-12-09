@@ -1,3 +1,4 @@
+import { GlossaryLink } from "@/components/glossary/glossary-link";
 export default function DataMappingSection() {
   const body = () => (
     <>
@@ -10,7 +11,7 @@ export default function DataMappingSection() {
         LocaliQ&rsquo;s platform is designed to bring together every touchpoint, calls, web forms, chats, and CRM
         entries, into a single, unified record. Geek @ Your Spot works with you at deployment to identify every channel
         where a lead can enter: Google Search, Meta Lead Ads, your website&rsquo;s contact form, phone calls, and even
-        SMS. Each source is mapped so LocaliQ can track not just the volume of leads, but which campaign, ad group, and
+        SMS. Each source is mapped so LocaliQ can track not just the volume of leads, but which campaign, <GlossaryLink slug="ad-group">ad group</GlossaryLink>, and
         keyword generated them. This is not a generic import; it is a targeted mapping that connects your actual
         marketing spend to the moments that matter, phone calls, booked appointments, or sales.</p>
       <p className="text-base text-white shadow-text pt-3">

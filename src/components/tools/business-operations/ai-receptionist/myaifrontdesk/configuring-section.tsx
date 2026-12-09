@@ -5,7 +5,7 @@ export default function ConfiguringSection() {
     <>
       <p className="text-base text-white shadow-text pt-3">
         Setting up My AI Front Desk is not just about plugging in a tool and letting it run. The real work, and
-        the difference between a generic voice bot and a true AI Receptionist, happens in how you
+        the difference between a generic <GlossaryLink slug="voice-bot" className="text-[#0B162A] hover:underline">voice bot</GlossaryLink> and a true AI Receptionist, happens in how you
         configure its rules, automations, and integrations to reflect your business, your priorities, and your
         workflow. My AI Front Desk is designed for configuration, not code: you set the logic, the content, and
         the escalation paths that turn it from a script reader into a real extension of your team.</p>

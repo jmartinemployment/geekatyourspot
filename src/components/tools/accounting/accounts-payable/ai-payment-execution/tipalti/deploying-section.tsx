@@ -1,3 +1,4 @@
+import { GlossaryLink } from "@/components/glossary/glossary-link";
 
 export default function DeployingSection() {
   const body = (
@@ -28,7 +29,7 @@ export default function DeployingSection() {
       <p className="text-base text-white shadow-text pt-3">
         Training and support are integral to a successful deployment. Geek @ Your Spot LLC provides comprehensive
         training sessions to ensure that your team is comfortable using Tipalti&#39;s features. This training
-        covers everything from navigating the user interface to managing supplier data and executing payments.
+        covers everything from navigating the <GlossaryLink slug="user-interface" className="text-[#0B162A] hover:underline">user interface</GlossaryLink> to managing supplier data and executing payments.
         Ongoing support is also available to address any issues that arise post-implementation, ensuring that
         your operations remain smooth and efficient.</p>
       <p className="text-base text-white shadow-text pt-3">

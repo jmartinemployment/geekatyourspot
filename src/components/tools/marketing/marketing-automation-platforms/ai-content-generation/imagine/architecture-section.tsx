@@ -1,3 +1,4 @@
+import { GlossaryLink } from "@/components/glossary/glossary-link";
 export default function ArchitectureSection() {
   const body = (
     <>
@@ -12,7 +13,7 @@ export default function ArchitectureSection() {
         campaign rollout. Workflows can include over 50 AI nodes, and the platform is optimized to handle even
         complex, multi-format pipelines with hundreds of steps. For example, a fashion retailer can build a
         workflow that starts with a ghost mannequin photo, applies style transfer for brand consistency,
-        generates on-model shots for every SKU, and then outputs images for web, catalog, and social, all in a
+        generates on-model shots for every <GlossaryLink slug="stock-keeping-unit" className="text-[#0B162A] hover:underline">SKU</GlossaryLink>, and then outputs images for web, catalog, and social, all in a
         single, repeatable process.</p>
       <p className="text-base text-white shadow-text pt-3">
         Brand governance is a first-class feature in Imagine. The Brand Kit system centralizes your logos,

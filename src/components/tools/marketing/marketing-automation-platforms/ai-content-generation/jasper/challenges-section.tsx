@@ -1,3 +1,4 @@
+import { GlossaryLink } from "@/components/glossary/glossary-link";
 export default function ChallengesSection() {
   const body = (
     <>
@@ -14,7 +15,7 @@ export default function ChallengesSection() {
         with the credibility or consistency you want. The alternative is piecemeal work: one person writes a
         blog post in a rush, another handles the Facebook page, and someone else sends out an email campaign.
         The result is a patchwork of messages that do not sound like they came from the same company.
-        Prospects notice. Instead of building trust, your brand comes across as scattered or forgettable.</p>
+        {" "}<GlossaryLink slug="prospects">Prospects</GlossaryLink> notice. Instead of building trust, your brand comes across as scattered or forgettable.</p>
       <p className="text-base text-white shadow-text pt-3">
         This lack of coordination does more than damage your image. When updates get skipped, your website and
         social profiles go quiet. The pipeline for new leads dries up. You end up in a cycle where you only

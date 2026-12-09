@@ -139,7 +139,7 @@ export default function FaqSection() {
             <p className="text-base text-white shadow-text pt-3">
               Yes, Upflow&#39;s forecasting data can be queried live into
               external&nbsp;<GlossaryLink slug="ai">AI</GlossaryLink>&nbsp;systems through the Upflow MCP server. This
-              allows businesses to leverage AI tools like Claude and ChatGPT to analyze forecasts and gain insights,
+              allows businesses to leverage AI tools like <GlossaryLink slug="claude-ai">Claude</GlossaryLink> and <GlossaryLink slug="chatgpt">ChatGPT</GlossaryLink> to analyze forecasts and gain insights,
               enhancing decision-making with real-time data.</p>
           </div>
         </div>

@@ -1,3 +1,4 @@
+import { GlossaryLink } from "@/components/glossary/glossary-link";
 export default function StatusQuoSection() {
   const body = (
     <>
@@ -12,7 +13,7 @@ export default function StatusQuoSection() {
         said what, when, and on which platform. When a prospect comes back a day later, the team wastes more
         time searching for context, piecing together notes, or, worse, asking the same questions again. This
         is not just a drain on morale; it is a drain on payroll. The time spent managing fragmented
-        conversations is time taken away from actual selling, operations, and customer support.</p>
+        conversations is time taken away from actual selling, operations, and <GlossaryLink slug="customer-support" className="text-[#0B162A] hover:underline">customer support</GlossaryLink>.</p>
       <p className="text-base text-white shadow-text pt-3">
         Then, there is the error rate. Manual data entry is the breeding ground for mistakes, misspelled
         names, lost phone numbers, or incorrect service details. BotPenguin and Dapta both target this pain,

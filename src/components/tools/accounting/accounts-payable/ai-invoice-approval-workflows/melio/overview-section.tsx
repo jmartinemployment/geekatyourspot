@@ -44,7 +44,7 @@ export default function OverviewSection() {
       <p className="text-base text-white shadow-text pt-3">
         For small businesses in West Palm Beach, Broward, and Miami-Dade counties, adopting AI invoice approval workflows can be a game-changer. It means no more chasing down approvals through Slack or waiting for
         someone in a different time zone to check their email. Instead, business owners can focus on growth
-        and customer satisfaction, knowing their&nbsp;
+        and <GlossaryLink slug="customer-satisfaction">customer satisfaction</GlossaryLink>, knowing their&nbsp;
         <GlossaryLink slug="accounts-payable">accounts payable</GlossaryLink>&nbsp;process is running smoothly
         and efficiently. This shift not only saves time but also enhances compliance and provides peace of
         mind, ensuring that every payment is processed accurately and on time.</p>

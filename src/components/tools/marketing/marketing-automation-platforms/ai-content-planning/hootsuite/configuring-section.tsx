@@ -1,3 +1,4 @@
+import { GlossaryLink } from "@/components/glossary/glossary-link";
 
 export default function ConfiguringSection() {
   const body = (
@@ -50,15 +51,15 @@ export default function ConfiguringSection() {
       <p className="text-base text-white shadow-text pt-3">
         When Geek @ Your Spot LLC implements Hootsuite, the focus is on mapping your real-world workflow to these
         rules and automations. The team works with you to define who needs to approve what, how content should
-        be routed, what triggers a notification, and how to connect your existing communication channels. Data
+        be routed, what triggers a notification, and how to connect your existing <GlossaryLink slug="communication-channel" className="text-[#0B162A] hover:underline">communication channels</GlossaryLink>. Data
         mapping is handled upfront, so every piece of content is tagged, categorized, and ready for analytics
         and reporting from day one. If your team is used to working in Slack or Teams, the integration is set
         up so you do not have to change your habits, Hootsuite meets you where you already are.</p>
       <p className="text-base text-white shadow-text pt-3">
         For small businesses in South Florida, this level of configuration means you can go from a scattered,
         error-prone process to a system where content moves automatically from idea to draft to approval to
-        publish, with every step visible and auditable. You do not need to hire a developer or build custom
-        scripts, Hootsuite’s automation and extension options are designed for business users, not engineers.
+        publish, with every step visible and auditable. You do not need to hire a developer or build <GlossaryLink slug="custom-script" className="text-[#0B162A] hover:underline">custom
+        scripts</GlossaryLink>, Hootsuite’s automation and extension options are designed for business users, not engineers.
         The result is a content workflow that scales with your team, keeps your brand safe, and delivers a
         steady stream of high-performing posts without the chaos of manual management.</p>
     </>

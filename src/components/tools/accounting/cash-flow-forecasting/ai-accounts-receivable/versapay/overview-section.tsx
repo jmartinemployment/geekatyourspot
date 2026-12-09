@@ -27,7 +27,7 @@ export default function OverviewSection() {
         clarity and control.</p>
       <p className="text-base text-white shadow-text pt-3">
         For small businesses in South Florida, adopting an AI accounts receivable system can lead to
-        significant improvements in efficiency and customer satisfaction. By reducing manual workloads and errors,
+        significant improvements in efficiency and <GlossaryLink slug="customer-satisfaction">customer satisfaction</GlossaryLink>. By reducing manual workloads and errors,
         these systems free up resources, allowing business owners to focus on growth and innovation. They transform
         accounts receivable from a burdensome task into a streamlined, efficient process that supports better cash
         flow management and financial health.</p>

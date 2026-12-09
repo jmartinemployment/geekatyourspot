@@ -49,7 +49,7 @@ export default function FaqSection() {
             </h3>
             <p className="text-base text-white shadow-text pt-3">
               Yes. Anyword includes MCP connectors so you can use its performance predictions, talking points,
-              and brand voices directly in tools like ChatGPT, Notion, and Google Gemini.</p>
+              and brand voices directly in tools like <GlossaryLink slug="chatgpt">ChatGPT</GlossaryLink>, Notion, and Google <GlossaryLink slug="gemini">Gemini</GlossaryLink>.</p>
             <hr className="border-t-1 border-[#C83803] my-6 text-[#C83803] w-full" />
             <h3 className="text-white pt-2 text-[5vw] sm:text-3xl lg:text-3xl leading-[0.95] font-black font-[var(--font-sora)] shadow-text">
               Is there an Anyword Chrome Extension?

@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { GlossaryLink } from "@/components/glossary/glossary-link";
 
 export default function ScoringModelSection() {
   const body = (idSuffix = "") => (
@@ -16,7 +17,7 @@ export default function ScoringModelSection() {
         Define Positive Criteria
       </h3>
       <p className="pt-3 text-base font-normal text-white shadow-text">
-        Positive criteria in a scoring model highlight attributes that increase the likelihood of a lead converting into a customer. These include factors such as geographic fit, business type alignment, and specific engagement actions.
+        Positive criteria in a scoring model highlight <GlossaryLink slug="attributes" className="text-[#0B162A] hover:underline">attributes</GlossaryLink> that increase the likelihood of a lead converting into a customer. These include factors such as geographic fit, business type alignment, and specific engagement actions.
       </p>
       <ul className="list-disc list-outside pl-3 space-y-2 text-base font-normal text-white shadow-text pt-3">
         <li>Fit - Inside service area: +15 points</li>

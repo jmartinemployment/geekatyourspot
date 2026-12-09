@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { GlossaryLink } from "@/components/glossary/glossary-link";
 
 export default function HowItWorksSection() {
   const body = (idSuffix = "") => (
@@ -43,7 +44,7 @@ export default function HowItWorksSection() {
         written to your analytics or outbound workflows. If a caller texts &quot;BOOK&quot; or another keyword,
         the AI starts the booking workflow immediately, without waiting for a human to reply.</p>
       <p className="text-base text-white shadow-text pt-3">
-        My AI Front Desk is not just for phone calls. It handles web chat, SMS, and even web form submissions.
+        My AI Front Desk is not just for phone calls. It handles web chat, SMS, and even <GlossaryLink slug="webforms" className="text-[#0B162A] hover:underline">web form</GlossaryLink> submissions.
         When a visitor fills out a form on your site, the AI can call them back within a minute, confirm project
         details, and book a visit or consultation while the lead is still warm. If the lead does not answer, the
         system follows up with a text and a retry schedule, so no inquiry falls through the cracks.</p>

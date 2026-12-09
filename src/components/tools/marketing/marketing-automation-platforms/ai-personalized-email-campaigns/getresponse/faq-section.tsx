@@ -1,3 +1,4 @@
+import { GlossaryLink } from "@/components/glossary/glossary-link";
 export default function FaqSection() {
   return (
     <section className="min-h-screen bg-[#024059] text-white py-5">
@@ -166,7 +167,7 @@ export default function FaqSection() {
               Can I use ChatGPT or Claude with GetResponse?
             </h3>
             <p className="text-base text-white shadow-text pt-3">
-              Yes. GetResponse MCP lets you connect AI assistants like ChatGPT or Claude to certain account data and
+              Yes. GetResponse MCP lets you connect AI assistants like <GlossaryLink slug="chatgpt">ChatGPT</GlossaryLink> or <GlossaryLink slug="claude-ai">Claude</GlossaryLink> to certain account data and
               tools. You can use them to find contacts, review newsletter results, and create drafts for things like
               landing pages, invitation emails, and welcome messages from a single prompt.</p>
           </div>

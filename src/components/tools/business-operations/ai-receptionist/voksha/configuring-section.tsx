@@ -32,7 +32,7 @@ export default function ConfiguringSection() {
         do not count against your plan. You do not have to set up complex blocklists or rules for this, Voksha
         handles it in the background, so your staff only deals with real callers.</p>
       <p className="text-base text-white shadow-text pt-3">
-        There is no open&nbsp;<GlossaryLink slug="api" className="text-[#0B162A] hover:underline">API</GlossaryLink>&nbsp;or developer SDK in Voksha’s
+        There is no open&nbsp;<GlossaryLink slug="api" className="text-[#0B162A] hover:underline">API</GlossaryLink>&nbsp;or developer <GlossaryLink slug="software-development-kit" className="text-[#0B162A] hover:underline">SDK</GlossaryLink> in Voksha’s
         published documentation. The extension mechanism is configuration: you control what happens on each call
         by describing the flow in the dashboard, not by writing code or integrating custom logic. Where
         integrations exist, such as with Dentrix for dental practices, setup is handled through Voksha support

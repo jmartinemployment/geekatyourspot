@@ -15,7 +15,7 @@ export default function OverviewSection() {
         This is the reality for most small businesses in Miami-Dade, Broward, and West Palm Beach. Time and cash are tight.
         Eighty percent of the effort goes into chasing dead or cold leads, while nearly all the best-fit
         website visitors slip away without a trace. The result? Sales teams waste their days working stale
-        lists, while high-intent prospects, those who actually read your pricing page or dig into your case
+        lists, while high-intent <GlossaryLink slug="prospects">prospects</GlossaryLink>, those who actually read your pricing page or dig into your case
         studies, leave forever, never even showing up in
         your&nbsp;<GlossaryLink slug="crm">CRM</GlossaryLink>. The cost is real: lost deals, wasted ad spend,
         and a pipeline that never quite fills.</p>

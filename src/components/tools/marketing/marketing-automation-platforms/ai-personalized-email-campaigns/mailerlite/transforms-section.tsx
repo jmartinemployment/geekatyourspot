@@ -77,8 +77,8 @@ export default function TransformsSection() {
         your team. Errors drop, follow-up is immediate and consistent, and every subscriber gets a message that
         feels relevant to them. For a small business, this is the only way to run professional, data-driven email
         marketing without hiring more staff or buying an enterprise platform. MailerLite puts the tools of big
-        brands within reach of local teams, so you can compete, and win, on relevance, speed, and customer
-        experience.</p>
+        brands within reach of local teams, so you can compete, and win, on relevance, speed, and <GlossaryLink slug="customer-experience" className="text-[#0B162A] hover:underline">customer
+        experience</GlossaryLink>.</p>
     </>
   );
 

@@ -55,7 +55,7 @@ export default function ArchitectureSection() {
       <p className="text-base text-white shadow-text pt-3">
         For South Florida businesses, the real advantage is that Jirav’s architecture allows you to scale up
         your planning and reporting without scaling up your finance team. The platform’s automation,
-        driver-based logic, and live integration mean you can handle more complexity, more SKUs, more locations,
+        driver-based logic, and live integration mean you can handle more complexity, more <GlossaryLink slug="stock-keeping-unit" className="text-[#0B162A] hover:underline">SKUs</GlossaryLink>, more locations,
         more scenarios, without adding headcount. The data never leaves the platform for manual re-entry, so
         errors and version confusion drop sharply.</p>
     </>

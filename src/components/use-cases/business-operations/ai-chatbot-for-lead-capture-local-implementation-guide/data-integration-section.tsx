@@ -1,3 +1,4 @@
+import { GlossaryLink } from "@/components/glossary/glossary-link";
 
 export default function DataIntegrationSection() {
   const body = (
@@ -43,10 +44,10 @@ export default function DataIntegrationSection() {
         lightweight. The payoff is simple: the business always has what it needs to follow up, and no one is
         left digging through old DMs looking for a lost phone number.</p>
       <p className="text-base text-white shadow-text pt-3">
-        Some teams want to handle complex customer questions or support tickets right in chat. This is where
+        Some teams want to handle complex customer questions or <GlossaryLink slug="support-ticket" className="text-[#0B162A] hover:underline">support tickets</GlossaryLink> right in chat. This is where
         Tidio’s strength comes in, it connects its conversational AI directly to your knowledge base or help
         center, so the bot can answer from your real business facts, not just canned lines. When a customer
-        asks something outside the script, Tidio’s AI agent can pull the answer from your support content, and
+        asks something outside the script, Tidio’s <GlossaryLink slug="ai-agent" className="text-[#0B162A] hover:underline">AI agent</GlossaryLink> can pull the answer from your support content, and
         if it cannot, it hands off the conversation to a human with the context intact. That keeps the
         workflow smooth and avoids making the customer repeat themselves.</p>
       <p className="text-base text-white shadow-text pt-3">

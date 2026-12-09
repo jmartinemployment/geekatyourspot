@@ -1,3 +1,4 @@
+import { GlossaryLink } from "@/components/glossary/glossary-link";
 
 export default function ConfiguringSection() {
   const body = (
@@ -27,7 +28,7 @@ export default function ConfiguringSection() {
         automation is not just about reducing workload; it also increases accuracy by minimizing human error. Geek @ Your Spot LLC configures these automation processes to align with your business&#39;s unique needs, ensuring
         that the right data is processed at the right time.</p>
       <p className="text-base text-white shadow-text pt-3">
-        While Clockwork does not have an extension mechanism like APIs or SDKs, its powerful configuration options
+        While Clockwork does not have an extension mechanism like APIs or <GlossaryLink slug="software-development-kit" className="text-[#0B162A] hover:underline">SDKs</GlossaryLink>, its powerful configuration options
         allow for significant customization within its framework. This means that while you cannot extend Clockwork
         with external scripts, its built-in capabilities are robust enough to handle a wide range of financial
         tasks. Geek @ Your Spot LLC&#39;s role is to ensure that these configurations are set up correctly, allowing

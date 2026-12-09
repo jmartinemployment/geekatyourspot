@@ -18,7 +18,7 @@ export default function LedeSection() {
         lose track of warm leads, and let your competition look sharper and faster in every inbox. If you are still
         segmenting lists or writing variations by hand, you are paying for manual work that an AI-enabled platform
         can do in minutes, and doing it with less accuracy and a higher risk of mistakes. When your best customers
-        get the same pitch as your coldest prospects, your emails land in spam or get ignored, and your marketing
+        get the same pitch as your coldest <GlossaryLink slug="prospects">prospects</GlossaryLink>, your emails land in spam or get ignored, and your marketing
         budget goes further for your competitors instead.</p>
       <p className="text-base text-white shadow-text pt-3">
         This matters most for small and mid-sized businesses in Miami-Dade, Broward, and Palm Beach counties that

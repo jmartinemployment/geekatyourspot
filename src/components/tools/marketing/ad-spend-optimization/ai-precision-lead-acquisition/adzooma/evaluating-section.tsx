@@ -29,7 +29,7 @@ export default function EvaluatingSection() {
         Adzooma is not a fit for businesses that want deep custom development, API-level integrations, or scripting. It
         is a configuration-driven tool: all customization is done through its dashboard, not code. This keeps the
         platform simple and reliable for small teams, but means it is not the right choice if your workflow depends on
-        custom scripts or external automation. For most South Florida small businesses, this is a strength rather than a
+        {" "}<GlossaryLink slug="custom-script" className="text-[#0B162A] hover:underline">custom scripts</GlossaryLink> or external automation. For most South Florida small businesses, this is a strength rather than a
         weakness: you get a stable, low-maintenance system that does not require technical staff to keep running.</p>
       <p className="text-base text-white shadow-text pt-3">
         The pricing model&rsquo;s key strength is predictability. You can start for free and only pay if you need faster

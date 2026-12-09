@@ -1,3 +1,4 @@
+import { GlossaryLink } from "@/components/glossary/glossary-link";
 
 export default function FaqSection() {
   return (
@@ -71,14 +72,14 @@ export default function FaqSection() {
             </h3>
             <p className="text-base text-white shadow-text pt-3">
               Yes, Cash Flow Frog supports MCP (Model Context Protocol), allowing users to link the app directly
-              to&nbsp;AI&nbsp;tools like Claude, ChatGPT, Microsoft Copilot, or
-              Gemini. This integration enables you to interact with your forecasts through plain conversation.</p>
+              to&nbsp;AI&nbsp;tools like <GlossaryLink slug="claude-ai">Claude</GlossaryLink>, ChatGPT, Microsoft Copilot, or
+              {" "}<GlossaryLink slug="gemini">Gemini</GlossaryLink>. This integration enables you to interact with your forecasts through plain conversation.</p>
             <hr className="border-t-1 border-[#C83803] my-6 text-[#C83803] w-full" />
             <h3 className="text-white pt-2 text-[5vw] sm:text-3xl lg:text-3xl leading-[0.95] font-black font-[var(--font-sora)] shadow-text">
               How does the AI interface work?
             </h3>
             <p className="text-base text-white shadow-text pt-3">
-              Cashflowfrog allows you to manage your cash flow by talking to AI. You can connect AI agents like Claude,
+              Cashflowfrog allows you to manage your cash flow by talking to AI. You can connect <GlossaryLink slug="ai-agent">AI agents</GlossaryLink> like Claude,
               ChatGPT, Copilot, or Gemini to work with your forecast through plain conversation. Ask questions or run
               scenarios, and your cash flow forecast updates instantly as you chat. This means you can make adjustments
               and see the changes reflected in real-time, all within the same platform.</p>
@@ -88,7 +89,7 @@ export default function FaqSection() {
             </h3>
             <p className="text-base text-white shadow-text pt-3">
               Yes, Cashflowfrog ensures your data is secure. The platform is ISO 27001 certified and fully GDPR compliant.
-              It encrypts data both at rest and in transit and requires two-factor authentication (2FA) for added
+              It encrypts data both at rest and in transit and requires <GlossaryLink slug="two-factor-authentication">two-factor authentication</GlossaryLink> (2FA) for added
               security. This comprehensive approach to data protection means you can trust that your financial information
               is handled safely.</p>
             <hr className="border-t-1 border-[#C83803] my-6 text-[#C83803] w-full" />

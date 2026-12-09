@@ -1,3 +1,4 @@
+import { GlossaryLink } from "@/components/glossary/glossary-link";
 export default function FaqSection() {
   return (
     <section className="min-h-screen bg-[#024059] text-white py-5">
@@ -24,7 +25,7 @@ export default function FaqSection() {
             </h3>
             <p className="text-base text-white shadow-text pt-3">
               Mailchimp’s “Write with AI” tool can generate or revise email copy in the editor. To make emails truly
-              relevant for each customer, you combine this with audience segments, dynamic content, predicted attributes,
+              relevant for each customer, you combine this with audience segments, dynamic content, predicted <GlossaryLink slug="attributes">attributes</GlossaryLink>,
               and automated flows. AI copywriting alone does not create a unique, fully tailored email for every
               subscriber.</p>
             <hr className="border-t-1 border-[#C83803] my-6 text-[#C83803] w-full" />

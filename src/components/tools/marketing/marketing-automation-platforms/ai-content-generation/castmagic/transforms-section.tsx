@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { GlossaryLink } from "@/components/glossary/glossary-link";
 
 export default function TransformsSection() {
   const body = (idSuffix = "") => (
@@ -75,7 +76,7 @@ export default function TransformsSection() {
         the friction at every step. No more lost files, missed follow-ups, or wasted creative effort. Instead,
         every asset you capture, audio, video, or text, becomes a building block for your next campaign, lead
         magnet, or customer update. It is not just about saving time; it is about finally turning your
-        business knowledge and customer insights into consistent, high-impact content that drives results.</p>
+        business knowledge and <GlossaryLink slug="customer-insights" className="text-[#0B162A] hover:underline">customer insights</GlossaryLink> into consistent, high-impact content that drives results.</p>
     </>
   );
 

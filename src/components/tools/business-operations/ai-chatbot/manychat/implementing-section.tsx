@@ -1,3 +1,4 @@
+import { GlossaryLink } from "@/components/glossary/glossary-link";
 
 export default function ImplementingSection() {
   const body = (
@@ -37,7 +38,7 @@ export default function ImplementingSection() {
         those rules from the start. This keeps data organized and avoids confusion as your pipeline grows.</p>
       <p className="text-base text-white shadow-text pt-3">
         Support is not an afterthought. Manychat provides email support on business days, an online help
-        center, and an AI chat for troubleshooting. Geek @ Your Spot LLC handles the first round of training and
+        center, and an AI chat for <GlossaryLink slug="troubleshooting">troubleshooting</GlossaryLink>. Geek @ Your Spot LLC handles the first round of training and
         documentation, so your staff know how to monitor conversations, adjust flows, and escalate when human
         follow-up is needed.</p>
       <p className="text-base text-white shadow-text pt-3">

@@ -9,7 +9,7 @@ export default function TransformsSection() {
         platforms and monitors every campaign in real time. This means you see all your ad performance in one place,
         with clear actions tied to actual results, not just activity logs.</p>
       <p className="text-base text-white shadow-text pt-3">
-        Wask&rsquo;s AI agent scans your campaigns continuously, checking for wasted spend, creative fatigue, and missed
+        Wask&rsquo;s <GlossaryLink slug="ai-agent" className="text-[#0B162A] hover:underline">AI agent</GlossaryLink> scans your campaigns continuously, checking for wasted spend, creative fatigue, and missed
         opportunities. When a campaign underperforms or a budget is being burned on low-quality clicks, Wask flags it at
         once. It does not wait for a monthly review or a crisis. The result is fewer hours lost to routine checks and
         faster action before the problem grows.</p>
@@ -39,7 +39,7 @@ export default function TransformsSection() {
         One of the strongest outcomes is time returned to your team. With Wask, weekly ad management drops from hours to
         minutes. The system handles routine monitoring, flags problems, and even suggests budget shifts, so you no
         longer need a dedicated analyst just to keep up. Owners and managers can focus on strategic choices, not endless
-        troubleshooting.</p>
+        {" "}<GlossaryLink slug="troubleshooting" className="text-[#0B162A] hover:underline">troubleshooting</GlossaryLink>.</p>
       <p className="text-base text-white shadow-text pt-3">
         Cost savings are real. By shifting budget away from underperforming campaigns and catching waste in real time,
         Wask helps small businesses keep more of every dollar they invest in advertising. Instead of letting weak ads

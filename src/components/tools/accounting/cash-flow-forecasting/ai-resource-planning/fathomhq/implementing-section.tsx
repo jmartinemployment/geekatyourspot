@@ -44,7 +44,7 @@ export default function ImplementingSection() {
         assess&nbsp;<GlossaryLink slug="data-quality">data quality</GlossaryLink>, choose the right
         integrations, and launch with a clear implementation strategy. The consultancy handles the
         configuration, data mapping, and workflow automation, so your team can focus on running the business,
-        not troubleshooting software. The result is a go-live process that takes days or weeks, not months, with
+        not <GlossaryLink slug="troubleshooting">troubleshooting</GlossaryLink> software. The result is a go-live process that takes days or weeks, not months, with
         measurable outcomes like reduced reporting time and fewer errors from the first cycle.</p>
       <p className="text-base text-white shadow-text pt-3">
         For a small business in West Palm Beach or Miami-Dade, this means you do not have to overhaul your tech

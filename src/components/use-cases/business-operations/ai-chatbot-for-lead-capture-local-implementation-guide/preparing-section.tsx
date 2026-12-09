@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { GlossaryLink } from "@/components/glossary/glossary-link";
 export default function PreparingSection() {
   const body = (idSuffix = "") => (
     <>
@@ -28,7 +29,7 @@ export default function PreparingSection() {
         Once you pass the assessment, the real work begins. The team will map your core channels, choose the
         right AI tools based on your needs and budget, and design a pilot implementation. This is not a
         one-size-fits-all install. The solution might combine My AI Front Desk for instant phone and SMS
-        capture, BotPenguin or Manychat for Facebook and Instagram automations, and Tidio for website chat,
+        capture, BotPenguin or Manychat for Facebook and <GlossaryLink slug="instagram-automation">Instagram automations</GlossaryLink>, and Tidio for website chat,
         all connected to your&nbsp;CRM&nbsp;or spreadsheet. Dapta
         becomes your go-to if you need English and Spanish support, with the agent handling calls, web, and
         WhatsApp without missing a beat. You will see how each tool fits your specific customer journey and
@@ -60,7 +61,7 @@ export default function PreparingSection() {
         <li>Out of every 10 people who reach out to your business, how many are actually qualified buyers versus &#39;tire-kickers&#39; who waste your billable time?</li>
         <li>What would make you consider an inquiry “qualified” rather than just curious?</li>
         <li>Do you currently use a&nbsp;CRM, spreadsheet, paper intake form, or nothing at all?</li>
-        <li>What systems must the chatbot connect with?&nbsp;CRM, website forms, calendar, email/SMS, help desk, or accounting software?</li>
+        <li>What systems must the chatbot connect with?&nbsp;CRM, website forms, calendar, email/SMS, <GlossaryLink slug="help-desk">help desk</GlossaryLink>, or accounting software?</li>
         <li>What should happen after the bot captures an inquiry? Send a booking link, create a&nbsp;CRM&nbsp;lead, notify a staff member, or start a follow-up sequence?</li>
         <li>What information may the bot answer from, and who will keep it current?</li>
         <li>What tone fits your brand: bilingual, formal, casual, urgent, or high-touch?</li>

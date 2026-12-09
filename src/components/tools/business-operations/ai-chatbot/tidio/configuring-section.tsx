@@ -1,3 +1,4 @@
+import { GlossaryLink } from "@/components/glossary/glossary-link";
 
 export default function ConfiguringSection() {
   const body = (
@@ -6,7 +7,7 @@ export default function ConfiguringSection() {
         Setting up Tidio for a small business means working directly with two main automation engines: Lyro
         (the AI agent) and Flows (the no-code visual builder). Both are built for non-developers. Geek @ Your Spot LLC configures your environment so these engines do the heavy lifting, answering common questions,
         qualifying leads, routing conversations, and capturing customer data, without needing custom code or
-        outside scripting. Tidio does not offer an SDK or custom scripting language for advanced extensions;
+        outside scripting. Tidio does not offer an <GlossaryLink slug="software-development-kit" className="text-[#0B162A] hover:underline">SDK</GlossaryLink> or custom scripting language for advanced extensions;
         everything runs through its built-in configuration and integrations. This keeps setup fast and reduces
         the risk of breakage when your team changes a process or adds a new channel.</p>
       <p className="text-base text-white shadow-text pt-3">

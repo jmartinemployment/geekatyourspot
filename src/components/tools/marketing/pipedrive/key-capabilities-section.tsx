@@ -1,3 +1,4 @@
+import { GlossaryLink } from "@/components/glossary/glossary-link";
 export default function KeyCapabilitiesSection() {
   const body = (
     <>
@@ -5,7 +6,7 @@ export default function KeyCapabilitiesSection() {
       <ul className="list-disc list-outside pl-3 space-y-2 text-base font-normal text-white shadow-text pt-3">
         <li>AI-Powered Lead Scoring: Pipedrive analyzes deal history, engagement signals, and activity patterns to assign scores indicating likelihood to convert, so reps can act swiftly on high-priority prospects without subjective guesswork.</li>
         <li>Seamless Data Integration: Pipedrive connects with popular tools and pulls customer data from multiple platforms to keep your scoring model comprehensive and up to date, giving a holistic view of each lead&apos;s potential.</li>
-        <li>Customizable Scoring Criteria: Tailor weights, behavioral inputs like website visits and email interactions, and qualification thresholds so the model reflects the attributes most relevant to your sales strategy and market conditions.</li>
+        <li>Customizable Scoring Criteria: Tailor weights, behavioral inputs like website visits and email interactions, and qualification thresholds so the model reflects the <GlossaryLink slug="attributes">attributes</GlossaryLink> most relevant to your sales strategy and market conditions.</li>
         <li>Customizable Sales Pipelines: Build visual pipelines with stages, fields, and deal cards that mirror your actual sales motion, making it easy to move, track, and forecast opportunities as scores change.</li>
         <li>Automation and User-Friendly Workflow: Automate routine follow-ups, assignments, and notifications on top of lead scores, so high-value prospects are routed instantly while the interface stays approachable for non-technical sales users.</li>
       </ul>

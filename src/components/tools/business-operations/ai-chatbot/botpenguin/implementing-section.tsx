@@ -1,3 +1,4 @@
+import { GlossaryLink } from "@/components/glossary/glossary-link";
 
 export default function ImplementingSection() {
   const body = (
@@ -17,7 +18,7 @@ export default function ImplementingSection() {
         Telegram and SMS are available for teams that need them, but the core setup is the same: pick your
         channels, authenticate the accounts, and BotPenguin becomes the first line of response on each one.</p>
       <ol className="list-decimal list-outside pl-3 space-y-2 text-base font-normal text-white shadow-text pt-3">
-        <li>Map your channels: List the messaging apps and web chat tools your customers already use to reach you.</li>
+        <li>Map your channels: List the messaging apps and <GlossaryLink slug="web-chat">web chat</GlossaryLink> tools your customers already use to reach you.</li>
         <li>Authenticate each channel: Use BotPenguin’s step-by-step integration flow to connect WhatsApp, Instagram, Facebook Messenger, Telegram, SMS, and your website chat.</li>
         <li>Choose a template: Select from BotPenguin’s ready-made chatbot flows, or start with a blank canvas if you need something specific.</li>
         <li>Customize your flows: Edit questions, qualification steps, and brand voice. You do not need to write code, just use the visual builder.</li>

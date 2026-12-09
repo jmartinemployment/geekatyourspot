@@ -33,7 +33,7 @@ export default function HowItWorksSection() {
         fatigue is caught before it costs real money.</p>
       <p className="text-base text-white shadow-text pt-3">
         Targeting is refined down to the zip code and neighborhood level. Google Performance Max uses location-level
-        controls within ad groups to ensure ads only appear to buyers inside a precise, serviceable radius. The
+        controls within <GlossaryLink slug="ad-group" className="text-[#0B162A] hover:underline">ad groups</GlossaryLink> to ensure ads only appear to buyers inside a precise, serviceable radius. The
         system blocks out-of-area impressions, so every dollar stays focused on the people most likely to call,
         click, or walk in. For businesses in Miami-Dade, Broward, and West Palm Beach, this means no more wasted
         spend on clicks from out-of-town browsers or accidental mobile taps.</p>

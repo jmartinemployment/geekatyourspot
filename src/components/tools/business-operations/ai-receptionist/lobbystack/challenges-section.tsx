@@ -1,3 +1,4 @@
+import { GlossaryLink } from "@/components/glossary/glossary-link";
 export default function ChallengesSection() {
   const body = (
     <>
@@ -28,7 +29,7 @@ export default function ChallengesSection() {
         immediate job and any future work from that customer. Staff who spend hours each week on callbacks and
         message triage are not just inefficient, they are losing ground to competitors who answer every call,
         every time. The real price is measured in lost revenue, wasted hours, and the steady erosion of control
-        over your customer experience.</p>
+        over your <GlossaryLink slug="customer-experience">customer experience</GlossaryLink>.</p>
       <p className="text-base text-white shadow-text pt-3">
         LobbyStack breaks this cycle by giving businesses a way out of closed, inflexible systems. Where most
         providers lock you into their infrastructure, LobbyStack’s open-source approach means you can inspect,

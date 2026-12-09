@@ -19,8 +19,8 @@ export default function HowItWorksSection() {
         output, it is shaped to win in the same market. Teams can then edit directly in the Semrush editor,
         where real-time recommendations for both Google and AI search visibility appear as they type. This is
         not a passive checklist. The platform flags issues and suggests specific fixes, so even non-technical
-        staff can optimize content for both traditional search and new AI-powered engines like ChatGPT,
-        Gemini, and Perplexity.</p>
+        staff can optimize content for both traditional search and new AI-powered engines like <GlossaryLink slug="chatgpt" className="text-[#0B162A] hover:underline">ChatGPT</GlossaryLink>,
+        {" "}<GlossaryLink slug="gemini" className="text-[#0B162A] hover:underline">Gemini</GlossaryLink>, and Perplexity.</p>
       <p className="text-base text-white shadow-text pt-3">
         Repurposing content is built into the workflow, not an afterthought. Any article, once approved, can
         be instantly converted into social media posts, email newsletters, and Google Business Profile

@@ -1,3 +1,4 @@
+import { GlossaryLink } from "@/components/glossary/glossary-link";
 export default function TransformsSection() {
   const body = (
     <>
@@ -49,7 +50,7 @@ export default function TransformsSection() {
         letting you get more done with the tools you know.</p>
       <p className="text-base text-white shadow-text pt-3">
         One of the biggest returns for small teams is the removal of the &quot;blank page&quot; problem.
-        Jasper’s library of templates and generative AI agents can produce first drafts, outlines, or even
+        Jasper’s library of templates and generative <GlossaryLink slug="ai-agent" className="text-[#0B162A] hover:underline">AI agents</GlossaryLink> can produce first drafts, outlines, or even
         full campaigns from a single brief. Instead of staring at an empty document, your team moves straight
         to reviewing and refining. This alone can reclaim hours every week and keep your pipeline full without
         burnout.</p>

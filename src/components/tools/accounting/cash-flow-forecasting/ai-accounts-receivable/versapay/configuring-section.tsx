@@ -1,3 +1,4 @@
+import { GlossaryLink } from "@/components/glossary/glossary-link";
 
 export default function ConfiguringSection() {
   const body = (
@@ -26,7 +27,7 @@ export default function ConfiguringSection() {
         existing&nbsp;ERP&nbsp;systems,
         using&nbsp;API&nbsp;connectors. This integration ensures that all
         data flows smoothly between systems, maintaining a single source of truth. While Versapay does not offer a
-        scripting or SDK extension mechanism, its configurability and integration capabilities are robust enough to
+        scripting or <GlossaryLink slug="software-development-kit" className="text-[#0B162A] hover:underline">SDK</GlossaryLink> extension mechanism, its configurability and integration capabilities are robust enough to
         meet the needs of most small businesses without additional coding.</p>
       <p className="text-base text-white shadow-text pt-3">
         Geek @ Your Spot LLC plays a crucial role in configuring Versapay for local businesses. They help set up these

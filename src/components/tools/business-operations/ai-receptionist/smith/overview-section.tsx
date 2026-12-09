@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { GlossaryLink } from "@/components/glossary/glossary-link";
 
 export default function OverviewSection() {
   const body = (idSuffix = "") => (
@@ -29,7 +30,7 @@ export default function OverviewSection() {
         An AI Receptionist changes the equation for small businesses in Miami-Dade, Broward, and Palm
         Beach by combining smart automation with real human backup. Instead of missed calls, every inquiry is
         captured, screened, and routed, whether it comes in by phone, website chat, or voice assistant. Your
-        best prospects get a live, responsive experience, and you get accurate records, fewer errors, and time
+        best <GlossaryLink slug="prospects">prospects</GlossaryLink> get a live, responsive experience, and you get accurate records, fewer errors, and time
         back to focus on the work that matters most. The cost of missed connections disappears, and your team
         delivers the kind of service that wins repeat business.</p>
     </>

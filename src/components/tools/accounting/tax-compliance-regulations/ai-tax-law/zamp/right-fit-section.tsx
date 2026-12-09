@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { GlossaryLink } from "@/components/glossary/glossary-link";
 export default function RightFitSection() {
   const body = (idSuffix = "") => (
     <>
@@ -12,7 +13,7 @@ export default function RightFitSection() {
         Businesses that benefit most from Zamp are those experiencing rapid growth, where the complexity of tax
         compliance scales quickly. For example, companies expanding their sales footprint across multiple states
         will find Zamp&#39;s end-to-end service invaluable. It eliminates the need to hire additional staff or
-        invest in extensive training, allowing business owners to focus on growth and customer satisfaction.</p>
+        invest in extensive training, allowing business owners to focus on growth and <GlossaryLink slug="customer-satisfaction">customer satisfaction</GlossaryLink>.</p>
       <p className="text-base text-white shadow-text pt-3">
         However, Zamp might not be the best fit for businesses that prefer a DIY approach to tax compliance or
         those that already have a robust internal tax team. These companies might find more value in platforms

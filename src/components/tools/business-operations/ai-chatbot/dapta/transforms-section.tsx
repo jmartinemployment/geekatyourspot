@@ -1,3 +1,4 @@
+import { GlossaryLink } from "@/components/glossary/glossary-link";
 
 export default function TransformsSection() {
   const body = (
@@ -9,7 +10,7 @@ export default function TransformsSection() {
         phone, WhatsApp, SMS, or web chat, lands in one place, with the full conversation and context
         attached. No more chasing details or asking the same questions twice.</p>
       <p className="text-base text-white shadow-text pt-3">
-        The biggest gain is in response time. Dapta’s AI agents answer every inbound call, chat, or message
+        The biggest gain is in response time. Dapta’s <GlossaryLink slug="ai-agent" className="text-[#0B162A] hover:underline">AI agents</GlossaryLink> answer every inbound call, chat, or message
         instantly, day or night. No prospect waits for a staff member to finish another job or check
         voicemail. If a customer reaches out at 10 p.m. or during a busy Friday, the agent responds just as
         quickly as it does at 10 a.m. on a Tuesday. For urgent requests, like a burst pipe or a last-minute
@@ -35,7 +36,7 @@ export default function TransformsSection() {
         medium-sized businesses that want to own their customer communication without hiring developers. You
         describe your business, set the rules for how leads are qualified and booked, and Dapta’s autonomous
         agent (Dapti) builds and runs the process for you. If you can describe the workflow, Dapta can
-        automate it. Integrations with over 1,000 tools, including HubSpot, Salesforce, Google Calendar,
+        automate it. Integrations with over 1,000 tools, including HubSpot, Salesforce, <GlossaryLink slug="google-calendar" className="text-[#0B162A] hover:underline">Google Calendar</GlossaryLink>,
         Shopify, and Zendesk, mean the agent fits right into your existing stack. Every outcome, from a booked
         appointment to a qualified lead, syncs where your team already works.</p>
       <blockquote cite="https://dapta.ai/blog-posts/best-ai-chatbot-for-small-business/" className="mt-3 border-l-4 border-white/60 pl-4 italic text-base text-white shadow-text">

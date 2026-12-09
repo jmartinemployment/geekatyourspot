@@ -12,7 +12,7 @@ export default function ArchitectureSection() {
         spent on administrative tasks and the risk of errors.</p>
       <p className="text-base text-white shadow-text pt-3">
         The platform&#39;s architecture centers around its autonomous AP software, which facilitates
-        touchless workflows. By leveraging AI agents, Ramp automates invoice processing from receipt to
+        touchless workflows. By leveraging <GlossaryLink slug="ai-agent" className="text-[#0B162A] hover:underline">AI agents</GlossaryLink>, Ramp automates invoice processing from receipt to
         payment. This includes managing invoice coding and approvals, as well as detecting potential fraud.
         The AI&#39;s ability to learn from historical data means that it can improve over time, becoming more
         efficient and accurate in its operations.</p>

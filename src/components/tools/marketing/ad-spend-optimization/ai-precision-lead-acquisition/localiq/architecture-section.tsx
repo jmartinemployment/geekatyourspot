@@ -1,3 +1,4 @@
+import { GlossaryLink } from "@/components/glossary/glossary-link";
 export default function ArchitectureSection() {
   const body = () => (
     <>
@@ -10,13 +11,13 @@ export default function ArchitectureSection() {
         At the core, LocaliQ&rsquo;s architecture is designed for integration and centralization. The platform
         connects directly to major ad networks, Google, Meta (Facebook and Instagram), TikTok, Snapchat, and pulls in
         performance data from each. It does not stop at ad clicks or impressions: LocaliQ also tracks calls, web
-        forms, chat, and even SMS responses, unifying all customer touchpoints. This is managed through a single
+        forms, chat, and even SMS responses, unifying all <GlossaryLink slug="customer-touchpoint" className="text-[#0B162A] hover:underline">customer touchpoints</GlossaryLink>. This is managed through a single
         dashboard, so you can see every lead and every interaction, no matter where it started.</p>
       <p className="text-base text-white shadow-text pt-3">
         For lead management, LocaliQ&rsquo;s Dash suite uses AI-driven tools that capture, qualify, and track every
         inquiry. Whether a prospect calls your business, fills out a web form, or sends a message through social media,
         the system logs the contact and attributes it to the campaign, channel, and creative that generated it.
-        Dash&rsquo;s AI agents can engage leads by SMS, phone, or chat, answering questions and booking appointments
+        Dash&rsquo;s <GlossaryLink slug="ai-agent" className="text-[#0B162A] hover:underline">AI agents</GlossaryLink> can engage leads by SMS, phone, or chat, answering questions and booking appointments
         automatically, even outside business hours. All these interactions are summarized and prioritized, so you
         never lose track of a hot lead.</p>
       <p className="text-base text-white shadow-text pt-3">
@@ -43,7 +44,7 @@ export default function ArchitectureSection() {
         people who are physically near your business or in zones you define. This ensures your ad spend is going to
         real prospects, not wasted on out-of-area impressions. For example, an apartment complex using LocaliQ&rsquo;s
         geofencing signed multiple new leases by targeting medical professionals near a hospital, a result the platform
-        attributes directly to its location-based targeting.</p>
+        {" "}<GlossaryLink slug="attributes" className="text-[#0B162A] hover:underline">attributes</GlossaryLink> directly to its location-based targeting.</p>
       <p className="text-base text-white shadow-text pt-3">
         Data storage and access are built for transparency and control. All leads, campaign activity, and performance
         metrics are stored in a unified, easy-to-read view. You can see every interaction, from the first click to the

@@ -1,3 +1,4 @@
+import { GlossaryLink } from "@/components/glossary/glossary-link";
 export default function ComparingSection() {
   const body = (
     <>
@@ -35,7 +36,7 @@ export default function ComparingSection() {
         or copying between systems, which cuts down on errors and wasted time.</p>
       <p className="text-base text-white shadow-text pt-3">
         The visibility challenge is another place Jasper has a unique answer. As AI search engines and answer
-        engines (like ChatGPT and Google’s AI Overviews) start shaping what local clients see, traditional SEO
+        engines (like <GlossaryLink slug="chatgpt" className="text-[#0B162A] hover:underline">ChatGPT</GlossaryLink> and Google’s AI Overviews) start shaping what local clients see, traditional SEO
         is no longer enough. Jasper’s GEO analytics and optimization workflows are designed to help small
         businesses surface in these new AI-powered results. Instead of just writing for keywords, Jasper
         structures content so that AI agents recognize and cite the business as the trusted source. This is

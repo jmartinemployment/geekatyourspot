@@ -1,3 +1,4 @@
+import { GlossaryLink } from "@/components/glossary/glossary-link";
 export default function KeyFactorsSection() {
   const body = (
     <>
@@ -22,7 +23,7 @@ export default function KeyFactorsSection() {
         Automation is not a set-it-and-forget-it solution. Continuous monitoring is crucial to ensure that the
         system is delivering the expected results. Regular audits can help in identifying any discrepancies or areas
         for improvement. Tools like Cashflowfrog excel at breaking down forecasts by dimensions such as vendor or
-        customer, providing insights that help in fine-tuning the system for better accuracy and performance. This
+        customer, providing insights that help in <GlossaryLink slug="fine-tuning" className="text-[#0B162A] hover:underline">fine-tuning</GlossaryLink> the system for better accuracy and performance. This
         ongoing adjustment ensures the system remains aligned with business needs and external changes.</p>
       <h3 className="text-white pt-2 text-[5vw] sm:text-3xl lg:text-3xl leading-[0.95] font-black font-[var(--font-sora)] shadow-text">
         Scalability and Flexibility
@@ -39,7 +40,7 @@ export default function KeyFactorsSection() {
       <p className="text-base text-white shadow-text pt-3">
         A well-trained team is essential for the success of any automated system. Providing thorough training
         ensures that all users understand how to use the tools effectively. Moreover, having a reliable support
-        system in place is crucial for addressing any issues that may arise. Whether it’s troubleshooting technical
+        system in place is crucial for addressing any issues that may arise. Whether it’s <GlossaryLink slug="troubleshooting" className="text-[#0B162A] hover:underline">troubleshooting</GlossaryLink> technical
         glitches or refining processes, support from experienced professionals can make a significant difference in
         maintaining the momentum of the implementation.</p>
     </>

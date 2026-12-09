@@ -5,8 +5,8 @@ export default function ConfiguringSection() {
     <>
       <p className="text-base text-white shadow-text pt-3">
         Fathom is built for configuration, not code. The platform’s strength is in letting small business teams
-        set up the rules and workflows that match how they actually run, without needing a developer or a custom
-        script. Geek @ Your Spot LLC’s job is to translate your spreadsheet chaos and ad-hoc reporting into Fathom’s
+        set up the rules and workflows that match how they actually run, without needing a developer or a <GlossaryLink slug="custom-script" className="text-[#0B162A] hover:underline">custom
+        script</GlossaryLink>. Geek @ Your Spot LLC’s job is to translate your spreadsheet chaos and ad-hoc reporting into Fathom’s
         automation logic, so the system pulls the right numbers, applies the right rules, and shows the right
         story on every dashboard.</p>
       <p className="text-base text-white shadow-text pt-3">
@@ -25,7 +25,7 @@ export default function ConfiguringSection() {
         <li>Data Sync and Mapping: Fathom natively integrates with Xero, QuickBooks (Online and Desktop), MYOB, Sage 50, Excel, and Google Sheets. The setup involves connecting the right accounts, mapping chart of accounts fields, and configuring daily or on-demand syncs. Geek @ Your Spot LLC handles the initial mapping (which fields to pull, which to ignore, how to handle non-financial data), then tests the sync to make sure the dashboards update as expected.</li>
       </ul>
       <p className="text-base text-white shadow-text pt-3">
-        There is no scripting or SDK layer in Fathom. All automation is configured through its own interface,
+        There is no scripting or <GlossaryLink slug="software-development-kit" className="text-[#0B162A] hover:underline">SDK</GlossaryLink> layer in Fathom. All automation is configured through its own interface,
         formula builders, mapping tools, and rule-based logic. This is a strength for small teams: less risk of
         breakage, no hidden code, and a setup that is as transparent as the reports it produces.</p>
       <p className="text-base text-white shadow-text pt-3">

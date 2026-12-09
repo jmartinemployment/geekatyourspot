@@ -59,7 +59,7 @@ export default function ConfiguringSection() {
         guessing at what works and knowing, with data, which creative elements drive leads at the lowest cost.</p>
       <p className="text-base text-white shadow-text pt-3">
         In short, configuring Marpipe is about setting the rules and templates that let your catalog data drive
-        creative at scale. It is not about hiring a developer or managing a custom script. Geek @ Your Spot’s role
+        creative at scale. It is not about hiring a developer or managing a <GlossaryLink slug="custom-script" className="text-[#0B162A] hover:underline">custom script</GlossaryLink>. Geek @ Your Spot’s role
         is to translate your business logic into Marpipe’s configuration, so every rule, filter, and template serves
         your sales pipeline. The result is a system that keeps your ads fresh, your spend efficient, and your team
         focused on strategy, not production.</p>

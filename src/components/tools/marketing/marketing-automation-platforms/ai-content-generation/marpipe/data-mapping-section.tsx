@@ -1,3 +1,4 @@
+import { GlossaryLink } from "@/components/glossary/glossary-link";
 export default function DataMappingSection() {
   const body = (
     <>
@@ -12,7 +13,7 @@ export default function DataMappingSection() {
         Geek @ Your Spot reviews your catalog for gaps or inconsistencies, then uses Marpipe’s feed management tools
         to clean and enrich the data before mapping it to creative elements.</p>
       <p className="text-base text-white shadow-text pt-3">
-        Field mapping is where you decide which product attributes show up in your ads and how they are used. For
+        Field mapping is where you decide which product <GlossaryLink slug="attributes">attributes</GlossaryLink> show up in your ads and how they are used. For
         example, you might map the product name to a headline, the price to a dynamic overlay, and the star rating
         to a badge. Marpipe supports dynamic text and image elements, so every ad pulls the correct data for each
         SKU. If your catalog has product variants (like different colors or sizes), each variant should be treated
@@ -43,7 +44,7 @@ export default function DataMappingSection() {
         drove results. Geek @ Your Spot ensures that your reporting structure matches your business goals, so you
         can act on insights as soon as they come in.</p>
       <p className="text-base text-white shadow-text pt-3">
-        Getting data structure and mapping right at the start saves hours of troubleshooting and rework down the
+        Getting data structure and mapping right at the start saves hours of <GlossaryLink slug="troubleshooting">troubleshooting</GlossaryLink> and rework down the
         line. With Marpipe’s flexible mapping and Geek @ Your Spot’s implementation support, small businesses can
         launch campaigns that are accurate, scalable, and ready to optimize from day one.</p>
     </>

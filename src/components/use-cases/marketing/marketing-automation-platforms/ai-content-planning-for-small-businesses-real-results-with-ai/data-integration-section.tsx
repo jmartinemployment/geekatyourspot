@@ -31,7 +31,7 @@ export default function DataIntegrationSection() {
         value when it can scan your entire site, audit your historical content, and pull in competitor data.
         Without this integration, you are left with a dashboard that tells you nothing new.</p>
       <p className="text-base text-white shadow-text pt-3">
-        Most small teams will need to connect multiple content sources and platforms. Scalenut’s AI agents,
+        Most small teams will need to connect multiple content sources and platforms. Scalenut’s <GlossaryLink slug="ai-agent" className="text-[#0B162A] hover:underline">AI agents</GlossaryLink>,
         for example, execute across content, visibility, and publishing in parallel, but only if they have
         access to your live environment, your website, your blog CMS, your email platform, and your social
         scheduling tool. Hootsuite’s workflow hinges on being able to generate and schedule posts instantly

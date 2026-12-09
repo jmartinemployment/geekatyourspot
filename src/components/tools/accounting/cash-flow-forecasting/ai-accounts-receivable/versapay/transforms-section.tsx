@@ -1,3 +1,4 @@
+import { GlossaryLink } from "@/components/glossary/glossary-link";
 
 export default function TransformsSection() {
   const body = (idSuffix = "") => (
@@ -23,8 +24,8 @@ export default function TransformsSection() {
       <p className="text-base text-white shadow-text pt-3">
         The platform also improves communication with customers through its collaborative tools. Customers can view
         and pay invoices through a cloud-based portal, using their preferred payment methods such as credit cards,
-        ACH, or virtual cards. This self-service approach not only speeds up payments but also enhances the customer
-        experience by providing transparency and convenience.</p>
+        ACH, or virtual cards. This self-service approach not only speeds up payments but also enhances the <GlossaryLink slug="customer-experience" className="text-[#0B162A] hover:underline">customer
+        experience</GlossaryLink> by providing transparency and convenience.</p>
       <p className="text-base text-white shadow-text pt-3">
         Versapay&#39;s real-time dashboards provide management with immediate insights into AR performance, allowing
         for quicker decision-making. This visibility reduces the risk of credit exposure and ensures that

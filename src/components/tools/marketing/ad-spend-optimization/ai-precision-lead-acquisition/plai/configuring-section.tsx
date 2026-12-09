@@ -18,7 +18,7 @@ export default function ConfiguringSection() {
         metrics and reallocates budgets as the data changes.</p>
       <p className="text-base text-white shadow-text pt-3">
         Audience targeting in Plai is configured through its Audience Builder. Geek @ Your Spot sets up prebuilt audience
-        packs that match your business&rsquo;s best prospects, demographics, interests, behaviors, and location are all
+        packs that match your business&rsquo;s best <GlossaryLink slug="prospects" className="text-[#0B162A] hover:underline">prospects</GlossaryLink>, demographics, interests, behaviors, and location are all
         mapped out so you do not waste spend on out-of-market clicks. For businesses with multiple brands or lines, each
         workspace in Plai keeps its own targeting, creative, and analytics siloed and organized, so there is no risk of
         cross-contamination between campaigns or clients.</p>

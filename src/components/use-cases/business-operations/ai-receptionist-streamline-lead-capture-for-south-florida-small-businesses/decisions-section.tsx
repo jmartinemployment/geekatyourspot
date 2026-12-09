@@ -1,3 +1,4 @@
+import { GlossaryLink } from "@/components/glossary/glossary-link";
 
 export default function DecisionsSection() {
   const body = (
@@ -51,7 +52,7 @@ export default function DecisionsSection() {
         unwind without replacing the whole stack.</p>
       <p className="text-base text-white shadow-text pt-3">
         Each of these choices, control, pricing, human fallback, integration, hosting, will shape every call,
-        every bill, and every customer experience your business has from the day you go live. You do not need to
+        every bill, and every <GlossaryLink slug="customer-experience">customer experience</GlossaryLink> your business has from the day you go live. You do not need to
         get all of them perfect, but you cannot afford to ignore them. The teams that get this right are the
         ones who name their priorities up front and match the platform to their real risks, not just the feature
         list of the month.</p>

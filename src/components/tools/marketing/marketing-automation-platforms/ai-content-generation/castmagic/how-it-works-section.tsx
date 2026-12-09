@@ -1,3 +1,4 @@
+import { GlossaryLink } from "@/components/glossary/glossary-link";
 export default function HowItWorksSection() {
   const body = (
     <>
@@ -32,7 +33,7 @@ export default function HowItWorksSection() {
         Castmagic also supports extracting actionable insights from business calls, webinars, and meetings. It
         can generate meeting minutes with action items, transcribe customer discovery calls to surface pain
         points, and turn webinars into lead magnets or training materials. For businesses sitting on years of
-        recordings, the MCP connector lets you hook Castmagic up to Claude, so you can search, query, and
+        recordings, the MCP connector lets you hook Castmagic up to <GlossaryLink slug="claude-ai" className="text-[#0B162A] hover:underline">Claude</GlossaryLink>, so you can search, query, and
         build from your entire historical media library in one go.</p>
       <p className="text-base text-white shadow-text pt-3">
         Every output is exportable in multiple formats, plain text, SRT, VTT, PDF, Word, and CSV, so you can

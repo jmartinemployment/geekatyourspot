@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { GlossaryLink } from "@/components/glossary/glossary-link";
 
 export default function FAQSection() {
   return (
@@ -19,7 +20,7 @@ export default function FAQSection() {
               An AI business workflow is a series of steps where artificial intelligence automates tasks and processes to improve
               efficiency. This can include data analysis, customer interactions, and marketing efforts, all designed to save time
               and reduce manual work. AI workflows allow businesses to streamline operations, make data-driven decisions, and
-              enhance customer experiences.</p>
+              enhance <GlossaryLink slug="customer-experience">customer experiences</GlossaryLink>.</p>
             <hr className="border-t-1 border-[#C83803] my-6 text-[#C83803] w-full" />
             <h3 id="how-are-small-businesses-using-ai-for-marketing" className="text-white pt-2 text-[5vw] sm:text-3xl lg:text-3xl leading-[0.95] font-black font-[var(--font-sora)] shadow-text">
               How are small businesses using AI for marketing?

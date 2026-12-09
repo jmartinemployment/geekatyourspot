@@ -36,7 +36,7 @@ export default function HowItWorksSection() {
       <p className="text-base text-white shadow-text pt-3">
         Custom KPIs are central to how Fathom works. The platform ships with over 50 standard financial and
         operational KPIs, but you can build your own using a formula builder. You can track non-financial
-        metrics, like headcount, occupancy, or customer satisfaction, by importing them from spreadsheets or
+        metrics, like headcount, occupancy, or <GlossaryLink slug="customer-satisfaction" className="text-[#0B162A] hover:underline">customer satisfaction</GlossaryLink>, by importing them from spreadsheets or
         Google Sheets. These KPIs show up alongside financial ones in dashboards, letting you see how
         operational drivers connect to cash flow and profit. Fathom lets you assign importance levels to
         each&nbsp;<GlossaryLink slug="kpi" className="text-[#0B162A] hover:underline">KPI</GlossaryLink>, so

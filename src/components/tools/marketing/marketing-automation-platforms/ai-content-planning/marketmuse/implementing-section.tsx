@@ -45,7 +45,7 @@ export default function ImplementingSection() {
       <p className="text-base text-white shadow-text pt-3">
         The order of operations is always driven by the need to see value early. First comes the content
         inventory and authority mapping, then the rollout of research and briefing tools, and finally the
-        integration of optimization feedback into your live editorial process. At every stage, Geek @ Your Spot LLC handles the configuration, troubleshooting, and user training, so your team can focus on creating
+        integration of optimization feedback into your live editorial process. At every stage, Geek @ Your Spot LLC handles the configuration, <GlossaryLink slug="troubleshooting">troubleshooting</GlossaryLink>, and user training, so your team can focus on creating
         and optimizing content, not on learning a new piece of software. The result is a go-live measured in
         days, not months, with every phase designed to deliver immediate, visible improvements in how your
         team plans, writes, and publishes content.</p>

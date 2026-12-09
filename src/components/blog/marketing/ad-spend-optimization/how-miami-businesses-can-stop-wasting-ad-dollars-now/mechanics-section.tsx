@@ -12,7 +12,7 @@ export default function MechanicsSection() {
         audience, all while you focus on running your business, not running your ads.</p>
       <p className="text-base text-white shadow-text pt-3">
         The workflow starts with setting clear, measurable business objectives. Here, you define exactly what counts
-        as success: booked service calls, form fills from local prospects, or direct sales. This step is not
+        as success: booked service calls, form fills from local <GlossaryLink slug="prospects" className="text-[#0B162A] hover:underline">prospects</GlossaryLink>, or direct sales. This step is not
         optional. It drives every decision about which copy gets tested, which audience segments matter, and which
         metrics actually mean something for your bottom line. No more “brand awareness” as a vague goal, either the
         ad gets you a call from a Miami customer, or it does not. The system ignores vanity metrics so your
@@ -53,7 +53,7 @@ export default function MechanicsSection() {
         <Link id={`blog-marketing-budget-ad-copy-message-validation-mechanics-adzooma${idSuffix}`} href="/tools/marketing/ad-spend-optimization/ai-precision-lead-acquisition/adzooma" className="text-[#0B162A] hover:underline">Adzooma</Link> centralizes
         your campaign management so you never miss a dead budget or let an outdated offer run over the weekend. It
         scans Google, Meta, and Microsoft Ads in one view, flags underperforming campaigns, and serves up one-click
-        fixes for everything from budget pacing errors to network settings that quietly drain your spend. Plai ties
+        fixes for everything from <GlossaryLink slug="budget-pacing" className="text-[#0B162A] hover:underline">budget pacing</GlossaryLink> errors to network settings that quietly drain your spend. Plai ties
         everything together, translating complex analytics into simple dashboards and recommending when to shift
         budgets, retarget audiences, or pause unproductive days. The AI adjusts your bidding patterns around your
         highest-value time slots and makes sure your spend always chases actual results, not just impressions.</p>

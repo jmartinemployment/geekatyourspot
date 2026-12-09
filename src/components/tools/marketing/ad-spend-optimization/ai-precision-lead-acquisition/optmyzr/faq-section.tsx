@@ -1,3 +1,4 @@
+import { GlossaryLink } from "@/components/glossary/glossary-link";
 export default function FaqSection() {
   return (
     <section className="min-h-screen bg-[#024059] text-white py-5">
@@ -220,7 +221,7 @@ export default function FaqSection() {
               What is the Optmyzr MCP and does Adalysis have anything like it?
             </h3>
             <p className="text-base text-white shadow-text pt-3">
-              Optmyzr MCP connects AI tools like ChatGPT and Claude to your live account data. You can ask questions,
+              Optmyzr MCP connects AI tools like <GlossaryLink slug="chatgpt">ChatGPT</GlossaryLink> and <GlossaryLink slug="claude-ai">Claude</GlossaryLink> to your live account data. You can ask questions,
               build Rule Engine strategies, and get reports right from your AI interface. Adalysis does not offer this
               kind of AI-on-data feature.</p>
             <hr className="border-t-1 border-[#C83803] my-6 text-[#C83803] w-full" />
@@ -349,7 +350,7 @@ export default function FaqSection() {
               How does Optmyzr protect account data?
             </h3>
             <p className="text-base text-white shadow-text pt-3">
-              Optmyzr uses encryption and two-factor authentication. It states that it does not share personal or account
+              Optmyzr uses encryption and <GlossaryLink slug="two-factor-authentication">two-factor authentication</GlossaryLink>. It states that it does not share personal or account
               data with advertising platforms for their own marketing. Users keep control over campaign changes. These
               are the vendor&rsquo;s published security statements, not an independent assessment.</p>
             <hr className="border-t-1 border-[#C83803] my-6 text-[#C83803] w-full" />

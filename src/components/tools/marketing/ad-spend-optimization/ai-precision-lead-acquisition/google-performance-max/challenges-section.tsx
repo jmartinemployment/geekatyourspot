@@ -29,7 +29,7 @@ export default function ChallengesSection() {
         manual intervention, your ads end up showing to people far outside your 10-mile radius, or to commuters who
         will never become customers. Every out-of-area click is money you will never see again. And when you do get
         a real lead, you are often too slow to respond, there is no team on hand to reply instantly, so hot
-        prospects drop off while you are busy running the business.</p>
+        {" "}<GlossaryLink slug="prospects">prospects</GlossaryLink> drop off while you are busy running the business.</p>
       <p className="text-base text-white shadow-text pt-3">
         Ad fatigue is another silent killer. Running the same <GlossaryLink slug="ad-copy">ad copy</GlossaryLink> for
         months means your local audience stops noticing you. But refreshing creative and testing new messages is

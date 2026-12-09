@@ -35,8 +35,8 @@ export default function ChallengesSection() {
         trigger a change in another. For example, if Google Ads costs spike but Meta performance holds steady, the team
         may not notice until the next reporting cycle, by then, the budget has already been wasted.</p>
       <p className="text-base text-white shadow-text pt-3">
-        The cost is not just in dollars. Every hour spent on manual checks or late-night troubleshooting is an hour not
-        spent on strategy, creative, or customer experience. Teams burn out trying to keep up. The business loses
+        The cost is not just in dollars. Every hour spent on manual checks or late-night <GlossaryLink slug="troubleshooting">troubleshooting</GlossaryLink> is an hour not
+        spent on strategy, creative, or <GlossaryLink slug="customer-experience">customer experience</GlossaryLink>. Teams burn out trying to keep up. The business loses
         momentum, and the risk of human error climbs. Even experienced marketers end up second-guessing their decisions
         or missing the window to scale up a winning ad before it goes stale.</p>
       <p className="text-base text-white shadow-text pt-3">

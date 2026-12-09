@@ -25,7 +25,7 @@ export default function ConfiguringSection() {
         supported natively). For self-hosted environments, the configuration runs deeper. Your team, or Geek @ Your Spot LLC on your behalf, can modify the open-source codebase itself. You control the deployment, the
         data storage, and the integrations. This is not a
         switch-flip&nbsp;SaaS: you define how the receptionist
-        interacts with your internal systems, which model it uses for voice recognition, and how it logs and
+        interacts with your internal systems, which model it uses for <GlossaryLink slug="voice-recognition" className="text-[#0B162A] hover:underline">voice recognition</GlossaryLink>, and how it logs and
         retains call data.</p>
       <p className="text-base text-white shadow-text pt-3">
         What gets configured in practice? Here’s a breakdown drawn from LobbyStack’s own documentation and

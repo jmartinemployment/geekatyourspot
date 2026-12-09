@@ -7,6 +7,7 @@ import {
   faSliders,
   faStairs,
 } from "@fortawesome/free-solid-svg-icons";
+import { GlossaryLink } from "@/components/glossary/glossary-link";
 
 export default function ImplementingSection() {
   const steps = [
@@ -34,7 +35,7 @@ export default function ImplementingSection() {
         duplicates, and let users preview how their data will land. Because most small businesses use similar
         structures (invoices, bills, payments, payroll), the templates cover 80% of the standard needs out of
         the box. That means the owner is not stuck designing every dropdown from scratch or waiting for a
-        developer to build a custom form.</p>
+        developer to build a <GlossaryLink slug="custom-form">custom form</GlossaryLink>.</p>
       <p className="text-base text-white shadow-text pt-3">
         Pre-built connectors do the heavy lifting here. For most banks, payroll providers, and even some legacy
         desktop accounting tools, QuickBooks offers direct import tools

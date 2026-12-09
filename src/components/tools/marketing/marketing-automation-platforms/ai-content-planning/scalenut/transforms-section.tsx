@@ -1,3 +1,4 @@
+import { GlossaryLink } from "@/components/glossary/glossary-link";
 export default function TransformsSection() {
   const body = (
     <>
@@ -51,7 +52,7 @@ export default function TransformsSection() {
         traditional SEO and AI visibility, flagging what needs to be fixed. One-click tools let you apply
         improvements instantly, no need to dig through settings or reformat drafts. The platform’s “Fix It”
         feature can update meta tags, add missing keywords, and refine structure in seconds, so your team
-        spends less time troubleshooting and more time executing.</p>
+        spends less time <GlossaryLink slug="troubleshooting" className="text-[#0B162A] hover:underline">troubleshooting</GlossaryLink> and more time executing.</p>
       <p className="text-base text-white shadow-text pt-3">
         The real impact is in what your team gets back: hours once lost to planning now go to strategy,
         creativity, or client work. Approval cycles shrink from days to minutes. Content output scales up

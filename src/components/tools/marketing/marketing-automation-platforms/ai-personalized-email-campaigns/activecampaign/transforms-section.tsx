@@ -54,7 +54,7 @@ export default function TransformsSection() {
         spreadsheets.</p>
       <p className="text-base text-white shadow-text pt-3">
         For businesses using e-commerce or other platforms, ActiveCampaign integrates with tools like Shopify and
-        Facebook Custom Audiences. This means customer purchase data, order activity, and remarketing efforts are
+        Facebook <GlossaryLink slug="custom-audience" className="text-[#0B162A] hover:underline">Custom Audiences</GlossaryLink>. This means customer purchase data, order activity, and remarketing efforts are
         all visible in one place. The system can trigger personalized emails based on order history or sync
         audiences for targeted ads, so the marketing stays relevant and timely without extra manual steps.</p>
       <blockquote cite="https://www.activecampaign.com/use-cases/nurture-your-business" className="mt-3 border-l-4 border-white/60 pl-4 italic text-base text-white shadow-text">

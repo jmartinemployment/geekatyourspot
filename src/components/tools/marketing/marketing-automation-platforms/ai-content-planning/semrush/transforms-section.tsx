@@ -1,3 +1,4 @@
+import { GlossaryLink } from "@/components/glossary/glossary-link";
 export default function TransformsSection() {
   const body = (
     <>
@@ -29,7 +30,7 @@ export default function TransformsSection() {
         editor surfaces SEO and AI visibility recommendations directly in the workflow. If traffic drops or a
         competitor’s post suddenly outperforms, Semrush explains why and points out what to fix. This instant
         visibility means the team can react before a small issue becomes a major problem. Time that used to go
-        into troubleshooting and second-guessing is now spent building momentum.</p>
+        into <GlossaryLink slug="troubleshooting" className="text-[#0B162A] hover:underline">troubleshooting</GlossaryLink> and second-guessing is now spent building momentum.</p>
       <blockquote cite="https://www.semrush.com/solutions/content-marketers/" className="mt-3 border-l-4 border-white/60 pl-4 italic text-base text-white shadow-text">
         Find topics that earn visibility, optimize every piece for search and AI, and repurpose content for
         different platforms, all in one place.</blockquote>

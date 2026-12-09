@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { GlossaryLink } from "@/components/glossary/glossary-link";
 
 export default function ChallengesSection() {
   const body = (idSuffix = "") => (
@@ -11,7 +12,7 @@ export default function ChallengesSection() {
         that message sits unread until someone checks the phone. Website chat pings during lunch, but there’s
         no one there to answer. Each of these is a hot lead that goes cold before you even know it was there.</p>
       <p className="text-base text-white shadow-text pt-3">
-        The real issue is not just missing a few messages. It’s the way your communication channels operate in
+        The real issue is not just missing a few messages. It’s the way your <GlossaryLink slug="communication-channel">communication channels</GlossaryLink> operate in
         silos.
         With&nbsp;<Link id={`use-cases-marketing-ai-chatbot-challenges-my-ai-front-desk${idSuffix}`} href="/tools/business-operations/ai-chatbot/myaifrontdesk" className="text-[#C83803] hover:underline">My
         AI Front Desk</Link>, the core failure is letting inbound calls, texts, and web inquiries go
@@ -52,7 +53,7 @@ export default function ChallengesSection() {
         <Link id={`use-cases-marketing-ai-chatbot-challenges-tidio${idSuffix}`} href="/tools/business-operations/ai-chatbot/tidio" className="text-[#C83803] hover:underline">Tidio</Link>&nbsp;highlights
         a final failure point that blocks smaller teams from scaling: businesses get bogged down answering the
         same simple questions all day, and advanced solutions are too complex to set up. Static, script-based
-        chatbots frustrate customers with canned responses that don’t fit the question. When a live chat alert
+        chatbots frustrate customers with <GlossaryLink slug="canned-messages">canned responses</GlossaryLink> that don’t fit the question. When a live chat alert
         is missed, there’s no way to recover the lead, and the marketing list never grows. And if a customer
         wants to reach a real person, the handoff is clunky or unavailable, so high-value sales conversations
         slip away.</p>

@@ -5,10 +5,10 @@ export default function HowItWorksSection() {
     <>
       <p className="text-base text-white shadow-text pt-3">
         ActiveCampaign automates personalized follow-up by pulling together CRM, e-commerce, and engagement data to
-        trigger the right message at the right time. Its system works by connecting every customer touchpoint,
+        trigger the right message at the right time. Its system works by connecting every <GlossaryLink slug="customer-touchpoint" className="text-[#0B162A] hover:underline">customer touchpoint</GlossaryLink>,
         segmenting contacts in real time, and launching <GlossaryLink slug="email-sequence" className="text-[#0B162A] hover:underline">email
         sequences</GlossaryLink> based on defined actions or behaviors. For a small business, this means every
-        inquiry, purchase, or web form submission can start a tailored sequence, without anyone needing to build
+        inquiry, purchase, or <GlossaryLink slug="webforms" className="text-[#0B162A] hover:underline">web form</GlossaryLink> submission can start a tailored sequence, without anyone needing to build
         lists or remember follow-ups by hand.</p>
       <p className="text-base text-white shadow-text pt-3">
         At the heart of ActiveCampaign is its automation builder, which lets users create workflows that respond to
@@ -55,7 +55,7 @@ export default function HowItWorksSection() {
         ActiveCampaign’s automation engine is designed to run quietly in the background, making sure every lead is
         followed up, every segment is current, and every campaign is as relevant as possible. It’s not just about
         sending more emails, but about making every message count, so small teams can compete with larger ones on
-        customer experience without the manual grind.</p>
+        {" "}<GlossaryLink slug="customer-experience" className="text-[#0B162A] hover:underline">customer experience</GlossaryLink> without the manual grind.</p>
     </>
   );
 

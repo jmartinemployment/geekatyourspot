@@ -1,3 +1,4 @@
+import { GlossaryLink } from "@/components/glossary/glossary-link";
 export default function TransformsSection() {
   const body = (
     <>
@@ -43,7 +44,7 @@ export default function TransformsSection() {
         Integration is simple. Writesonic connects with tools like Ahrefs and Sanity, pulling in keyword data,
         content gaps, and technical site audits. This means you see not just what to write, but what is
         missing from your current strategy. The system tracks your share of voice across platforms like
-        ChatGPT, Gemini, and Perplexity, showing where your business appears in AI-driven results and where it
+        {" "}<GlossaryLink slug="chatgpt" className="text-[#0B162A] hover:underline">ChatGPT</GlossaryLink>, <GlossaryLink slug="gemini" className="text-[#0B162A] hover:underline">Gemini</GlossaryLink>, and Perplexity, showing where your business appears in AI-driven results and where it
         still needs to break through. With this data, you can prioritize the most impactful content and fix
         weak spots before they cost you leads.</p>
       <p className="text-base text-white shadow-text pt-3">

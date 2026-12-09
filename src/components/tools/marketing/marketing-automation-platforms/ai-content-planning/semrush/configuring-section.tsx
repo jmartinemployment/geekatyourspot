@@ -1,3 +1,4 @@
+import { GlossaryLink } from "@/components/glossary/glossary-link";
 export default function ConfiguringSection() {
   const body = (
     <>
@@ -39,7 +40,7 @@ export default function ConfiguringSection() {
         handles the mapping so data flows smoothly from your existing accounts into Semrush, with no manual
         re-entry or spreadsheet stitching. Where a business needs more, Semrush supports custom reporting and
         automation through its App Center, but it is a configuration-driven platform, not a code-first one.
-        There is no open SDK or scripting language for deep custom development; the focus is on setting rules,
+        There is no open <GlossaryLink slug="software-development-kit" className="text-[#0B162A] hover:underline">SDK</GlossaryLink> or scripting language for deep custom development; the focus is on setting rules,
         automations, and integrations through the interface.</p>
       <p className="text-base text-white shadow-text pt-3">
         For businesses that want to extend Semrush, the main mechanism is adding specialized toolkits or apps

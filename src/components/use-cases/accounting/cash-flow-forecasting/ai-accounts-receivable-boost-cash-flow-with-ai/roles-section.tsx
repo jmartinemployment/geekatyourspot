@@ -19,7 +19,7 @@ export default function RolesSection() {
         <GlossaryLink slug="customer-service" className="text-[#0B162A] hover:underline">Customer service</GlossaryLink> teams also experience changes. Automation tools like Versapay enable seamless communication
         with clients through integrated payment portals. This allows customer service representatives to spend less
         time fielding payment inquiries and more time enhancing customer relationships. The ability to offer
-        multiple payment options and self-service portals improves the customer experience and reduces friction in
+        multiple payment options and self-service portals improves the <GlossaryLink slug="customer-experience" className="text-[#0B162A] hover:underline">customer experience</GlossaryLink> and reduces friction in
         the payment process.</p>
       <p className="text-base text-white shadow-text pt-3">
         Moreover, the role of IT professionals becomes more strategic. While initially involved in setting up and

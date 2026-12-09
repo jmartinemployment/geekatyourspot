@@ -1,3 +1,4 @@
+import { GlossaryLink } from "@/components/glossary/glossary-link";
 
 export default function ConfiguringSection() {
   const body = (
@@ -44,7 +45,7 @@ export default function ConfiguringSection() {
         emails and job titles. If an account has no known contacts, the report says so, so your team knows
         where to focus research.</p>
       <p className="text-base text-white shadow-text pt-3">
-        Customization in Factors is done through its own interface, there is no open scripting or SDK for
+        Customization in Factors is done through its own interface, there is no open scripting or <GlossaryLink slug="software-development-kit" className="text-[#0B162A] hover:underline">SDK</GlossaryLink> for
         clients, but the platform has a robust set of integrations with tools like Salesforce, HubSpot,
         LinkedIn, Google Ads, Slack, Teams, and more. Geek @ Your Spot LLC handles the mapping, connection, and
         ongoing tuning of these integrations. If you use Segment CDP or pull contacts from Apollo or ZoomInfo,

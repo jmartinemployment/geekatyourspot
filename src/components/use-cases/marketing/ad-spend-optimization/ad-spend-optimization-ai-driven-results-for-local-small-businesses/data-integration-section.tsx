@@ -11,7 +11,7 @@ export default function DataIntegrationSection() {
       <p className="text-base text-white shadow-text pt-3">
         Most small businesses in South Florida start out with data scattered across ad platforms, CRM systems, call
         tracking tools, and sales software. The first practical step is mapping out every touchpoint where a lead or
-        sale can happen, online forms, tracked phone numbers, web chat, POS systems, and making sure each one feeds
+        sale can happen, online forms, tracked phone numbers, <GlossaryLink slug="web-chat" className="text-[#0B162A] hover:underline">web chat</GlossaryLink>, POS systems, and making sure each one feeds
         directly into a single, unified record. This is not a one-time export. The system must update in real time (or
         as close as possible) to catch shifts in performance before wasted spend piles up.</p>
       <p className="text-base text-white shadow-text pt-3">

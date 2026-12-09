@@ -1,3 +1,4 @@
+import { GlossaryLink } from "@/components/glossary/glossary-link";
 export default function ImplementingSection() {
   const body = (
     <>
@@ -16,7 +17,7 @@ export default function ImplementingSection() {
       <p className="text-base text-white shadow-text pt-3">
         After data migration, a phased rollout is implemented. This involves deploying Bill in stages, starting with
         a pilot program. The pilot phase allows you to test the system in a controlled environment, addressing any
-        issues before a full-scale deployment. This step-by-step rollout helps in fine-tuning the system to meet
+        issues before a full-scale deployment. This step-by-step rollout helps in <GlossaryLink slug="fine-tuning">fine-tuning</GlossaryLink> the system to meet
         your specific needs and ensures that your team is comfortable with the new processes.</p>
       <p className="text-base text-white shadow-text pt-3">
         Training is an integral part of the implementation process. Bill provides comprehensive training sessions

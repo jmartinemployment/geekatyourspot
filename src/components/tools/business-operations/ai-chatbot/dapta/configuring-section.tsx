@@ -1,3 +1,4 @@
+import { GlossaryLink } from "@/components/glossary/glossary-link";
 
 export default function ConfiguringSection() {
   const body = (
@@ -24,7 +25,7 @@ export default function ConfiguringSection() {
       </ul>
       <p className="text-base text-white shadow-text pt-3">
         Dapta’s extension mechanism is configuration-first. There is no
-        scripting,&nbsp;API, or SDK for low-level custom logic, this
+        scripting,&nbsp;API, or <GlossaryLink slug="software-development-kit" className="text-[#0B162A] hover:underline">SDK</GlossaryLink> for low-level custom logic, this
         is by design. The platform is built for non-technical teams who want to own their automation without
         hiring engineers. You get business-level control through settings, not code. Where you need to go
         further, such as integrating a new app or adjusting a workflow, Dapta’s integrations catalog covers

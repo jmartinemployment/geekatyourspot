@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { GlossaryLink } from "@/components/glossary/glossary-link";
 
 export default function CleanEnrichSection() {
   const body = (idSuffix = "") => (
@@ -22,12 +23,12 @@ export default function CleanEnrichSection() {
         <Link id={`tools-marketing-pipedrive-clean-enrich${idSuffix}`} href="/tools/marketing/pipedrive" className="text-[#0B162A] hover:underline">
           Pipedrive
         </Link>
-        &nbsp;can automatically match and merge duplicate contacts, ensuring your CRM remains clean and reliable. This saves time and prevents sales reps from contacting the same lead multiple times, which can lead to a poor customer experience.
+        &nbsp;can automatically match and merge duplicate contacts, ensuring your CRM remains clean and reliable. This saves time and prevents sales reps from contacting the same lead multiple times, which can lead to a poor <GlossaryLink slug="customer-experience" className="text-[#0B162A] hover:underline">customer experience</GlossaryLink>.
       </p>
       <p className="pt-3 text-base font-normal text-white shadow-text">
         In addition to cleaning and de-duplicating, it&apos;s crucial to block obvious spam from entering your system.&nbsp;
         LeadSquared
-        &nbsp;provides features to filter out spam submissions effectively, ensuring that your sales team spends time only on real prospects. This helps in maintaining the integrity of your lead database and improves overall lead quality.
+        &nbsp;provides features to filter out spam submissions effectively, ensuring that your sales team spends time only on real <GlossaryLink slug="prospects" className="text-[#0B162A] hover:underline">prospects</GlossaryLink>. This helps in maintaining the integrity of your lead database and improves overall lead quality.
       </p>
       <p className="pt-3 text-base font-normal text-white shadow-text">
         These processes, when automated, not only save time but also enhance the accuracy and efficiency of your lead scoring efforts. In a hypothetical scenario, a small business implementing these AI tools could potentially see a 30% reduction in time spent managing data, allowing the sales team to shift focus towards nurturing and closing deals.

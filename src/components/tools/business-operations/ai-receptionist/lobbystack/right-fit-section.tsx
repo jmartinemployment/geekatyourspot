@@ -14,7 +14,7 @@ export default function RightFitSection() {
         system to meet your compliance and operational needs.</p>
       <p className="text-base text-white shadow-text pt-3">
         LobbyStack is not for everyone. If your business depends on a human touch for every call, think
-        high-stakes negotiations, sensitive medical or legal situations, or complex troubleshooting that cannot
+        high-stakes negotiations, sensitive medical or legal situations, or complex <GlossaryLink slug="troubleshooting">troubleshooting</GlossaryLink> that cannot
         be scripted, a live receptionist or specialist is still the right choice. LobbyStack handles routine,
         repeatable work: answering FAQs, booking appointments, qualifying leads, and escalating only when the
         situation calls for it. For businesses that want to route every call to a person or need a rotating

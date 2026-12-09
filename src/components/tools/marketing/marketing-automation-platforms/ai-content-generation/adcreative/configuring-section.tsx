@@ -43,7 +43,7 @@ export default function ConfiguringSection() {
       <p className="text-base text-white shadow-text pt-3">
         All of AdCreative’s configuration is done through its web interface, there is no scripting or custom <GlossaryLink slug="api" className="text-[#0B162A] hover:underline">API</GlossaryLink> required
         for standard use. If you need to integrate with additional tools or automate reporting, AdCreative supports
-        account integrations for social and ad platforms, but it does not expose a developer SDK or scripting
+        account integrations for social and ad platforms, but it does not expose a developer <GlossaryLink slug="software-development-kit" className="text-[#0B162A] hover:underline">SDK</GlossaryLink> or scripting
         environment for custom extensions. The focus is on making advanced automation available through
         configuration, not code. This keeps deployment fast and accessible to non-technical teams.</p>
       <p className="text-base text-white shadow-text pt-3">

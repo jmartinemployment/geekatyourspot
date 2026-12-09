@@ -10,7 +10,7 @@ export default function ImplementingSection() {
         platform’s structure and built-in integrations handle most of the heavy lifting, so you will not spend
         your first month just wiring up basic connections or writing custom code.</p>
       <p className="text-base text-white shadow-text pt-3">
-        The first step is connecting your existing communication channels. My AI Front Desk supports direct
+        The first step is connecting your existing <GlossaryLink slug="communication-channel">communication channels</GlossaryLink>. My AI Front Desk supports direct
         connections for website chat, SMS, Facebook Messenger, Instagram DMs, email, and phone. You add each
         channel inside the Channels tab, and every message, whether it starts as a text, call, or DM,
         immediately routes into the Unified Inbox. There is no need to create separate workflows for each

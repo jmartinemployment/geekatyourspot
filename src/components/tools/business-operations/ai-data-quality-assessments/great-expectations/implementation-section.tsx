@@ -1,3 +1,4 @@
+import { GlossaryLink } from "@/components/glossary/glossary-link";
 export default function ImplementationSection() {
 
   return (
@@ -16,7 +17,7 @@ export default function ImplementationSection() {
                 shorten the deployment time. These resources allow businesses to quickly integrate data validation into their
                 existing workflows, ensuring a faster go-live process and immediate improvements in data quality.</p>
               <p className="text-base text-white shadow-text pt-3">2. Data Model Design: When designing data models for ad spend optimization, it is crucial to define clear
-                expectations for data attributes. Great Expectations allows businesses to map these attributes and set validation
+                expectations for data <GlossaryLink slug="attributes" className="text-[#0B162A] hover:underline">attributes</GlossaryLink>. Great Expectations allows businesses to map these attributes and set validation
                 rules upfront, ensuring that the data model supports accurate and reliable data analysis.</p>
               <p className="text-base text-white shadow-text pt-3">3. Workflow and Process Configuration: Configuring workflows in Great Expectations involves setting up approval
                 chains and automation logic to manage data validation processes. Businesses must ensure that these configurations

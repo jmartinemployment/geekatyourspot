@@ -1,3 +1,4 @@
+import { GlossaryLink } from "@/components/glossary/glossary-link";
 export default function EvaluatingSection() {
   const body = (idSuffix = "") => (
     <>
@@ -53,7 +54,7 @@ export default function EvaluatingSection() {
         One limitation to note: the free plan’s daily sending cap can be restrictive if you need to send large
         campaigns quickly. For a business running a time-sensitive promotion or with a big list, you may need to
         move up to a paid plan sooner. Also, while Brevo’s automation is powerful, it is configuration-based, if you
-        want to write custom scripts or build highly bespoke workflows, you may need a platform with more developer
+        want to write <GlossaryLink slug="custom-script" className="text-[#0B162A] hover:underline">custom scripts</GlossaryLink> or build highly bespoke workflows, you may need a platform with more developer
         tools.</p>
       <p className="text-base text-white shadow-text pt-3">
         To judge Brevo’s value, look at the total cost of ownership. You get a generous free tier, affordable paid

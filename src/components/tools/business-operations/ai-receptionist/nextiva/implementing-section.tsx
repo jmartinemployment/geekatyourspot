@@ -1,3 +1,4 @@
+import { GlossaryLink } from "@/components/glossary/glossary-link";
 
 export default function ImplementingSection() {
   const body = (
@@ -43,7 +44,7 @@ export default function ImplementingSection() {
         small businesses worry about connecting their calendars or making sure the AI understands their industry
         language. The consultancy’s role is to map out what the AI needs to know, connect it to the right data
         sources, and test the full workflow before launch. This removes the guesswork and prevents the common
-        pitfalls that cause delays or bad customer experiences.</p>
+        pitfalls that cause delays or bad <GlossaryLink slug="customer-experience">customer experiences</GlossaryLink>.</p>
       <p className="text-base text-white shadow-text pt-3">
         For the HVAC team in West Palm Beach, this means the Friday afternoon scramble is gone. Instead of
         missing calls while trying to update a calendar, Nextiva picks up every ring, books appointments in real

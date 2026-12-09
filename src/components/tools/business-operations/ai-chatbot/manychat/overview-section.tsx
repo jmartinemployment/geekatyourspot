@@ -23,7 +23,7 @@ export default function OverviewSection() {
         every conversation, no matter where it started, connected to the right customer and the next step in
         your pipeline. With tools like Manychat, you can automate replies to comments and DMs, segment and tag
         leads, and sync all those details into your&nbsp;<GlossaryLink slug="crm">CRM</GlossaryLink>&nbsp;or
-        spreadsheet automatically. The result: faster responses, organized prospects, and more deals closed
+        spreadsheet automatically. The result: faster responses, organized <GlossaryLink slug="prospects">prospects</GlossaryLink>, and more deals closed
         without the chaos or burnout.</p>
       <p className="text-base text-white shadow-text pt-3">
         Geek @ Your Spot LLC helps small businesses in West Palm Beach, Broward and Miami-Dade counties set up

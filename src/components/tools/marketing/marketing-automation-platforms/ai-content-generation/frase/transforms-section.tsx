@@ -1,3 +1,4 @@
+import { GlossaryLink } from "@/components/glossary/glossary-link";
 export default function TransformsSection() {
   const body = (
     <>
@@ -42,7 +43,7 @@ export default function TransformsSection() {
         reject drafts before they go live. Frase publishes directly to WordPress, Webflow, Sanity, Wix, or its
         own CMS, so you do not have to move content by hand or worry about formatting. Internal links, schema,
         and even a hero image are handled in the draft, so the post is ready to rank and ready to be cited by
-        AI engines like ChatGPT, Perplexity, Gemini, and Google AI. If your team writes in more than one
+        AI engines like <GlossaryLink slug="chatgpt" className="text-[#0B162A] hover:underline">ChatGPT</GlossaryLink>, Perplexity, <GlossaryLink slug="gemini" className="text-[#0B162A] hover:underline">Gemini</GlossaryLink>, and Google AI. If your team writes in more than one
         language, Frase adapts to the target market’s vocabulary and phrasing, rather than just translating
         English.</p>
       <p className="text-base text-white shadow-text pt-3">

@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { GlossaryLink } from "@/components/glossary/glossary-link";
 
 export default function OverviewSection() {
   const body = (idSuffix = "") => (
@@ -14,7 +15,7 @@ export default function OverviewSection() {
         Manual invoicing and payment tracking often lead to delayed payments, affecting the cash flow that small
         businesses critically depend on. The stress of unpredictable income can prevent business owners from making
         confident decisions about hiring, investments, or expansion. Moreover, the administrative burden pulls focus
-        from core business activities, potentially jeopardizing service quality and customer satisfaction. This
+        from core business activities, potentially jeopardizing service quality and <GlossaryLink slug="customer-satisfaction">customer satisfaction</GlossaryLink>. This
         isn&#39;t just an operational inconvenience; it&#39;s a significant barrier to sustained business growth and
         financial health.</p>
       <p className="text-base text-white shadow-text pt-3">

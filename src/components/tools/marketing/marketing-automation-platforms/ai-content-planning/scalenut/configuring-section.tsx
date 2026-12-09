@@ -1,3 +1,4 @@
+import { GlossaryLink } from "@/components/glossary/glossary-link";
 export default function ConfiguringSection() {
   const body = (
     <>
@@ -49,7 +50,7 @@ export default function ConfiguringSection() {
         content that is not indexable by AI bots. Scalenut’s logic closes those gaps, and Geek @ Your Spot LLC
         makes sure it is mapped to your real site, not just a demo environment.</p>
       <p className="text-base text-white shadow-text pt-3">
-        Scalenut does not expose a scripting or SDK layer for custom development. Its extension mechanism is
+        Scalenut does not expose a scripting or <GlossaryLink slug="software-development-kit" className="text-[#0B162A] hover:underline">SDK</GlossaryLink> layer for custom development. Its extension mechanism is
         configuration-based, not code-based. All automation is set through the platform’s own interface:
         rules, triggers, and workflows. For most small businesses, this is an advantage, it means you do not
         need a developer to make changes or add a new workflow. Geek @ Your Spot LLC handles the initial setup and

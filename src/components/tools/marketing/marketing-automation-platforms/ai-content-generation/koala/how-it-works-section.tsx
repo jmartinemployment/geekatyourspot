@@ -34,7 +34,7 @@ export default function HowItWorksSection() {
       <p className="text-base text-white shadow-text pt-3">
         When you approve a topic, KoalaWriter drafts the article from your brief and Brand DNA. It uses Deep
         Research mode to pull live SERP data and primary sources, grounding each draft in current information
-        rather than stale pre-training data. The platform structures the article with heading tags, internal
+        rather than stale pre-<GlossaryLink slug="training-data" className="text-[#0B162A] hover:underline">training data</GlossaryLink>. The platform structures the article with heading tags, internal
         links, and images matched from KoalaImages. The system’s outline editor lets you shape the structure
         and direction of your article, and for list-based content, you can review and modify list items before
         generating the full draft.</p>

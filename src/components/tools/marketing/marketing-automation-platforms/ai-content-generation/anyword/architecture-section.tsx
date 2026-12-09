@@ -1,3 +1,4 @@
+import { GlossaryLink } from "@/components/glossary/glossary-link";
 
 export default function ArchitectureSection() {
   const body = (
@@ -37,7 +38,7 @@ export default function ArchitectureSection() {
         Brand control is built into the architecture from the start. Anyword allows you to define your brand’s
         tone, style guidelines, and approved word lists, centralizing these rules so every piece of content,
         no matter who creates it, matches your brand’s requirements. Advanced audience segmentation lets you
-        set up detailed customer personas, each with their own pain points and preferences. The AI references
+        set up detailed <GlossaryLink slug="customer-persona" className="text-[#0B162A] hover:underline">customer personas</GlossaryLink>, each with their own pain points and preferences. The AI references
         these profiles when generating and optimizing content, so every message is tailored to the right group
         without drifting off-brand.</p>
       <p className="text-base text-white shadow-text pt-3">

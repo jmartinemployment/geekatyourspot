@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { GlossaryLink } from "@/components/glossary/glossary-link";
 
 export default function FaqSection() {
   return (
@@ -92,9 +93,9 @@ export default function FaqSection() {
               Which AI platforms can Scalenut track?
             </h3>
             <p className="text-base text-white shadow-text pt-3">
-              For self-service software, Scalenut’s pricing FAQ lists ChatGPT and Google AI on all plans, with
+              For self-service software, Scalenut’s pricing FAQ lists <GlossaryLink slug="chatgpt">ChatGPT</GlossaryLink> and Google AI on all plans, with
               Perplexity available on higher tiers. Its managed-service homepage also mentions tracking and
-              optimizing for ChatGPT, Perplexity, Gemini, Claude, and Grok. The broader managed-service
+              optimizing for ChatGPT, Perplexity, <GlossaryLink slug="gemini">Gemini</GlossaryLink>, <GlossaryLink slug="claude-ai">Claude</GlossaryLink>, and Grok. The broader managed-service
               coverage does not apply to every software subscription.</p>
             <hr className="border-t-1 border-[#C83803] my-6 text-[#C83803] w-full" />
             <h3 className="text-white pt-2 text-[5vw] sm:text-3xl lg:text-3xl leading-[0.95] font-black font-[var(--font-sora)] shadow-text">
@@ -125,7 +126,7 @@ export default function FaqSection() {
             </h3>
             <p className="text-base text-white shadow-text pt-3">
               With the software, your team uses Scalenut’s tools for planning, production, optimization, and
-              monitoring. The managed service provides a dedicated strategist and AI agents who handle
+              monitoring. The managed service provides a dedicated strategist and <GlossaryLink slug="ai-agent">AI agents</GlossaryLink> who handle
               strategy, content, technical improvements, authority building, and reporting.</p>
             <hr className="border-t-1 border-[#C83803] my-6 text-[#C83803] w-full" />
             <h3 className="text-white pt-2 text-[5vw] sm:text-3xl lg:text-3xl leading-[0.95] font-black font-[var(--font-sora)] shadow-text">

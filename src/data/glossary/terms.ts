@@ -11,7 +11,8 @@ import type { GlossaryTerm } from "@/types/glossary";
  * GeekAPI, HIPAA's was written here, and the other 249 were condensed from the
  * term's exported definition, so a summary can be narrower than the definition.
  * On 2026-11-30 the 20 terms Search Console listed as crawled but not indexed were rewritten to the
- * schema at the HIPAA entry's length.
+ * schema at the HIPAA entry's length, and on 2026-12-09 the 46 it listed next (last crawled
+ * 2026-12-05) were rewritten the same way.
  */
 export const GLOSSARY_TERMS: readonly GlossaryTerm[] = [
   {
@@ -559,11 +560,11 @@ export const GLOSSARY_TERMS: readonly GlossaryTerm[] = [
     definitions: [
       {
         partOfSpeech: "noun",
-        text: "Bot cards are rich message templates that chatbots use to display formatted content, such as an image, a title, a short description and action buttons, inside a conversation. Users tap a button or pick an option instead of typing a reply.",
+        text: "Bot cards are rich message templates that a chatbot uses to show formatted content inside a conversation, typically an image, a title, a line or two of description and one or more buttons. Several cards can sit side by side in a swipeable carousel, so a restaurant's bot might show each of tonight's specials as its own card with an Order button that sends the choice back to the bot.",
       },
     ],
-    whyItMatters: "Cards turn a long text reply into a product, appointment slot or menu that a user can act on with one tap, which cuts typing errors and moves the conversation toward a booking or purchase.",
-    systemsContext: "Each messaging platform defines its own card formats, such as Microsoft's Adaptive Cards or carousels in Facebook Messenger, so a bot needs a plain text fallback for channels like SMS that cannot render them.",
+    whyItMatters: "Cards let a customer act on a product, an appointment slot or a menu item with one tap instead of typing a reply the bot might misread, which shortens the path to a booking or an order.",
+    systemsContext: "Each messaging platform defines its own card formats, such as Adaptive Cards in Microsoft Teams or carousels in Facebook Messenger, so designers build cards alongside quick reply buttons in the conversational UI and keep a plain text fallback for an SMS chatbot, since standard text messages cannot display them.",
   },
   {
     title: "Bounce Rate",
@@ -652,11 +653,11 @@ export const GLOSSARY_TERMS: readonly GlossaryTerm[] = [
     definitions: [
       {
         partOfSpeech: "noun",
-        text: "Business process outsourcing, or BPO, delegates specific business functions, such as payroll, bookkeeping, customer support or data entry, to external third-party providers under a service contract. Back-office BPO covers internal functions like accounting, while front-office BPO covers customer-facing work like call centers.",
+        text: "Business process outsourcing, or BPO, is the practice of contracting an outside provider to run a specific business function, such as payroll, bookkeeping, customer support or data entry, under a service agreement. Back-office BPO covers internal work, as when a dental practice hands insurance billing to a billing company, while front-office BPO covers customer-facing work, as when an HVAC contractor sends after-hours calls to an answering service.",
       },
     ],
-    whyItMatters: "BPO replaces the cost of hiring and training in-house staff with a contracted fee and frees a company to focus on its core competencies, though it hands day-to-day control of quality and data to the provider.",
-    systemsContext: "BPO arrangements depend on service level agreements, shared access to systems such as accounting software or a help desk, and data protection terms, and AI automation now competes with outsourcing for many repetitive tasks.",
+    whyItMatters: "Outsourcing turns the cost of hiring and training staff into a contracted fee, but it also hands day-to-day control of quality and customer data to another company, so the contract has to spell out response times, error rates and who owns the records.",
+    systemsContext: "A BPO provider works under service level agreements with access to systems such as the CRM or accounting software, signs a Business Associate Agreement under HIPAA when it handles patient data for a medical practice and now competes with AI agents and automation workflows for many repetitive tasks.",
   },
   {
     title: "Call Masking",
@@ -731,11 +732,11 @@ export const GLOSSARY_TERMS: readonly GlossaryTerm[] = [
     definitions: [
       {
         partOfSpeech: "noun",
-        text: "Canned messages are pre-written response templates that customer service agents insert into a chat, email or ticket reply to answer common inquiries. Agents typically pull them up with a shortcut or menu and personalize fields, such as the customer's name or order number, before sending.",
+        text: "Canned messages are pre-written replies that a support agent inserts into a chat, email or ticket to answer a question the business hears every day. At an online store, an agent might type a short keyboard shortcut to pull up the shipping delay reply, let merge tags fill in the customer's name and tracking number, then adjust a line before sending.",
       },
     ],
-    whyItMatters: "They cut response time on repetitive questions and keep answers about policies, pricing and procedures consistent across every agent.",
-    systemsContext: "Canned messages live in help desk, live chat and shared inbox platforms, and the same approved answers often seed a chatbot's knowledge base or AI-suggested replies.",
+    whyItMatters: "A team that fields the same handful of questions all day cuts its average response time and stops giving customers three different versions of the return policy, as long as someone updates the library whenever hours, prices or policies change.",
+    systemsContext: "Canned messages are stored in help desk, live chat and unified inbox tools, where a support agent searches them by keyword or category, and the same approved wording often seeds the knowledge base or the smart responses that suggest a reply before the agent starts typing.",
   },
   {
     title: "Cash Flow Forecasting",
@@ -772,11 +773,11 @@ export const GLOSSARY_TERMS: readonly GlossaryTerm[] = [
     definitions: [
       {
         partOfSpeech: "noun",
-        text: "Chat automation uses software to read incoming chat messages and reply to, route or act on them without a human agent typing each response. It ranges from rule-based keyword triggers and scripted flows to AI models that interpret free-form questions.",
+        text: "Chat automation is the use of software to read incoming chat messages and answer, route or act on them without a staff member typing each reply. Simple setups fire a scripted answer when a keyword trigger matches, while AI-driven ones rely on large language models to interpret free-form questions, so an HVAC contractor's website chat can ask for the address and symptoms of a failed unit and book the service visit itself.",
       },
     ],
-    whyItMatters: "Automated replies answer routine questions in seconds at any hour, which lowers support costs and frees staff for conversations that need judgment.",
-    systemsContext: "Chat automation runs inside website chat widgets, messaging apps and help desks, and it depends on a knowledge base, CRM integrations and a clear handoff rule for passing conversations to a human.",
+    whyItMatters: "Automated replies cover the questions that arrive after hours and on weekends, when a small team cannot watch the chat, so a homeowner with a broken air conditioner gets an appointment while still on the site instead of calling the next company on the list.",
+    systemsContext: "Chat automation lives in web chat widgets, messaging apps and help desks, where it pulls answers from a knowledge base and saves names, phone numbers and requests to the CRM, while a human handover rule decides which conversations go to a person.",
   },
   {
     title: "Chat Logs",
@@ -837,11 +838,11 @@ export const GLOSSARY_TERMS: readonly GlossaryTerm[] = [
     definitions: [
       {
         partOfSpeech: "noun",
-        text: "A chatbot archive stores past chatbot conversations long term as searchable transcripts, with metadata such as date, channel, user and outcome. It keeps closed conversations retrievable for compliance, training and quality review.",
+        text: "A chatbot archive is the long-term store of a chatbot's closed conversations, kept as searchable transcripts with details such as the date, channel, customer and outcome of each one. Staff pull records from it by keyword, customer or date range, as when an online store checks exactly what its bot said about a return window months earlier before replying to a disputed refund.",
       },
     ],
-    whyItMatters: "An archive gives the business a record for settling customer disputes, answering legal or regulatory requests and auditing exactly what the bot told customers.",
-    systemsContext: "The archive receives closed chat logs from the live system and supplies real examples for retraining the bot, while data retention policies and privacy laws determine how long each record may stay.",
+    whyItMatters: "An archive lets a business prove what its bot told a customer, answer a legal or regulatory request without digging through exports and find answers the bot has been getting wrong for months.",
+    systemsContext: "Finished chat logs flow into the archive from the live chatbot and come back out as training data or as samples for chatbot analytics, while a retention policy decides how long each transcript stays and HIPAA governs any transcript at a medical practice that holds patient details.",
   },
   {
     title: "Chatbot Automation",
@@ -902,11 +903,11 @@ export const GLOSSARY_TERMS: readonly GlossaryTerm[] = [
     definitions: [
       {
         partOfSpeech: "noun",
-        text: "A chatbot persona is the personality, tone and characteristics assigned to a chatbot, including its name, vocabulary, level of formality and the way it handles errors. It gives the bot a distinctive brand voice that stays consistent across every conversation.",
+        text: "A chatbot persona is the personality a business gives its chatbot, defined by its name, tone, vocabulary, level of formality and the way it apologizes when it gets something wrong. A pediatric dental practice might give its bot a warm, plain-spoken voice that greets parents by first name, while a law office's intake bot stays formal, avoids humor and says plainly that it cannot give legal advice.",
       },
     ],
-    whyItMatters: "A clear persona builds customer trust and makes conversations easier to follow, because users know what kind of help to expect and the tone matches the rest of the brand.",
-    systemsContext: "Teams write the persona into the bot's scripted responses or into the system prompt of a large language model, and align it with the chatbot avatar and the company's style guide.",
+    whyItMatters: "Customers judge the business by how its bot talks to them, and a persona that clashes with the rest of the brand or jokes at the wrong moment erodes trust in the very conversations meant to win a booking.",
+    systemsContext: "Writers build the persona into every scripted response of a rule-based chatbot or into the system prompt that guides large language models, a job for prompt engineering, and they match it to the chatbot avatar on screen and to the customer persona the business wants to reach.",
   },
   {
     title: "Chatbot UX",
@@ -928,11 +929,11 @@ export const GLOSSARY_TERMS: readonly GlossaryTerm[] = [
     definitions: [
       {
         partOfSpeech: "noun",
-        text: "Chatforms are interactive forms embedded in a chat interface that collect user information through conversational prompts, asking one question at a time instead of displaying every field at once. Each answer can trigger input validation and determine which question appears next.",
+        text: "Chatforms are forms presented inside a chat window as a series of conversational prompts, so a visitor answers one question at a time instead of facing every field at once. At a personal injury law office, a chatform handles intake by asking for the type of accident, then the date and then a phone number, checking each answer with input validation and using it to choose the next question.",
       },
     ],
-    whyItMatters: "Presenting one question at a time reduces the friction of long intake or lead capture forms, and an A/B test against a traditional form shows whether the format actually raises completion rates for a given audience.",
-    systemsContext: "Chatforms send submitted answers to CRMs, email marketing tools or spreadsheets, and they often appear on conversational landing pages or inside website chat widgets.",
+    whyItMatters: "Splitting a long intake or lead form into single questions can raise completion on a phone screen, and an A/B test against the current form shows whether it does so for a given audience before the business converts every page.",
+    systemsContext: "Chatforms are the conversational counterpart of webforms and often appear on a conversational landing page or in a web chat widget, writing each answer to a custom field in the CRM or email platform and using rules such as custom regex to reject a malformed phone number or ZIP code as it is typed.",
   },
   {
     title: "ChatGPT",
@@ -954,11 +955,11 @@ export const GLOSSARY_TERMS: readonly GlossaryTerm[] = [
     definitions: [
       {
         partOfSpeech: "noun",
-        text: "Claude, often called Claude AI, is the family of large language models and the AI assistant built on them, developed by Anthropic for complex reasoning, analysis, writing, coding and content generation. It handles nuanced, multi-step conversations and can work through long documents supplied in a single prompt.",
+        text: "Claude AI is the common name for Claude, the family of large language models developed by Anthropic and the AI assistant built on them, used for writing, analysis, coding and working through long documents. People chat with it in Anthropic's web, desktop and mobile apps, while developers call the same models through an API and choose among model tiers that trade speed and cost against capability.",
       },
     ],
-    whyItMatters: "Businesses use Claude to summarize contracts and reports, draft content and analyze data, with a person still reviewing the output for accuracy before it reaches customers.",
-    systemsContext: "Anthropic offers Claude through its own apps and an API, and through cloud platforms such as Amazon Bedrock and Google Cloud Vertex AI, so developers can build it into chatbots, document workflows and AI agents.",
+    whyItMatters: "A small business can hand Claude drafting and summarizing work that eats staff hours, such as condensing a long commercial lease or turning meeting notes into a proposal, as long as a person checks the output, since any model can state something false with confidence.",
+    systemsContext: "Claude is also offered through Amazon Bedrock and Google Cloud Vertex AI, and it reaches files, calendars and business software through API integration and the Model Context Protocol, an open standard Anthropic introduced, which lets it work as an AI agent that looks things up and takes actions.",
   },
   {
     title: "Click Through Rate",
@@ -981,11 +982,11 @@ export const GLOSSARY_TERMS: readonly GlossaryTerm[] = [
     definitions: [
       {
         partOfSpeech: "noun",
-        text: "Click-to-open rate, or CTOR, measures the percentage of email recipients who clicked a link out of those who opened the email, calculated as unique clicks divided by unique opens. It isolates how well the email's content and calls to action performed once someone read it.",
+        text: "Click-to-open rate, or CTOR, is the share of people who opened an email that went on to click at least one link in it, calculated as unique clicks divided by unique opens. If 200 people open a dental practice's cleaning reminder and 30 of them click the booking link, the CTOR is 15 percent, a figure that reflects the email's content rather than its subject line.",
       },
     ],
-    whyItMatters: "Because it removes subject line and deliverability effects from the calculation, CTOR shows whether the message body, offer and links actually persuade readers to act.",
-    systemsContext: "Email platforms report CTOR next to open rate and click-through rate, and privacy features such as Apple Mail Privacy Protection inflate open counts, which can push CTOR below true engagement.",
+    whyItMatters: "Because it leaves out everyone who never opened, CTOR tells a business whether the offer, the copy and the call to action did their job, which points the next fix at the body of the email instead of the subject line or the send time.",
+    systemsContext: "Email platforms report CTOR beside open rate and click-through rate, and because Apple Mail Privacy Protection fires the tracking pixel that counts an open, inflated opens can drag CTOR below real engagement, which makes A/B testing of offers and link placement a steadier guide than any single send.",
   },
   {
     title: "Cloud Contact Center",
@@ -994,11 +995,11 @@ export const GLOSSARY_TERMS: readonly GlossaryTerm[] = [
     definitions: [
       {
         partOfSpeech: "noun",
-        text: "A cloud contact center is a customer service platform that a provider hosts on remote infrastructure and delivers over the internet, managing inbound and outbound calls, chat, email and messaging. The business pays a subscription, often per agent seat, under a contact center as a service (CCaaS) model instead of buying and maintaining on-premise phone hardware.",
+        text: "A cloud contact center is a customer service platform that a provider hosts and delivers over the internet, handling calls, chat, email and text messages in one system instead of a closet of on-premise phone hardware. The business pays a subscription, often per agent seat, under what the industry calls contact center as a service, and agents log in from a browser or softphone app wherever they are working.",
       },
     ],
-    whyItMatters: "Agents can work from anywhere with an internet connection, and the business scales seats up or down with call volume instead of paying for fixed capacity.",
-    systemsContext: "Cloud contact centers integrate with CRMs, help desks and workforce management tools, and many add AI functions such as interactive voice response, call transcription and chatbot handoff.",
+    whyItMatters: "An HVAC contractor can add dispatchers working from home during a heat wave and drop the extra seats when calls slow, paying for the capacity it uses instead of equipment sized for the busiest week of the year.",
+    systemsContext: "Under one login, a cloud contact center usually combines IVR menus, call routing and call recording with CRM and help desk integrations that open a caller's history as the phone rings, and many add AI features such as transcription or an AI voice agent that handles routine calls before a person picks up.",
   },
   {
     title: "Cognitive Search",
@@ -1033,11 +1034,11 @@ export const GLOSSARY_TERMS: readonly GlossaryTerm[] = [
     definitions: [
       {
         partOfSpeech: "noun",
-        text: "A communication channel is any medium a business and its customers use to exchange messages, including email, live chat, SMS, social media, messaging apps and phone. Channels differ in speed, cost, formality and whether they support real-time two-way conversation.",
+        text: "A communication channel is any route a business and its customers use to exchange messages, such as phone, email, live chat, SMS, social media direct messages and apps like WhatsApp. Channels differ in speed, cost and formality and in whether the exchange happens in real time or through asynchronous messaging, so a restaurant might take reservations by phone, answer menu questions on Instagram and send confirmations by text.",
       },
     ],
-    whyItMatters: "Offering the channels customers already prefer makes the business easier to reach, while spreading a small team across too many channels leads to slow or missed replies.",
-    systemsContext: "An omnichannel setup connects these channels through a shared inbox, help desk or CRM so conversation history follows the customer across them, while a multi-channel setup offers several channels that may run independently.",
+    whyItMatters: "Each channel a small team opens is another inbox someone has to watch, and a message left unanswered on a channel nobody checks loses the lead as surely as a missed call, so reliable coverage of a few channels beats thin coverage of many.",
+    systemsContext: "In an omnichannel setup the channels feed one unified inbox, help desk or CRM so the history follows a customer from a text to a phone call, whereas multi-channel support may run each conversational channel in its own tool with its own records.",
   },
   {
     title: "Contact Center",
@@ -1100,11 +1101,11 @@ export const GLOSSARY_TERMS: readonly GlossaryTerm[] = [
     definitions: [
       {
         partOfSpeech: "noun",
-        text: "A contextual conversation is an exchange in which the AI retains awareness of earlier messages, the customer's history and relevant account data, so each response builds on what the user already said. The bot resolves follow-up questions without asking the user to repeat names, order numbers or earlier details.",
+        text: "A contextual conversation is a chat or voice exchange in which the bot keeps track of what was already said and what it knows about the customer, so each reply builds on earlier messages instead of starting over. When an online store's customer asks where an order is and then asks whether the shipping address can still change, the bot knows which order and which address the second question means.",
       },
     ],
-    whyItMatters: "Context awareness produces personalized, relevant responses, which shortens conversations and spares customers the frustration of re-explaining an issue.",
-    systemsContext: "Contextual conversation depends on session memory, CRM lookups and the context window of the underlying large language model, which together determine how much prior information the bot can use.",
+    whyItMatters: "Context awareness keeps more conversations with the bot and shortens any human handover that does happen, because customers who have to repeat an order number or re-explain a problem get frustrated and ask for a person.",
+    systemsContext: "Context comes from session memory, the context window of the large language models behind the bot and lookups into the CRM or order system, and it has to survive a transfer so the live agent who takes over sees the same chat logs and account details the bot was using.",
   },
   {
     title: "Conversational Channel",
@@ -1152,11 +1153,11 @@ export const GLOSSARY_TERMS: readonly GlossaryTerm[] = [
     definitions: [
       {
         partOfSpeech: "noun",
-        text: "A conversational landing page replaces traditional form fields with a chatbot-style exchange, asking visitors questions one at a time and responding to each answer as it collects their information. The conversation fills the page instead of a layout of text blocks and a form.",
+        text: "A conversational landing page is a landing page whose main content is a chat-style exchange, asking visitors one question at a time and responding to each answer, in place of a block of copy beside a form. A roofing contractor running storm damage ads might send clicks to a page that asks about the roof's age, the visible damage and whether an insurance claim is open, then offers an inspection time.",
       },
     ],
-    whyItMatters: "It qualifies leads while it captures them, routing each visitor to a booking link, a sales call or a nurture sequence based on their answers.",
-    systemsContext: "Conversational landing pages receive traffic from ads and email campaigns, push collected data into the CRM or email platform, and need an A/B test against a standard landing page to confirm they convert better.",
+    whyItMatters: "The answers qualify the lead while the page captures it, so a homeowner with an open claim can go straight to the booking calendar while a casual browser goes into lead nurturing by email instead of tying up a sales call.",
+    systemsContext: "Paid traffic from pay-per-click ads or social campaigns lands on the page and the answers flow into the CRM for lead scoring and appointment bookings, while an A/B test against a standard landing page shows whether the conversation format lifts the conversion rate enough to keep it.",
   },
   {
     title: "Conversational Marketing",
@@ -1178,11 +1179,11 @@ export const GLOSSARY_TERMS: readonly GlossaryTerm[] = [
     definitions: [
       {
         partOfSpeech: "noun",
-        text: "Conversational support delivers customer service through chat, messaging and voice interfaces as an ongoing back-and-forth exchange, with chatbots and human agents working in the same thread. The customer gets answers inside the conversation instead of submitting a ticket and waiting for an email reply.",
+        text: "Conversational support is customer service delivered as an ongoing back-and-forth in chat, text messaging, WhatsApp or voice, with a chatbot and human staff able to work in the same thread. A customer who texts an auto repair shop to ask whether a car is ready can get the status from the bot, ask about the bill and reach a service writer without starting over or filling out a form.",
       },
     ],
-    whyItMatters: "Customers resolve simple issues during the conversation itself and keep the full history in one thread, while agents can handle several chats at once instead of one phone call at a time.",
-    systemsContext: "Conversational support runs on help desk and messaging platforms that log each conversation as a tracked record and connect chatbots, knowledge bases and the CRM so agents see full context at handoff.",
+    whyItMatters: "Questions get settled inside the conversation instead of turning into a support ticket and an email chain, and because asynchronous messaging does not hold anyone on the line, one staff member can keep several customers moving at once where a phone call allows only one.",
+    systemsContext: "Help desk and messaging platforms log each thread behind conversational support as a tracked record, joining the chatbot, the knowledge base and the CRM so that a human handover passes along the full history and the customer's account details.",
   },
   {
     title: "Conversational UI",
@@ -1437,11 +1438,11 @@ export const GLOSSARY_TERMS: readonly GlossaryTerm[] = [
     definitions: [
       {
         partOfSpeech: "noun",
-        text: "A custom regex is a regular expression written to match a specific text pattern, such as an invoice number format, a phone number or a product code, for validation or data extraction. The pattern defines the allowed characters, lengths and positions, and the software tests each input against it.",
+        text: "A custom regex is a regular expression a business writes to describe a text pattern that a chatbot, form or automation tool should accept or extract, beyond the built-in checks for email addresses and phone numbers. An HVAC contractor might write one for its work order format, WO followed by six digits, so the chatbot rejects a mistyped number and an email parser can find the order number in a supplier's message.",
       },
     ],
-    whyItMatters: "Precise patterns reject malformed entries at the point of capture and pull structured values out of unstructured text, which keeps bad data out of reports and workflows.",
-    systemsContext: "Form builders, chatbots, email parsers, spreadsheets and automation tools accept regex rules, and a pattern that is too broad lets bad data through while one that is too narrow blocks valid input.",
+    whyItMatters: "Catching a malformed account number or order ID as it is typed keeps bad records out of the CRM and the scheduling system, where fixing them later costs staff time and sometimes a missed appointment.",
+    systemsContext: "Many chatbot builders take a custom regex in a request user data node or other input step, and form builders, spreadsheets and automation workflows use the same syntax for data quality checks and information extraction, though a pattern that is too loose lets errors through and one too strict turns away valid answers.",
   },
   {
     title: "Custom Script",
@@ -1477,11 +1478,11 @@ export const GLOSSARY_TERMS: readonly GlossaryTerm[] = [
     definitions: [
       {
         partOfSpeech: "noun",
-        text: "Customer advocacy is the practice of encouraging satisfied customers to promote a brand through reviews, referrals, testimonials and case studies. Advocacy programs identify loyal customers, ask them at the right moment and make each action easy to complete.",
+        text: "Customer advocacy is the practice of turning satisfied customers into active promoters of a business through reviews, referrals, testimonials and case studies. A program finds likely advocates, often through a satisfaction or Net Promoter Score survey, and asks at a good moment, as when a landscaping company sends a referral link the week a client compliments the new patio.",
       },
     ],
-    whyItMatters: "Prospects weigh peer recommendations heavily, so a steady flow of reviews and referrals brings in warmer leads without paid media spend.",
-    systemsContext: "Advocacy programs use satisfaction signals such as Net Promoter Score to find promoters, and they connect to review platforms, referral tracking software and the CRM records that log who referred whom.",
+    whyItMatters: "Prospects give more weight to a neighbor's recommendation or a page of recent reviews than to an ad, so a steady advocacy habit brings in warmer leads at a lower customer acquisition cost than paid media.",
+    systemsContext: "Advocacy draws on CSAT scores and other customer feedback to find promoters, tracks referrals in the CRM and feeds word of mouth and review sites, though Google's review policies bar a business from asking only the customers it expects to be happy, so review requests go to everyone while referral and testimonial requests can target enthusiasts.",
   },
   {
     title: "Customer Analytics",
@@ -1517,11 +1518,11 @@ export const GLOSSARY_TERMS: readonly GlossaryTerm[] = [
     definitions: [
       {
         partOfSpeech: "noun",
-        text: "Customer delight is the deliberate practice of exceeding customer expectations at chosen moments, such as an unexpectedly fast resolution, a personal note or a proactive fix, so the experience feels memorable rather than merely adequate. It differs from satisfaction, which only records whether expectations were met.",
+        text: "Customer delight is the deliberate practice of exceeding what a customer expects at chosen moments, so the experience is remembered rather than merely acceptable. A pet groomer that texts the owner a photo of the freshly groomed dog before pickup, or a bakery that remembers a regular's birthday order, creates delight at almost no cost, whereas customer satisfaction measures only whether expectations were met.",
       },
     ],
-    whyItMatters: "Delighted customers are more likely to return and to recommend the business by word of mouth, which compounds into referrals and reviews.",
-    systemsContext: "Delight moments rely on CRM data such as purchase history and key dates to personalize the gesture, and teams gauge their effect through satisfaction surveys, repeat purchase rates and referral volume.",
+    whyItMatters: "Small surprises give customers a story to tell, which feeds word of mouth and reviews and makes a repeat visit more likely, but delight works only on top of reliable basics, since no gesture makes up for a late delivery or a wrong order.",
+    systemsContext: "Delight at scale depends on CRM data such as birthdays, purchase history and past complaints, timed along the customer journey by automation rules, and its effect appears over months in customer retention and referral counts rather than in any single CSAT score.",
   },
   {
     title: "Customer Effort Score",
@@ -1647,11 +1648,11 @@ export const GLOSSARY_TERMS: readonly GlossaryTerm[] = [
     definitions: [
       {
         partOfSpeech: "noun",
-        text: "Customer experience transformation is a large-scale change initiative that fundamentally redesigns how an organization interacts with customers, rebuilding processes, technology and culture around customer needs instead of internal departments. It usually involves adopting new systems, retraining staff and changing how teams are measured.",
+        text: "Customer experience transformation is a planned, organization-wide overhaul of how a business serves its customers, rebuilding processes, technology and staff habits around the customer's path rather than around internal departments. For a dental group with three offices, it might mean replacing paper intake, phone tag over appointments and separate systems at each location with online booking, automated text reminders and one shared patient record.",
       },
     ],
-    whyItMatters: "Transformation targets the structural causes of poor experience, such as disconnected systems or handoffs between departments, which incremental fixes cannot reach.",
-    systemsContext: "A transformation typically replaces or consolidates core parts of the CX tech ecosystem, such as the CRM and help desk, and relies on a CX strategy and baseline metrics to measure progress.",
+    whyItMatters: "Patching individual complaints leaves their causes in place, such as data trapped in legacy systems or a customer passed between staff who cannot see each other's notes, and a transformation goes after those causes, though it costs more and takes longer than any single fix.",
+    systemsContext: "The work usually starts with journey mapping and a customer experience strategy before it replaces or connects pieces of the CX tech ecosystem such as the CRM and help desk, and progress is measured against KPIs like customer effort score and first call resolution recorded before anything changed.",
   },
   {
     title: "Customer Feedback",
@@ -1830,11 +1831,11 @@ export const GLOSSARY_TERMS: readonly GlossaryTerm[] = [
     definitions: [
       {
         partOfSpeech: "noun",
-        text: "A CX tech ecosystem is the set of integrated software a business uses to manage customer experience, typically a CRM, help desk, email and SMS platforms, chatbots, survey tools, analytics and scheduling or payment systems. Integrations and APIs share customer data among these tools so every system works from the same record.",
+        text: "A CX tech ecosystem is the full set of software a business uses to serve its customers together with the connections among those tools, typically a CRM, a help desk, email and SMS platforms, a chatbot, survey tools and scheduling or payment systems. At a med spa, a booking made through the website chatbot should create the client record, trigger the reminder texts and appear on the front desk calendar without anyone copying it over.",
       },
     ],
-    whyItMatters: "A well-connected ecosystem stops customers from repeating themselves across channels and stops staff from re-entering data, while a disconnected one creates the gaps customers notice.",
-    systemsContext: "The ecosystem depends on a shared data model, consistent customer identifiers and integration methods such as native connectors, webhooks or automation platforms to keep records synchronized.",
+    whyItMatters: "When the pieces share data, a client never repeats details already given and staff stop re-entering the same information, whereas a disconnected ecosystem produces the double bookings, missed follow-ups and misspelled names that customers notice first.",
+    systemsContext: "The ecosystem holds together through a shared data model with one ID per customer and through API integration, webhooks or automation platforms that keep records in sync, and its weak points are usually legacy systems without an API, which force someone to export and re-import spreadsheets by hand.",
   },
   {
     title: "Daily Budget",
@@ -2391,11 +2392,11 @@ export const GLOSSARY_TERMS: readonly GlossaryTerm[] = [
     definitions: [
       {
         partOfSpeech: "noun",
-        text: "Headless commerce separates the frontend presentation layer, the storefront shoppers see, from the backend business logic that manages products, pricing, carts, checkout and orders. The two layers communicate through APIs, so one backend can serve a website, mobile app, in-store kiosk or voice assistant, each with its own independently built frontend.",
+        text: "Headless commerce is an online store architecture that separates the storefront shoppers see, called the head, from the backend that manages products, prices, carts, checkout and orders. The two halves communicate only through APIs, so a coffee roaster can run its website, a mobile app and a wholesale ordering portal from one catalog and one checkout, with each front end built and changed on its own schedule.",
       },
     ],
-    whyItMatters: "It gives full control over site design and page speed and lets a business add sales channels without rebuilding its catalog and checkout, at the cost of more development work and ongoing maintenance than a templated store.",
-    systemsContext: "Headless setups pair a commerce backend such as Shopify, BigCommerce or commercetools with a frontend framework such as Next.js and a headless CMS, connected through GraphQL or REST APIs.",
+    whyItMatters: "Full control over design and page speed and the freedom to add sales channels without rebuilding the catalog come at the price of developer time for changes a templated store handles in its admin screens, so headless rarely pays off for a shop with one website.",
+    systemsContext: "A typical headless build pairs a commerce backend such as Shopify, BigCommerce or commercetools with a front-end framework such as Next.js through GraphQL or a REST API, and the same order data can then serve multi-channel ecommerce, mcommerce apps and conversational commerce.",
   },
   {
     title: "Help Desk",
@@ -2484,11 +2485,11 @@ export const GLOSSARY_TERMS: readonly GlossaryTerm[] = [
     definitions: [
       {
         partOfSpeech: "noun",
-        text: "In-app support delivers customer help directly inside a mobile or web application through chat, help center articles, guided tours, contextual tooltips or ticket forms, so users get assistance without leaving the app. Each support request can carry context automatically, such as the user's account, device, app version and the screen where the problem occurred.",
+        text: "In-app support is customer help delivered inside a mobile or web application through a chat window, help articles, guided tours or a report-a-problem form, so the user never leaves the app to get an answer. Each request can carry details automatically, such as the account, device, app version and screen in use, so when a member of a gym's booking app cannot reserve a class, the chat opens with that context already attached.",
       },
     ],
-    whyItMatters: "Removing the trip to an outside support site cuts friction at the moment a user is stuck, which reduces app abandonment and gives agents the context to solve the problem faster.",
-    systemsContext: "In-app support runs through software development kits from platforms such as Intercom and Zendesk, connects to the help desk and knowledge base, and often pairs a chatbot for common questions with human handover for account-specific issues.",
+    whyItMatters: "Help that appears at the moment someone gets stuck keeps a booking or a purchase from being abandoned, and the attached details spare staff the back-and-forth of asking which phone, which version and which screen.",
+    systemsContext: "Support platforms such as Intercom and Zendesk provide a software development kit that embeds chat and articles in an app and ties them to the help desk and knowledge base, and a common pattern puts a chatbot in front for routine questions with human handover for anything involving the customer's account.",
   },
   {
     title: "Inbound Call Center",
@@ -2497,11 +2498,11 @@ export const GLOSSARY_TERMS: readonly GlossaryTerm[] = [
     definitions: [
       {
         partOfSpeech: "noun",
-        text: "An inbound call center receives and handles calls that customers place for support, sales or general inquiries, whether its representatives sit in one facility or work remotely. Call routing, queue management and a shared knowledge base decide how quickly each caller reaches someone who can resolve the issue.",
+        text: "An inbound call center is a team that answers the calls customers place for support, sales, scheduling or general questions, whether its representatives share one room or work remotely. An IVR menu sorts callers and call routing sends each one to the next free representative with the right skills, so a plumbing company's emergency line can put a burst pipe ahead of a request for a quote.",
       },
     ],
-    whyItMatters: "Every inbound caller already wants something, so hold times, abandoned calls and first call resolution translate directly into retained customers and closed sales.",
-    systemsContext: "Inbound centers run on a phone system with an IVR and automatic call distribution, and they connect to the CRM so representatives see the caller's history as the call connects.",
+    whyItMatters: "Every inbound caller already wants something, so long holds and abandoned calls turn directly into jobs lost to a competitor, while strong first call resolution saves the customer a second call and the business the cost of handling the same problem twice.",
+    systemsContext: "A small business often gets this capability without a room of desks, through a cloud contact center, a virtual receptionist service or an AI voice agent that covers overflow and after-hours calls, with the CRM showing the caller's history as the line rings and average handling time tracked alongside hold times.",
   },
   {
     title: "Information Extraction",
@@ -2523,11 +2524,11 @@ export const GLOSSARY_TERMS: readonly GlossaryTerm[] = [
     definitions: [
       {
         partOfSpeech: "noun",
-        text: "Information retrieval finds the documents or records in a large database or knowledge base that best match a query and ranks them by relevance. It combines indexing, keyword matching and, increasingly, semantic similarity to decide what a searcher sees first.",
+        text: "Information retrieval is the field and the process of finding the documents or records in a large collection that best answer a query, then ranking them by relevance. A retrieval system builds an index ahead of time and scores each item by keyword match, semantic similarity or both, which is how a law office's search can surface a past contract with an indemnity clause even when the query used different words.",
       },
     ],
-    whyItMatters: "Retrieval quality determines whether staff, customers or an AI assistant find the right answer in a knowledge base or settle for an incomplete one.",
-    systemsContext: "Information retrieval is the foundation of search engines and knowledge management, and it supplies the source passages that retrieval augmented generation hands to a large language model.",
+    whyItMatters: "Weak retrieval means staff, customers or a chatbot miss an answer that is already written down in the knowledge base, so the business ends up answering the same question by hand or, worse, sends an AI reply built on the wrong document.",
+    systemsContext: "Information retrieval underlies web search, cognitive search and AI knowledge management, and in retrieval-augmented generation it selects the passages handed to large language models before they answer, a different job from information extraction, which pulls specific facts out of a document once it has been found.",
   },
   {
     title: "Instagram Automation",
@@ -2536,11 +2537,11 @@ export const GLOSSARY_TERMS: readonly GlossaryTerm[] = [
     definitions: [
       {
         partOfSpeech: "noun",
-        text: "Instagram automation uses scheduling tools, chatbots and Meta's official Instagram APIs to handle recurring tasks such as publishing posts, replying to direct messages and responding to comments. Bots that auto-follow, auto-like or mass-comment from an account fall outside those APIs and violate Instagram's terms of use.",
+        text: "Instagram automation is the use of software to handle recurring Instagram work, such as publishing scheduled posts, answering direct messages and replying to comments, through the official Meta APIs open to business and creator accounts. A boutique might load a week of product posts on Sunday night and have its size chart sent by direct message to anyone who comments SIZE, while bots that auto-follow, auto-like or mass-comment fall outside those APIs and break Instagram's terms of use.",
       },
     ],
-    whyItMatters: "Automation keeps a brand's posting schedule and message response times consistent without someone watching the app all day.",
-    systemsContext: "Automation through the official APIs requires an Instagram business or creator account, and it usually pairs a social media scheduler with an Instagram chatbot and the CRM that stores the leads those conversations produce.",
+    whyItMatters: "Questions left in comments and messages after hours get an immediate answer instead of a reply the next business day, and a small team keeps a steady posting schedule without anyone watching the app all day.",
+    systemsContext: "Most setups pair a scheduling tool with an Instagram chatbot built on the same Meta platform as the Messenger API, using keyword triggers and automation rules to decide what each comment or message receives before passing captured leads to a CRM or email list.",
   },
   {
     title: "Instagram Chatbot",
@@ -2549,11 +2550,11 @@ export const GLOSSARY_TERMS: readonly GlossaryTerm[] = [
     definitions: [
       {
         partOfSpeech: "noun",
-        text: "An Instagram chatbot connects to an Instagram professional account through Meta's messaging API and answers Direct Messages automatically, providing customer support and shopping assistance such as product details and order status. It can also open a conversation when someone comments on a post or replies to a story with a set keyword.",
+        text: "Instagram chatbots are automated assistants that answer direct messages sent to an Instagram professional account, connecting through Meta's messaging API rather than logging in the way a person would. A conversation can begin when someone messages the account, replies to a story or comments a set keyword on a post, and the bot then responds from scripted flows or an AI model, for instance by giving a restaurant's hours or looking up an online order's shipping status.",
       },
     ],
-    whyItMatters: "A prompt reply inside the app keeps an interested buyer in the conversation instead of leaving the question unanswered until business hours.",
-    systemsContext: "Instagram chatbots share Meta's messaging infrastructure with Messenger bots, hand complex conversations to a live agent through the inbox, and push captured contact details into a CRM or email platform.",
+    whyItMatters: "Shoppers who discover a product on Instagram often ask about price, sizing or availability right there in the app, and a business that answers in seconds keeps that buyer from scrolling on to the next account.",
+    systemsContext: "Because Instagram messaging runs on the same Meta platform as the Messenger API, one omnichannel chatbot often serves both channels, works within the same 24-hour messaging window, hands harder conversations to a live agent through a unified inbox and saves the contact details it gathers to a CRM.",
   },
   {
     title: "Intelligent Routing",
@@ -2562,11 +2563,11 @@ export const GLOSSARY_TERMS: readonly GlossaryTerm[] = [
     definitions: [
       {
         partOfSpeech: "noun",
-        text: "Intelligent routing uses AI to direct each call, chat or message to the best available resource, whether a specific agent, team or bot, based on the customer's intent, language, history and value rather than simple queue order. It reads signals such as the IVR selection, the wording of a message and CRM data before it decides.",
+        text: "Intelligent routing uses AI to decide where each incoming call, chat or message should go, choosing the agent, team or bot best suited to it from the customer's stated need, language, history and account value instead of plain queue order. When a caller tells an HVAC contractor's phone system that the air conditioning has stopped working, natural language understanding tags the request as urgent and sends it to the on-call dispatcher, while a question about a maintenance plan goes to the office queue.",
       },
     ],
-    whyItMatters: "Matching each customer to the right resource on the first attempt cuts transfers and wait times, which improves efficiency, first contact resolution and customer satisfaction.",
-    systemsContext: "Intelligent routing sits on top of automatic call distribution and contact center queues, and it depends on intent classification, skills-based agent profiles and CRM lookups to make each decision.",
+    whyItMatters: "Fewer transfers mean shorter waits and fewer customers explaining the same problem twice, so more issues close on the first contact and the staff with special skills spend their hours on the work that needs them.",
+    systemsContext: "It builds on ordinary call routing and ticket routing and reads the IVR menu choice, language detection results and the caller's CRM record before each decision, with the results showing up in first call resolution and average handling time.",
   },
   {
     title: "Intent Data",
@@ -3008,11 +3009,11 @@ export const GLOSSARY_TERMS: readonly GlossaryTerm[] = [
     definitions: [
       {
         partOfSpeech: "noun",
-        text: "A merchant services provider processes card and digital payments for a business, supplying the merchant account, payment gateway and point of sale hardware that let it accept credit cards, debit cards and mobile wallets. Providers include banks, independent sales organizations and payment facilitators such as Square, Stripe and PayPal.",
+        text: "Merchant services providers are the banks, independent sales organizations and payment facilitators such as Square and Stripe that let a business accept card and digital wallet payments, supplying the merchant account, payment gateway and card terminals. When a diner taps a card at a restaurant, the provider requests authorization from the card issuer, settles the approved sales in a daily batch and deposits the funds in the restaurant's bank account, taking its fees from each deposit or in a monthly charge.",
       },
     ],
-    whyItMatters: "Processing fees, pricing models, payout timing and chargeback handling vary between providers and apply to every sale, so the choice of provider directly affects margin and cash flow.",
-    systemsContext: "The provider's payment gateway connects to the point of sale system, ecommerce checkout and invoicing tools, and its deposit and fee reports feed bank reconciliation in the accounting system.",
+    whyItMatters: "Pricing model, payout schedule and chargeback handling apply to every card sale, so the choice of provider shows up directly in a business's margins and in how long cash from a busy weekend takes to reach the bank.",
+    systemsContext: "Its gateway links the point of sale system, online checkout and the invoicing tools that collect accounts receivable to the card networks within PCI DSS security rules, while its deposit and fee reports feed bank reconciliation and cash flow forecasting.",
   },
   {
     title: "Merge Tag",
@@ -3035,11 +3036,11 @@ export const GLOSSARY_TERMS: readonly GlossaryTerm[] = [
     definitions: [
       {
         partOfSpeech: "noun",
-        text: "The Messenger API, part of Meta's Messenger Platform, is the Facebook application programming interface that lets software send and receive Messenger conversations on behalf of a Facebook Page. It delivers incoming messages to a webhook and accepts replies through the Send API, including text, buttons, templates and quick replies.",
+        text: "Messenger API refers to the part of Meta's Messenger Platform that lets software receive and send Facebook Messenger conversations on behalf of a business's Facebook Page. Each incoming message reaches the business's server or chatbot platform through webhooks, and replies travel back through the Send API as text, images, structured templates or quick reply buttons.",
       },
     ],
-    whyItMatters: "It allows a business to automate conversations at scale, within Meta's rule that standard messages go out only during the 24-hour window after a customer's last message unless an approved message tag applies.",
-    systemsContext: "The Messenger API requires a Meta app, a Page access token and app review for messaging permissions, and chatbot builders, help desks and CRMs use it to bring Messenger into their inboxes.",
+    whyItMatters: "A restaurant can answer takeout and reservation questions on its Page automatically, but Meta allows standard messages only within 24 hours of the customer's last message, so follow-ups have to be planned around that window rather than sent whenever the business likes.",
+    systemsContext: "Using the Messenger API requires a Meta app, a Page access token and app review for messaging permissions, and chatbot builders, help desks and unified inbox tools depend on it for Messenger chatbot integration, often running an Instagram chatbot and other Instagram automation on the same platform.",
   },
   {
     title: "Messenger Chatbot Integration",
@@ -3220,11 +3221,11 @@ export const GLOSSARY_TERMS: readonly GlossaryTerm[] = [
     definitions: [
       {
         partOfSpeech: "noun",
-        text: "An omnichannel chatbot is a single conversational AI deployed across several channels, such as a website widget, SMS, WhatsApp, Facebook Messenger and Instagram, from one shared set of intents and knowledge. It keeps conversation context across those channels, so a customer who starts in the website widget can continue by text message without repeating details.",
+        text: "Omnichannel chatbots are single conversational AI systems that serve several channels at once, such as a website widget, SMS, WhatsApp, Facebook Messenger and Instagram, from one shared set of intents, answers and business rules. A dental patient who asks about whitening on the practice's website can later reply to a text message on the same topic, and the bot picks up with the earlier exchange in view instead of starting over.",
       },
     ],
-    whyItMatters: "One bot configuration gives the same answers on every channel, which cuts the upkeep of separate bots and stops channels from contradicting each other.",
-    systemsContext: "Each channel connects through its own messaging API, and cross-channel memory works only when the bot can match the visitor to one customer profile, typically by phone number or email address in a CRM.",
+    whyItMatters: "Changing holiday hours or a policy in one place updates every channel, which cuts the upkeep of running separate bots and keeps the website from telling customers one thing while Messenger tells them another.",
+    systemsContext: "Each channel still connects through its own interface, such as the WhatsApp API or the Messenger API, and continuity across them depends on matching every visitor to one customer profile in the CRM, usually by phone number or email address, with a unified inbox giving staff the same combined history when a human handover happens.",
   },
   {
     title: "Omnichannel Messaging",
@@ -3502,11 +3503,11 @@ export const GLOSSARY_TERMS: readonly GlossaryTerm[] = [
     definitions: [
       {
         partOfSpeech: "noun",
-        text: "Real-time engagement is marketing and support activity that responds to customer actions and behaviors as they happen, using live signals such as page views, form submissions and cart activity to trigger a message, offer or chat invitation within moments.",
+        text: "Real-time engagement is marketing and support activity that responds to what a customer is doing at the moment it happens, rather than in a batch the next day. Live signals such as a visitor lingering on a pricing page, a form submission or a missed phone call fire a trigger that opens a chat invitation, sends a text or alerts a salesperson within seconds, as when an HVAC contractor's system texts back a caller whose call went unanswered.",
       },
     ],
-    whyItMatters: "Reaching someone while their intent is fresh, before they leave the site or contact a competitor, captures interest that a next-day follow-up often loses.",
-    systemsContext: "It runs on event tracking that streams user actions to a marketing automation or customer data platform, plus trigger rules that decide which behavior fires which response on which channel.",
+    whyItMatters: "Interest fades fast once a prospect closes the tab or dials the next company on the list, so a response that lands while the need is fresh wins jobs that a next-morning follow-up would lose.",
+    systemsContext: "Event data from a tracking pixel, webhooks and the website's live chat flows into marketing automation rules that decide which action fits which behavior, which ties the practice closely to speed to lead and to the timing of each abandoned cart email.",
   },
   {
     title: "Recommendation Systems",
@@ -3515,11 +3516,11 @@ export const GLOSSARY_TERMS: readonly GlossaryTerm[] = [
     definitions: [
       {
         partOfSpeech: "noun",
-        text: "Recommendation systems are AI models that predict which products, content or services a user is most likely to want and rank them for display. They use collaborative filtering, which learns from the behavior of similar users, content-based filtering, which matches item attributes to a user's past choices, or a hybrid of both.",
+        text: "Recommendation systems are machine learning models that predict which products, content or services a particular customer is most likely to want and rank them for display. Collaborative filtering learns from what similar customers bought or viewed and content-based filtering matches item attributes such as color, size or style to a person's past choices, with many systems blending the two methods.",
       },
     ],
-    whyItMatters: "Relevant suggestions surface items a customer would not have searched for, such as accessories that pair with a recent purchase, which lifts average order value and repeat engagement.",
-    systemsContext: "They depend on clean product catalog data and behavioral event tracking, feed e-commerce storefronts and email product blocks, and teams judge them by the click-through and conversion rates of the items they suggest.",
+    whyItMatters: "An online pet supply store that shows the matching leash beside a new collar, or emails suggestions based on last month's order, raises average order value and repeat sales without adding ad spend.",
+    systemsContext: "Because they learn from product catalog data and the behavioral events a store tracks, these systems struggle with new products and first-time visitors that have no history yet, and their picks show up as product recommendations on the storefront, in email and in upselling prompts, where click-through rate and conversion rate show whether they work.",
   },
   {
     title: "Request User Data Node",
@@ -3528,11 +3529,11 @@ export const GLOSSARY_TERMS: readonly GlossaryTerm[] = [
     definitions: [
       {
         partOfSpeech: "noun",
-        text: "A request user data node is a step in a chatbot flow that asks the user for a specific piece of information, such as a name, email address, phone number or date, checks the answer's format and saves it to a named variable. Later nodes reuse that variable to personalize messages or branch the conversation.",
+        text: "Request user data node is a chatbot flow-builder term for the step in a conversational flow that asks for a single detail, such as a name, email address, phone number or preferred date, and stores the reply in a variable or custom field. The node checks the reply against the expected format, often with a custom regex, asks again when the input does not fit and passes the clean value to later steps that personalize messages or branch the chatbot decision tree.",
       },
     ],
-    whyItMatters: "It turns a chat into structured lead capture, collecting contact details in a consistent format that sales and booking systems can use without manual cleanup.",
-    systemsContext: "Chatbot builders pair it with validation rules and conditional nodes, and an integration or webhook typically pushes the captured variables into a CRM, email list or calendar tool.",
+    whyItMatters: "A law office intake bot that collects every caller's name, phone number and case type in one validated format hands staff a usable lead instead of a transcript to retype, and fewer typos mean fewer callbacks that never connect.",
+    systemsContext: "Captured values live as custom attributes on the contact record until webhooks or a native integration push them into the CRM, email list or booking calendar, and chatforms offer a multi-field alternative when a conversation would need many questions.",
   },
   {
     title: "REST API",
@@ -3597,11 +3598,11 @@ export const GLOSSARY_TERMS: readonly GlossaryTerm[] = [
     definitions: [
       {
         partOfSpeech: "noun",
-        text: "Return rate, in the customer loyalty sense, measures the share of customers who come back for another purchase after their first transaction, calculated by dividing returning customers by total customers over a set period. Retail reporting also uses the same name for the share of sold items sent back, so every report should state which meaning it uses.",
+        text: "Return rate, in the customer loyalty sense used here, is the share of customers who come back to buy again after their first purchase, found by dividing the number of returning customers by the total number of customers in a set period. A neighborhood bakery whose point of sale system links orders to customer profiles can run this number every quarter, and because retail reports also use the name for the share of sold items sent back, each report should state which meaning it follows.",
       },
     ],
-    whyItMatters: "A repeat sale usually costs less to win than a new customer, so a rising return rate signals that products and service earn loyalty while a falling one flags a retention problem.",
-    systemsContext: "E-commerce platforms such as Shopify report a returning customer rate directly, and the metric ties into customer lifetime value, retention campaigns and loyalty programs designed to raise it.",
+    whyItMatters: "Winning back an existing customer usually costs less than finding a new one, so a falling return rate is an early sign of a service, quality or pricing problem that appears before overall revenue drops.",
+    systemsContext: "Shopify Analytics reports it as returning customer rate, and as one of the plainest measures of customer retention it feeds estimates of customer lifetime value and cohort analysis while also measuring the re-engagement campaigns and loyalty offers meant to raise it.",
   },
   {
     title: "Rule Based Chatbot",
@@ -3649,11 +3650,11 @@ export const GLOSSARY_TERMS: readonly GlossaryTerm[] = [
     definitions: [
       {
         partOfSpeech: "noun",
-        text: "Sales automation uses software to perform repetitive sales tasks, including lead scoring, lead assignment, follow-up emails, meeting scheduling, data entry and pipeline stage updates, based on triggers and rules. Reps spend their time on conversations while the system handles the administrative steps around them.",
+        text: "Sales automation is software that carries out the repetitive parts of selling, such as assigning new leads, sending follow-up emails, booking meetings, logging activity and moving deals between pipeline stages, according to triggers and rules a business sets. When a homeowner requests a roofing estimate online, the system can create the record, text a confirmation, assign the lead to the right estimator and queue three follow-up emails that stop as soon as the homeowner replies.",
       },
     ],
-    whyItMatters: "Every lead gets followed up on time and in the same way, so fewer deals slip through gaps caused by busy schedules or forgotten tasks.",
-    systemsContext: "Sales automation lives in or connects to the CRM, drawing on marketing automation for lead data and on email and calendar integrations, while AI features increasingly draft follow-ups and predict which deals will close.",
+    whyItMatters: "Follow-up stops depending on who remembers, so leads that arrive during a busy week still get a timely reply and the owner can see where each deal stands without asking around.",
+    systemsContext: "Built into or connected to the CRM, sales automation draws on lead scoring from marketing automation and runs each email sequence and booking step through email and Google Calendar integrations, which makes it one of the most direct ways to shorten speed to lead.",
   },
   {
     title: "Sales Funnel",
@@ -3689,11 +3690,11 @@ export const GLOSSARY_TERMS: readonly GlossaryTerm[] = [
     definitions: [
       {
         partOfSpeech: "noun",
-        text: "Scenario automation runs a specific business process or customer scenario end to end through a predefined workflow, in which a trigger such as a new form submission or a paid invoice starts a sequence of actions across connected apps. The automation platform Make, formerly Integromat, calls each of these workflows a scenario.",
+        text: "Scenario automation runs one specific business process from start to finish through a predefined workflow, in which a trigger such as a submitted form or a paid invoice sets off a chain of actions across connected apps. The automation platform Make, formerly Integromat, calls each of these workflows a scenario, and an HVAC contractor might build one that turns every paid invoice into an accounting entry, a text thanking the customer and a review request scheduled for the next day.",
       },
     ],
-    whyItMatters: "Each run follows the same steps in the same order, which removes the copy-and-paste errors and missed handoffs that occur when staff move data between systems by hand.",
-    systemsContext: "Scenarios connect apps through APIs and webhooks, use filters and routers to branch on conditions, and need error handling and monitoring so a failed step does not quietly break the process.",
+    whyItMatters: "Every run follows the same steps in the same order, so the copy-and-paste mistakes and forgotten handoffs that creep in when staff move data between systems by hand stop costing the business time and goodwill.",
+    systemsContext: "As a kind of automation workflow, a scenario links apps through API integration and webhooks and uses filters and routers to branch on conditions, but it needs error alerts and a regular look at its run history so a failed step does not quietly break the process.",
   },
   {
     title: "Search Engine Optimization",
@@ -3784,11 +3785,11 @@ export const GLOSSARY_TERMS: readonly GlossaryTerm[] = [
     definitions: [
       {
         partOfSpeech: "noun",
-        text: "Shopify Analytics is the reporting suite built into the Shopify admin that tracks a store's sales, orders, traffic sources and customer behavior in dashboards and reports. It reports metrics such as total sales, sessions, conversion rate, average order value and returning customer rate, all drawn from the store's own order and session data.",
+        text: "Shopify Analytics is the set of dashboards and reports built into the Shopify admin that track a store's sales, orders, traffic sources and customer behavior from its own order and session data. Its reports show figures such as total sales, sessions, conversion rate, average order value and returning customer rate, while a conversion breakdown follows visitors from a session to adding a product to the cart, reaching checkout and completing an order.",
       },
     ],
-    whyItMatters: "Store owners can see which products, channels and campaigns generate revenue without setting up a separate analytics tool, which guides inventory, pricing and ad spend decisions.",
-    systemsContext: "Shopify Analytics covers activity inside the store, so businesses often pair it with Google Analytics 4 and ad platform data for the full acquisition picture, and with accounting software for profit after costs.",
+    whyItMatters: "An online candle shop can tell which scents sell out, which referral sources send buyers rather than browsers and whether last month's discount lifted sales, so restocking and ad budgets follow results instead of hunches.",
+    systemsContext: "Because it sees only what happens inside the store, it is often read alongside Google Analytics 4, UTM parameters and ad platform reports for marketing attribution, while its product variant reports tie sales to each stock keeping unit and its order data flows to accounting software for profit after costs.",
   },
   {
     title: "Shopping Ads",
@@ -3838,11 +3839,11 @@ export const GLOSSARY_TERMS: readonly GlossaryTerm[] = [
     definitions: [
       {
         partOfSpeech: "noun",
-        text: "An SMS chatbot is an automated conversational agent that sends and receives standard text messages, so customers interact with it from any mobile phone's built-in messaging app without installing anything or opening a browser. It answers questions, books appointments or collects lead details within the same text thread.",
+        text: "SMS chatbots are automated assistants that hold conversations over ordinary text messages, so a customer can use the messaging app already on any mobile phone without installing anything or opening a browser. A pest control company's SMS chatbot might confirm tomorrow's visits, offer two new times to anyone who replies that the slot no longer works and answer questions about preparing the house, all in one thread.",
       },
     ],
-    whyItMatters: "It reaches customers on the device they always carry, through a channel that needs no app, account or internet connection on their end, which suits appointment reminders, order updates and fast lead follow-up.",
-    systemsContext: "SMS chatbots run on messaging APIs from providers such as Twilio, must collect consent and honor STOP requests under the Telephone Consumer Protection Act, and business texting from standard local numbers in the United States requires 10DLC registration.",
+    whyItMatters: "Text reaches customers on the device they carry everywhere and needs no app, account or data plan on their end, so reminders and quick questions get answered by people who ignore email or will not wait on hold.",
+    systemsContext: "SMS chatbots run on messaging APIs from providers such as Twilio, share opt-in consent records with SMS marketing, must honor opt-out keywords such as STOP under the Telephone Consumer Protection Act and, when sending from ordinary local numbers in the United States, need 10DLC registration for carriers to deliver business traffic reliably.",
   },
   {
     title: "SMS Marketing",
@@ -3864,11 +3865,11 @@ export const GLOSSARY_TERMS: readonly GlossaryTerm[] = [
     definitions: [
       {
         partOfSpeech: "noun",
-        text: "A software development kit, or SDK, packages the libraries, code samples, documentation and tools developers need to build applications for a specific platform, operating system or service. An SDK for an API wraps raw web requests in ready-made functions for a given programming language, so a developer calls a method instead of writing each request by hand.",
+        text: "Software development kits, or SDKs, are packages of code libraries, documentation, sample code and tools that a vendor publishes so developers can build on its platform, operating system or service. A payment company's SDK for a given programming language, for instance, turns each raw web request to its API into a ready-made function, so the developer adding checkout to an online store calls one method instead of handling authentication, request formatting and error handling by hand.",
       },
     ],
-    whyItMatters: "SDKs cut development time and integration errors, because the vendor maintains the code for authentication, request formatting and error handling that a developer would otherwise write and test from scratch.",
-    systemsContext: "An SDK sits on top of a vendor's API and ships in versions that track changes to that API, so integrations with payment, accounting or AI services need SDK updates when the vendor retires an older API version.",
+    whyItMatters: "Because the vendor maintains that plumbing, a small business pays for fewer developer hours on each integration and inherits fewer of the subtle bugs that come from writing the same code from scratch.",
+    systemsContext: "An SDK sits on top of a vendor's REST API, manages API keys or OAuth tokens on the developer's behalf and ships in versions that track the vendor's changes, so any API integration built with one needs updating when the vendor retires an older version.",
   },
   {
     title: "Speech Processing",
@@ -3903,11 +3904,11 @@ export const GLOSSARY_TERMS: readonly GlossaryTerm[] = [
     definitions: [
       {
         partOfSpeech: "noun",
-        text: "Speech-to-text translation converts spoken words into written text and, optionally, renders that text in a second language. Systems either chain automatic speech recognition with machine translation or use a single model that maps source-language audio directly to target-language text.",
+        text: "Speech-to-text translation converts spoken words into written text and, when needed, renders that text in a second language. Some systems chain automatic speech recognition with machine translation while others use one model that maps audio in the source language directly to text in the target language, and either approach can turn a Spanish voicemail left at a Miami law office into an English transcript in the attorney's inbox.",
       },
     ],
-    whyItMatters: "It produces real-time captions and transcripts across a language barrier, so a business can serve callers, meeting participants or video viewers who speak another language without a human interpreter.",
-    systemsContext: "Translation accuracy depends on the recognition stage first, because a misheard word carries through into the translated text, and the output feeds captioning tools, call transcripts and multilingual chat workflows.",
+    whyItMatters: "A business serving customers who speak Spanish or Portuguese can understand their calls, messages and recorded meetings without waiting for a bilingual employee or paying an interpreter for routine exchanges, while still bringing in a qualified human for anything with legal or medical stakes.",
+    systemsContext: "Because errors at the voice recognition stage carry straight into the translation, accuracy rests first on audio quality, speech processing and language detection, and the output feeds call transcripts, captions, AI voice agent workflows and multilingual chat that fall under HIPAA whenever a recording holds patient details.",
   },
   {
     title: "Speed to Lead",
@@ -3917,11 +3918,11 @@ export const GLOSSARY_TERMS: readonly GlossaryTerm[] = [
     definitions: [
       {
         partOfSpeech: "noun",
-        text: "Speed to lead measures the elapsed time between a prospect expressing interest, such as submitting a form, calling or starting a chat, and the business making first contact. Teams track it as an average or median response time for each lead source.",
+        text: "Speed to lead is the time between a prospect showing interest, by submitting a form, calling or starting a chat, and the business making its first real contact. Teams measure it for each inquiry from the timestamp in the CRM to the first reply or call, then track the median for every lead source so that a slow channel, such as after-hours web forms, stands out.",
       },
     ],
-    whyItMatters: "A prospect who inquires is often comparing several providers at once, so a slow reply hands the conversation to whichever competitor answers first.",
-    systemsContext: "Speed to lead depends on instant lead capture into a CRM, and automated responders, chatbots and lead routing rules shorten it by replying or alerting the right salesperson the moment an inquiry arrives.",
+    whyItMatters: "A homeowner with a leaking roof often contacts several contractors at once and books whichever one calls back first, so every hour of delay hands the job to a competitor that answered sooner.",
+    systemsContext: "The number drops when lead capture writes straight into the CRM and an autoresponder, SMS chatbot or AI voice agent replies within moments, while lead scoring and routing rules decide which salesperson gets the alert, so it belongs beside lead quality and conversion rate on any sales report.",
   },
   {
     title: "Spin Selling",
@@ -3943,11 +3944,11 @@ export const GLOSSARY_TERMS: readonly GlossaryTerm[] = [
     definitions: [
       {
         partOfSpeech: "noun",
-        text: "A Squarespace chatbot is a chat widget added to a Squarespace website, usually by pasting a third-party provider's script into the site's code injection settings or a code block, that automates answers to visitor questions and captures contact details. AI-powered versions can answer from content the business supplies, such as service pages, policies and FAQs.",
+        text: "Squarespace chatbots are chat widgets added to a Squarespace website, usually by pasting a third-party provider's script into the site's code injection settings or a code block, that answer visitor questions and capture contact details. A wedding photographer's site might run one set up to answer from its package descriptions, travel policy and FAQ page, so a couple browsing at midnight can learn what a package includes and leave an email for follow-up.",
       },
     ],
-    whyItMatters: "It answers routine questions about services, hours and bookings at any time of day and captures the contact details of visitors who would otherwise leave without reaching out.",
-    systemsContext: "The chatbot runs on the provider's servers rather than on Squarespace itself, so lead capture depends on connecting the provider to a CRM, email platform or scheduling tool through a native integration or an automation tool such as Zapier.",
+    whyItMatters: "For an owner-run studio or practice with no one watching the inbox after hours, a bot that handles routine questions and collects contact details turns late-night visits into inquiries the owner can return the next morning.",
+    systemsContext: "Running on the provider's servers rather than on Squarespace itself, the bot, like any embed chatbot, relies on a native integration, Zapier or webhooks to send leads to a CRM, email platform or appointment bookings tool, and its answers stay only as current as the knowledge base behind it.",
   },
   {
     title: "Stock Keeping Unit",
@@ -3956,11 +3957,11 @@ export const GLOSSARY_TERMS: readonly GlossaryTerm[] = [
     definitions: [
       {
         partOfSpeech: "noun",
-        text: "A stock keeping unit, or SKU, is an alphanumeric code a business assigns to each distinct product variant it stocks, so the same shirt in two sizes carries two SKUs. Unlike a Universal Product Code, which manufacturers register for use across all retailers, a SKU is internal to the business that creates it.",
+        text: "Stock keeping units, or SKUs, are alphanumeric codes a business assigns to each distinct product variant it stocks, so a pet supply store gives the small and large bags of the same dog food separate SKUs. Unlike a Universal Product Code, which a manufacturer registers so that every retailer scans the same number, a SKU is internal to the business that creates it and often encodes details such as brand, size or color.",
       },
     ],
-    whyItMatters: "SKU-level inventory control shows which variants sell, which sit unsold and when to reorder, so cash stays out of slow-moving stock.",
-    systemsContext: "SKUs link point-of-sale, ecommerce, inventory and accounting systems, so sales, cost of goods sold and stock counts reconcile for the same item across every platform.",
+    whyItMatters: "Counting stock by SKU shows which variants sell, which sit on the shelf and when each needs reordering, so cash is not tied up in slow sizes while the popular one runs out.",
+    systemsContext: "SKUs tie the point of sale, ecommerce, inventory and accounting systems to the same item so that cost of goods sold and stock counts reconcile across them, and they often serve as the product IDs in feeds for catalog ads, shopping ads and multi-channel ecommerce listings, with ERP software managing them at larger scale.",
   },
   {
     title: "Support Agent",
@@ -3982,11 +3983,11 @@ export const GLOSSARY_TERMS: readonly GlossaryTerm[] = [
     definitions: [
       {
         partOfSpeech: "noun",
-        text: "Support benchmarks are reference values for customer support metrics, such as first response time, average resolution time, first contact resolution rate and customer satisfaction score, drawn from industry surveys or a team's own historical results. Teams compare current performance against them to judge whether service is improving, slipping or lagging peers.",
+        text: "Support benchmarks are reference values for customer support metrics, such as average response time, first call resolution, CSAT and customer effort score, taken from industry surveys or from a team's own past results. A pool service company that answered customer emails within four business hours last summer can hold this summer's inbox to the same mark and see at once whether a new hire or a new help desk has helped.",
       },
     ],
-    whyItMatters: "Benchmarks turn raw support numbers into staffing and training decisions, showing whether to add agents, expand self-service or retrain the team on a specific issue type.",
-    systemsContext: "Help desk platforms calculate the underlying metrics from ticket timestamps and post-resolution surveys, so a comparison holds only when the business measures each metric the same way the benchmark source does.",
+    whyItMatters: "Measured against a benchmark, support numbers turn into decisions about hiring, training or adding self-service rather than sitting on a dashboard that nobody acts on.",
+    systemsContext: "Help desk software calculates these metrics from ticket timestamps and post-resolution surveys, so a comparison holds only when the business defines each one the same way the benchmark source does before setting the results beside other KPI targets in support operations reviews.",
   },
   {
     title: "Support Bot",
@@ -4062,11 +4063,11 @@ export const GLOSSARY_TERMS: readonly GlossaryTerm[] = [
     definitions: [
       {
         partOfSpeech: "noun",
-        text: "A Telegram chatbot is an automated account built on the Telegram Bot API that sends and receives messages, displays custom keyboards and inline buttons, and runs commands inside Telegram chats and groups. A developer registers the bot through Telegram's BotFather, which issues the access token the bot's server uses to connect.",
+        text: "Telegram chatbots are automated accounts built on the Telegram Bot API that send and receive messages, respond to slash commands and show custom keyboards and inline buttons in private chats and groups. A developer creates one by messaging Telegram's BotFather account, which issues the access token the bot's server uses to collect new messages through webhooks or by polling and to post replies.",
       },
     ],
-    whyItMatters: "It reaches customers inside a messaging app they already use, so a business can answer questions and send updates without asking anyone to install another app or visit a website.",
-    systemsContext: "The bot's server or a chatbot platform receives messages by webhook or long polling and connects them to an AI model, a CRM or a help desk to generate answers and log conversations.",
+    whyItMatters: "A business whose customers already use Telegram, such as a yacht charter company serving international visitors, can send booking confirmations and answer questions there, though a bot can message only people who have started a chat with it, which suits service updates rather than cold outreach.",
+    systemsContext: "Each incoming message passes from the bot's server or chatbot platform to scripted logic or large language models and is logged to a CRM or help desk, while a broadcast can reach every user who has started the bot, making Telegram one more channel for an omnichannel chatbot.",
   },
   {
     title: "Text To Speech",
@@ -4115,11 +4116,11 @@ export const GLOSSARY_TERMS: readonly GlossaryTerm[] = [
     definitions: [
       {
         partOfSpeech: "noun",
-        text: "Ticket management covers the systems and processes that track, prioritize, assign and resolve customer support tickets from creation to closure. It defines the statuses, priority levels, ownership rules, escalation paths and service level targets that govern every ticket in the queue.",
+        text: "Ticket management is the set of rules and tools a business uses to track each support ticket from opening to closing, covering who owns it, how urgent it is and what happens next. Every ticket carries a status such as new, open, pending or solved along with a priority level and an owner, so a property management company might mark leaks and lockouts urgent to put them ahead of routine maintenance requests.",
       },
     ],
-    whyItMatters: "Clear ownership and priority rules stop tickets from sitting unanswered, which keeps resolution times within service level agreements and protects customer satisfaction.",
-    systemsContext: "Ticket management sits between ticket generation and reporting in a help desk platform, using ticket routing to distribute work and a knowledge base to speed resolution.",
+    whyItMatters: "Without clear owners and priorities, requests sit in a shared inbox while each employee assumes someone else answered, which is how a small team misses promised response times and loses customers it never meant to ignore.",
+    systemsContext: "In a help desk, ticket management picks up where ticket generation turns emails, chats and calls into tickets, then relies on ticket routing and escalation management to move the work and on canned messages and the knowledge base to speed replies, with on-time resolution rates showing whether the process holds.",
   },
   {
     title: "Ticket Routing",
@@ -4141,11 +4142,11 @@ export const GLOSSARY_TERMS: readonly GlossaryTerm[] = [
     definitions: [
       {
         partOfSpeech: "noun",
-        text: "Tiered support organizes customer service into levels of expertise, commonly Tier 0 for self-service, Tier 1 for frontline agents handling routine issues, Tier 2 for technical specialists and Tier 3 for engineers or product experts. An issue moves up a level only when the current tier cannot resolve it.",
+        text: "Tiered support organizes customer service into levels of expertise, commonly Tier 0 for self-service, Tier 1 for frontline staff handling routine requests, Tier 2 for specialists and Tier 3 for the engineers, vendors or owners who can change the product itself. At a small managed IT company, a support bot handles password resets, a technician on the phones fixes printer and email problems and only a failing server reaches the senior engineer.",
       },
     ],
-    whyItMatters: "It matches complexity to expertise, so routine issues get fast answers from frontline staff while senior specialists spend their time on the hard problems.",
-    systemsContext: "Tiered support relies on ticket routing and escalation rules in the help desk, with support bots and the knowledge base serving as the self-service tier.",
+    whyItMatters: "Routine requests get fast answers from the least expensive level, which keeps the most skilled people free for the problems only they can solve, provided each handoff carries enough notes that the customer does not have to start over.",
+    systemsContext: "The help desk enforces the tiers through ticket routing and escalation management rules, while a knowledge base and a support bot make up the self-service level and the human handover from bot to live agent is often the first escalation a customer sees.",
   },
   {
     title: "Tracking Pixel",
@@ -4251,7 +4252,7 @@ export const GLOSSARY_TERMS: readonly GlossaryTerm[] = [
       },
     ],
     whyItMatters: "Customers do not have to repeat themselves when they switch channels, and agents reply with full context instead of contradicting an earlier answer.",
-    systemsContext: "Unified conversations depend on identity matching that links an email address, phone number and social handle to the same contact in the CRM or help desk, and agents work them through a unified inbox.",
+    systemsContext: "Unified conversations depend on identity matching that links an email address, phone number and social handle to the same contact in the CRM or help desk, and agents work them through a unified inbox, where an omnichannel chatbot can answer first on every channel.",
   },
   {
     title: "Unified Inbox",

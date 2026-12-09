@@ -56,7 +56,7 @@ export default function DataMappingSection() {
       <p className="text-base text-white shadow-text pt-3">
         Inventory data is where structure matters most for businesses with physical stock. QuickBooks can track
         inventory across multiple locations, down to individual bins or categories. The deployment team must
-        decide how to group products, which attributes matter for reporting (such as SKU, lot, expiration date),
+        decide how to group products, which attributes matter for reporting (such as <GlossaryLink slug="stock-keeping-unit">SKU</GlossaryLink>, lot, expiration date),
         and how to handle opening balances. Mapping inventory to the right structure means that stock levels,
         cost of goods sold, and margin reports are always accurate and up to date. It also enables automation,
         such as automatic reorder points or alerts for slow-moving stock.</p>

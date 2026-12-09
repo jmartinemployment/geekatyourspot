@@ -9,7 +9,7 @@ export default function FoundationSection() {
         input, the best AI in the world cannot patch the gap. Before automating anything, map every lead source,
         tracking pixel, and goal event. Tools like Plai and LocaliQ make this process easier by automating the pixel
         setup and unifying <GlossaryLink slug="call-tracking" className="text-[#0B162A] hover:underline">call
-        tracking</GlossaryLink>, web forms, and social leads in a single dashboard. But if you skip this, you are
+        tracking</GlossaryLink>, <GlossaryLink slug="webforms" className="text-[#0B162A] hover:underline">web forms</GlossaryLink>, and social leads in a single dashboard. But if you skip this, you are
         left chasing ghost conversions and wondering why your <GlossaryLink slug="cost-per-lead" className="text-[#0B162A] hover:underline">cost
         per lead</GlossaryLink> never improves.</p>
       <p className="text-base text-white shadow-text pt-3">

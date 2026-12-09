@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { GlossaryLink } from "@/components/glossary/glossary-link";
 export default function RightFitSection() {
   const body = (idSuffix = "") => (
     <>
@@ -46,7 +47,7 @@ export default function RightFitSection() {
       <p className="text-base text-white shadow-text pt-3">
         If your business is stuck between doing everything by hand and paying for done-for-you agency work,
         Writesonic is the bridge. It is not a magic button, but it is a system that returns time, raises your
-        publishing cadence, and keeps your brand in front of local prospects without the usual cost or stress.
+        publishing cadence, and keeps your brand in front of local <GlossaryLink slug="prospects">prospects</GlossaryLink> without the usual cost or stress.
         For South Florida small teams looking to break out of the content bottleneck and compete with bigger
         brands, this is the step that makes scale practical, and sustainable.</p>
       <p className="text-base text-white shadow-text pt-3">

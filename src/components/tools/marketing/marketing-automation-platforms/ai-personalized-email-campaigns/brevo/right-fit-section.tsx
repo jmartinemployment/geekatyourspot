@@ -14,7 +14,7 @@ export default function RightFitSection() {
       <p className="text-base text-white shadow-text pt-3">
         The platform is especially well suited for service businesses, local retailers, hospitality operators, and
         professional firms in Miami-Dade, Broward, and Palm Beach counties. These are teams where the owner, office
-        manager, or a single staff member wears the marketing hat and needs to make every customer touchpoint count.
+        manager, or a single staff member wears the marketing hat and needs to make every <GlossaryLink slug="customer-touchpoint">customer touchpoint</GlossaryLink> count.
         If you want to send appointment reminders, follow up on quotes, re-engage lapsed customers, or run targeted
         promotions without hiring outside help, Brevo’s automation and personalization features are a direct fit.
         Its free plan gives you room to experiment and scale, while paid tiers add volume and advanced testing as

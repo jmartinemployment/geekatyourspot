@@ -29,7 +29,7 @@ export default function TransformsSection() {
         threshold is crossed. This means you never miss a sudden spike in cost or a drop in conversions, even if you are
         not logged in.</p>
       <p className="text-base text-white shadow-text pt-3">
-        Budget pacing and overspend alerts are built in. Adzooma tracks your spend in real time and can pause campaigns
+        <GlossaryLink slug="budget-pacing" className="text-[#0B162A] hover:underline">Budget pacing</GlossaryLink> and overspend alerts are built in. Adzooma tracks your spend in real time and can pause campaigns
         automatically when you hit your cap or when a keyword stops delivering results. This protects your budget from
         accidental overspending and makes sure every dollar is working as hard as possible. You can see at a glance
         where your money is going, and move budget to the ads and channels that are driving real results.</p>
@@ -75,7 +75,7 @@ export default function TransformsSection() {
       <p className="text-base text-white shadow-text pt-3">
         All of these features work together to take manual, repetitive work off your plate. With Adzooma, a small team
         can manage paid ads like a much larger operation, without adding staff or burning out the team. The biggest win
-        is the time you get back: hours that used to go to admin and troubleshooting are now free for sales, strategy,
+        is the time you get back: hours that used to go to admin and <GlossaryLink slug="troubleshooting" className="text-[#0B162A] hover:underline">troubleshooting</GlossaryLink> are now free for sales, strategy,
         or serving customers.</p>
       <p className="text-base text-white shadow-text pt-3">
         Adzooma&rsquo;s free plan gives you a way to try these features with no upfront cost. Higher-tier plans unlock

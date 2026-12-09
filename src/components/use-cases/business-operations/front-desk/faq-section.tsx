@@ -1,3 +1,4 @@
+import { GlossaryLink } from "@/components/glossary/glossary-link";
 export default function FAQSection() {
   return (
     <section className="min-h-screen bg-[#024059] text-white py-5">
@@ -33,7 +34,7 @@ export default function FAQSection() {
             <h3 className="text-white pt-2 text-[5vw] sm:text-3xl lg:text-3xl leading-[0.95] font-black font-[var(--font-sora)] shadow-text">
               How does an AI front desk connect to my calendar and CRM?
             </h3>
-            <p className="pt-3 text-base font-normal text-white shadow-text">Most AI front desk platforms connect to Google Calendar, Outlook, and Calendly for booking, and to popular CRM platforms for contact records. When the AI qualifies a lead or books an appointment, the details go to your CRM and your calendar automatically, so your team starts every follow-up with the full context.</p>
+            <p className="pt-3 text-base font-normal text-white shadow-text">Most AI front desk platforms connect to <GlossaryLink slug="google-calendar">Google Calendar</GlossaryLink>, Outlook, and Calendly for booking, and to popular CRM platforms for contact records. When the AI qualifies a lead or books an appointment, the details go to your CRM and your calendar automatically, so your team starts every follow-up with the full context.</p>
             <hr className="border-t-1 border-[#C83803] my-6 text-[#C83803] w-full" />
             <h3 className="text-white pt-2 text-[5vw] sm:text-3xl lg:text-3xl leading-[0.95] font-black font-[var(--font-sora)] shadow-text">
               What happens when the AI cannot handle a request?

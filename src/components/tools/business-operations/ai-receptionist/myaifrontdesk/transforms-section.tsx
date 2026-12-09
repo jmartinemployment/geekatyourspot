@@ -1,3 +1,4 @@
+import { GlossaryLink } from "@/components/glossary/glossary-link";
 
 export default function TransformsSection() {
   const body = (
@@ -21,7 +22,7 @@ export default function TransformsSection() {
         Every interaction, call, text, email, or chat, is logged automatically into
         your&nbsp;CRM. Details like intent, timing, and outcome are
         recorded in structured fields, so your follow-up is organized and nothing slips through the cracks. For
-        teams that rely on Google Calendar, Outlook, or Calendly, the AI sees your real-time availability and
+        teams that rely on <GlossaryLink slug="google-calendar" className="text-[#0B162A] hover:underline">Google Calendar</GlossaryLink>, Outlook, or Calendly, the AI sees your real-time availability and
         books appointments on the spot. Confirmation texts go out before the caller hangs up, reducing no-shows
         and eliminating the back-and-forth that slows down booking.</p>
       <p className="text-base text-white shadow-text pt-3">

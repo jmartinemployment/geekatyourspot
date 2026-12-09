@@ -50,7 +50,7 @@ export default function KeyImplementationStrategiesSection() {
         involves setting up rules for how tasks are automated and ensuring they align with strategic objectives.</p>
       <p className="pt-3 text-base font-normal text-white shadow-text">For instance, in a representative scenario, a small service provider could use AI to automate lead qualification.
         By configuring workflows that automatically score and route leads based on predefined criteria, businesses can focus
-        on nurturing high-potential prospects, improving conversion rates.</p>
+        on nurturing high-potential <GlossaryLink slug="prospects" className="text-[#0B162A] hover:underline">prospects</GlossaryLink>, improving conversion rates.</p>
       <h4 id={`approval-chains-and-routing${idSuffix}`} className="text-white pt-2 text-[4vw] sm:text-2xl lg:text-2xl leading-[0.95] font-black font-[var(--font-sora)] shadow-text">Approval Chains and Routing</h4>
       <p className="pt-3 text-base font-normal text-white shadow-text">Configuring approval chains and routing rules helps ensure that automated processes meet compliance and quality
         standards. Geek @ Your Spot LLC customizes these elements to reflect your business&#39;s unique needs, facilitating

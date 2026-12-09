@@ -1,3 +1,4 @@
+import { GlossaryLink } from "@/components/glossary/glossary-link";
 export default function EvaluatingSection() {
   const body = () => (
     <>
@@ -5,7 +6,7 @@ export default function EvaluatingSection() {
         A small business in South Florida should judge LocaliQ on two main criteria: whether its automation and
         reporting actually fit your real-world advertising needs, and how its pricing model lines up with the way you
         buy and use marketing technology. LocaliQ is built for small businesses that need to make every ad dollar
-        count, not for those with in-house teams running custom scripts or managing dozens of platforms by hand.</p>
+        count, not for those with in-house teams running <GlossaryLink slug="custom-script" className="text-[#0B162A] hover:underline">custom scripts</GlossaryLink> or managing dozens of platforms by hand.</p>
       <p className="text-base text-white shadow-text pt-3">
         The first point of fit is how LocaliQ connects your ad spend to real business outcomes. Unlike tools that only
         show clicks or impressions, LocaliQ&rsquo;s unified dashboard links each lead, whether it comes from a call,

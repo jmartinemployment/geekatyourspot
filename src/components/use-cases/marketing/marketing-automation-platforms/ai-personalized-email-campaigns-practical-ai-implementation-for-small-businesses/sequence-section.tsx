@@ -49,7 +49,7 @@ export default function SequenceSection() {
       <p className="text-base text-white shadow-text pt-3">
         The rollout closes with a controlled pilot implementation. A subset of contacts, say, new leads from the
         past month, receives the first wave of automated messages. Metrics such as open rate, click-through,
-        appointment bookings, or replies are tracked closely. Brevo’s single-dashboard analytics and Moosend’s
+        {" "}<GlossaryLink slug="appointment-bookings">appointment bookings</GlossaryLink>, or replies are tracked closely. Brevo’s single-dashboard analytics and Moosend’s
         engagement tracking allow the business owner and consultant to see what is working and where contacts are
         dropping out of the sequence. Any issues, missed triggers, faulty personalization, or timing errors, are
         corrected before the system is rolled out to the full list.</p>

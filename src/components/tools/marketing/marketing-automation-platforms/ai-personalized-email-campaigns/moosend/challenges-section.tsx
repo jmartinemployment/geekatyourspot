@@ -37,7 +37,7 @@ export default function ChallengesSection() {
         Useful campaigns are rebuilt from scratch each time. Staff copy old emails, tweak a few lines, and hope for
         the best. There’s no library of templates, no automation recipes, and no AI assistance for drafting new
         content. This not only wastes time but also leads to inconsistency, different team members use different
-        formats, and branding slips. The result is a fragmented customer experience and a team that spends more time
+        formats, and branding slips. The result is a fragmented <GlossaryLink slug="customer-experience">customer experience</GlossaryLink> and a team that spends more time
         on mechanics than on strategy.</p>
       <p className="text-base text-white shadow-text pt-3">
         The real cost is not just the direct labor spent on these tasks, but the lost revenue from missed

@@ -62,7 +62,7 @@ export default function HowItWorksSection() {
         The user experience is designed for small teams. GetResponse offers a drag-and-drop email editor, so you do
         not need to know HTML or rely on a designer for every message. Templates are available for different
         industries and campaign types, and every email is mobile-optimized by default. This means your messages look
-        good on any device, and you do not have to spend extra time on formatting or troubleshooting display issues.</p>
+        good on any device, and you do not have to spend extra time on formatting or <GlossaryLink slug="troubleshooting" className="text-[#0B162A] hover:underline">troubleshooting</GlossaryLink> display issues.</p>
       <p className="text-base text-white shadow-text pt-3">
         In practice, a small business can set up a lead capture form, link it to an automated welcome sequence, and
         let GetResponse handle the rest, from segmenting new contacts to sending the right follow-up at the right

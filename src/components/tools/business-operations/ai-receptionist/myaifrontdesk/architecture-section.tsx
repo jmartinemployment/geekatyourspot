@@ -18,7 +18,7 @@ export default function ArchitectureSection() {
         updating itself as your information changes. When a caller asks a question, the AI draws from this
         knowledge base to respond accurately, not from generic scripts.</p>
       <p className="text-base text-white shadow-text pt-3">
-        All communication channels run through a shared memory layer that sits behind the scenes. This means
+        All <GlossaryLink slug="communication-channel" className="text-[#0B162A] hover:underline">communication channels</GlossaryLink> run through a shared memory layer that sits behind the scenes. This means
         every call, text, email, and chat is logged as structured data about the contact, who they are, what
         they want, and when they are likely to act. The platform extracts not just contact details, but custom
         fields you define: intent, urgency, preferred service, or budget. These fields are mapped to
@@ -59,12 +59,12 @@ export default function ArchitectureSection() {
         and number porting take a bit longer but do not require downtime. You define the message workflows,
         merge fields, and escalation rules. For example, you can configure post-call SMS to send booking
         confirmations, service summaries, or links to intake forms automatically, and set escalation so complex
-        queries or technical troubleshooting are handed off to a human with the conversation context preserved.</p>
+        queries or technical <GlossaryLink slug="troubleshooting" className="text-[#0B162A] hover:underline">troubleshooting</GlossaryLink> are handed off to a human with the conversation context preserved.</p>
       <p className="text-base text-white shadow-text pt-3">
         For teams in Miami-Dade, Broward, and Palm Beach, this means you get a front desk system that plugs into
         what you already run, captures every detail that matters, and gives you control over how leads,
         bookings, and customer data flow through your business. My AI Front Desk is not a black box; it is a
-        transparent, configurable layer that turns every customer touchpoint into structured, usable information
+        transparent, configurable layer that turns every <GlossaryLink slug="customer-touchpoint" className="text-[#0B162A] hover:underline">customer touchpoint</GlossaryLink> into structured, usable information
         without adding to your admin burden.</p>
     </>
   );

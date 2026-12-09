@@ -55,7 +55,7 @@ export default function ConfiguringSection() {
         Extensions are handled through integrations, not direct code. Gusto connects natively to QuickBooks and
         Xero, so payroll data syncs to your accounting system without manual exports. For R&amp;D tax credits,
         the Ardius integration automates the required studies and filings. These integrations are
-        point-and-click: you connect accounts, map your data, and Gusto manages the sync. There is no SDK or
+        point-and-click: you connect accounts, map your data, and Gusto manages the sync. There is no <GlossaryLink slug="software-development-kit" className="text-[#0B162A] hover:underline">SDK</GlossaryLink> or
         scripting language for building custom extensions; you work within the platform’s supported
         integrations.</p>
       <p className="text-base text-white shadow-text pt-3">

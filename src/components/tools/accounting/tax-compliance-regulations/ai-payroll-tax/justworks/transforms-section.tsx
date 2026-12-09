@@ -1,3 +1,4 @@
+import { GlossaryLink } from "@/components/glossary/glossary-link";
 export default function TransformsSection() {
   const body = (
     <>
@@ -38,7 +39,7 @@ export default function TransformsSection() {
         when to file or what forms to use. Justworks keeps the calendar, files the paperwork, and alerts you to
         any missing information.</p>
       <p className="text-base text-white shadow-text pt-3">
-        Support is not just a help desk. When questions come up about a tax notice, a classification issue, or a
+        Support is not just a <GlossaryLink slug="help-desk" className="text-[#0B162A] hover:underline">help desk</GlossaryLink>. When questions come up about a tax notice, a classification issue, or a
         new hire in another state, Justworks connects you to real HR specialists. They help you interpret rules,
         update your settings, and resolve problems fast. This is critical when an audit or agency letter
         arrives; you’re not left on your own to figure out what went wrong.</p>

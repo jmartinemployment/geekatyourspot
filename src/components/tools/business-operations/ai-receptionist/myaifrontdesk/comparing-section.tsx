@@ -1,3 +1,4 @@
+import { GlossaryLink } from "@/components/glossary/glossary-link";
 
 export default function ComparingSection() {
   const body = (
@@ -19,8 +20,8 @@ export default function ComparingSection() {
         billing and generic scripting. The agent on the other end may not know your business beyond a script,
         and callers sense it. Pickup is not always instant, and messages often lack the detail needed for real
         follow-up. Worse, the cost rises fast during busy periods, and coverage outside business hours is
-        limited or comes at a premium. The result: a bill that grows with your success, but a customer
-        experience that rarely improves.</p>
+        limited or comes at a premium. The result: a bill that grows with your success, but a <GlossaryLink slug="customer-experience" className="text-[#0B162A] hover:underline">customer
+        experience</GlossaryLink> that rarely improves.</p>
       <p className="text-base text-white shadow-text pt-3">
         Voicemail is the fallback, but it is a black hole for leads. Most callers do not leave a message. They
         hang up and call the next company on their list. This is not just a missed opportunity; it is a direct

@@ -33,7 +33,7 @@ export default function TransformsSection() {
           Cash Flow Frog
         </a></p>
       <p className="text-base text-white shadow-text pt-3">
-        Cashflowfrog&#39;s integration with tools like&nbsp;<Link id={`tools-accounting-spreadsheet-data-cashflowfrog-transforms-zapier${idSuffix}`} href="/tools/marketing/zapier" className="text-[#0B162A] hover:underline">Zapier</Link>&nbsp;and&nbsp;<GlossaryLink slug="ai" className="text-[#0B162A] hover:underline">AI</GlossaryLink>&nbsp;assistants such as ChatGPT further streamlines
+        Cashflowfrog&#39;s integration with tools like&nbsp;<Link id={`tools-accounting-spreadsheet-data-cashflowfrog-transforms-zapier${idSuffix}`} href="/tools/marketing/zapier" className="text-[#0B162A] hover:underline">Zapier</Link>&nbsp;and&nbsp;<GlossaryLink slug="ai" className="text-[#0B162A] hover:underline">AI</GlossaryLink>&nbsp;assistants such as <GlossaryLink slug="chatgpt" className="text-[#0B162A] hover:underline">ChatGPT</GlossaryLink> further streamlines
         operations. These integrations allow for automated projections and updates, reducing the need for constant
         manual oversight. By leveraging these technologies, businesses can maintain an accurate and dynamic view of
         their cash position, leading to better financial management and strategic planning.</p>

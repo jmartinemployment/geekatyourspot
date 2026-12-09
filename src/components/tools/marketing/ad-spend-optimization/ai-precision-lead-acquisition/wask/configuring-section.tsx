@@ -45,7 +45,7 @@ export default function ConfiguringSection() {
         ROAS drops, pausing after a set delay, and triggering a creative refresh if engagement falls below a
         threshold.</p>
       <p className="text-base text-white shadow-text pt-3">
-        There is no scripting, API, or SDK in Wask for custom extensions. All configuration is done through the
+        There is no scripting, API, or <GlossaryLink slug="software-development-kit" className="text-[#0B162A] hover:underline">SDK</GlossaryLink> in Wask for custom extensions. All configuration is done through the
         platform&rsquo;s own interface. This limits risk, no one can break your account with a bad script, but also
         means every workflow must fit within Wask&rsquo;s rule builder and template system. For most small businesses,
         this is a tradeoff that delivers more reliability and less maintenance than open-ended automation tools.</p>

@@ -34,7 +34,7 @@ export default function ToolsSection() {
         consultants expertly design data models to map Avalara’s tax categories to a client’s specific
         chart-of-accounts, ensuring precise financial reporting. We configure Avalara’s workflow to automate tax
         return approvals and submissions, minimizing manual intervention. For clients with unique requirements,
-        our team develops custom scripts
+        our team develops <GlossaryLink slug="custom-script" className="text-[#0B162A] hover:underline">custom scripts</GlossaryLink>{" "}
         and&nbsp;<GlossaryLink slug="api" className="text-[#0B162A] hover:underline">API</GlossaryLink>&nbsp;integrations,
         enabling Avalara to handle complex tax scenarios efficiently. This approach not only ensures compliance
         but also streamlines operations, reducing the risk of penalties and audits.</p>

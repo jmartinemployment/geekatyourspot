@@ -8,6 +8,7 @@ import {
   faScaleBalanced,
   faUserTie,
 } from "@fortawesome/free-solid-svg-icons";
+import { GlossaryLink } from "@/components/glossary/glossary-link";
 
 export default function DataMappingSection() {
   const fields = [
@@ -30,7 +31,7 @@ export default function DataMappingSection() {
         is set up to match the real world, so Rippling’s automation works as promised.</p>
       <p className="text-base text-white shadow-text pt-3">
         The first big decision is how to define workers in Rippling. This goes beyond name and address. Every
-        worker, whether a W-2 employee, 1099 contractor, or hybrid, needs to be mapped with attributes that drive
+        worker, whether a W-2 employee, 1099 contractor, or hybrid, needs to be mapped with <GlossaryLink slug="attributes">attributes</GlossaryLink> that drive
         compliance: location, role, employment type, start date, pay rate, and tax jurisdiction. In South
         Florida, where a single worker might do jobs in Miami-Dade, Broward, and Palm Beach in the same month,
         getting location data right is critical. Rippling’s compliance engine uses this information to apply the

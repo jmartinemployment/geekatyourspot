@@ -1,3 +1,4 @@
+import { GlossaryLink } from "@/components/glossary/glossary-link";
 
 export default function RolesSection() {
   const body = (
@@ -19,7 +20,7 @@ export default function RolesSection() {
         Additionally, the integration of tax compliance tools impacts IT departments. Their role evolves from
         maintaining disparate systems to ensuring the smooth operation of integrated platforms. With solutions
         like Quaderno providing seamless syncing with payment processors, IT teams can focus on optimizing
-        system performance and security, rather than troubleshooting data inconsistencies.</p>
+        system performance and security, rather than <GlossaryLink slug="troubleshooting" className="text-[#0B162A] hover:underline">troubleshooting</GlossaryLink> data inconsistencies.</p>
       <p className="text-base text-white shadow-text pt-3">
         For small business owners and managers, the shift means less time spent on compliance and more on
         business development. Tools like TaxValet offer complete audit protection and manage tax notices,

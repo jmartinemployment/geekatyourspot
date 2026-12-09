@@ -10,7 +10,7 @@ export default function TransformsSection() {
         entire compliance process, so you do not have to. Every part of the workflow that once drained hours
         from your week, tracking thresholds, registering in new states, filing returns, responding to notices,
         is now handled by a team of tax specialists and an intelligent platform working together. Your role
-        narrows to oversight and approval, not execution or troubleshooting.</p>
+        narrows to oversight and approval, not execution or <GlossaryLink slug="troubleshooting" className="text-[#0B162A] hover:underline">troubleshooting</GlossaryLink>.</p>
       <p className="text-base text-white shadow-text pt-3">
         The first thing Zamp takes off your plate is nexus monitoring. The platform connects to your sales
         channels, Shopify, Amazon, BigCommerce, Magento, and leading ERPs, and pulls in transaction data across

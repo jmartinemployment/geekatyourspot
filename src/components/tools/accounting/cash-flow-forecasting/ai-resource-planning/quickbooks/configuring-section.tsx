@@ -54,7 +54,7 @@ export default function ConfiguringSection() {
       <p className="text-base text-white shadow-text pt-3">
         Not everything in QuickBooks is open to scripting or code-level customization. Unlike some
         full&nbsp;ERP&nbsp;systems, QuickBooks does not offer a
-        developer SDK or open&nbsp;API&nbsp;for deep custom extensions
+        developer <GlossaryLink slug="software-development-kit" className="text-[#0B162A] hover:underline">SDK</GlossaryLink> or open&nbsp;API&nbsp;for deep custom extensions
         by default. Most automation is built through its own configuration screens and built-in logic. Where
         integration is needed (for example, connecting to payroll
         or&nbsp;<GlossaryLink slug="crm" className="text-[#0B162A] hover:underline">CRM</GlossaryLink>), it relies on its ecosystem of add-ons and

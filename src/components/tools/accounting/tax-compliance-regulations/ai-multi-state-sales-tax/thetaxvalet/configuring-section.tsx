@@ -1,3 +1,4 @@
+import { GlossaryLink } from "@/components/glossary/glossary-link";
 
 export default function ConfiguringSection() {
   const body = (
@@ -34,7 +35,7 @@ export default function ConfiguringSection() {
         covered, with no need for manual intervention or bolt-on modules.</p>
       <p className="text-base text-white shadow-text pt-3">
         TaxValet’s configuration does not extend to a public&nbsp;API,
-        scripting environment, or custom SDK. It is a managed platform, not a toolkit for developers. The
+        scripting environment, or custom <GlossaryLink slug="software-development-kit" className="text-[#0B162A] hover:underline">SDK</GlossaryLink>. It is a managed platform, not a toolkit for developers. The
         boundaries are clear: your business data and sales channels are mapped and connected during onboarding,
         and TaxValet’s own team applies and maintains the compliance logic. This approach means you do not have
         to build or maintain integrations, but it also means you cannot extend the platform’s logic with your

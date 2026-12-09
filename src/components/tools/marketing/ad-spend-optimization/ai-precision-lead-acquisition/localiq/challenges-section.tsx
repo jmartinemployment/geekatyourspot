@@ -35,7 +35,7 @@ export default function ChallengesSection() {
         people in neighboring counties who will never become customers. Without precise geofencing and radius
         controls, your ad dollars are wasted on the wrong audience.</p>
       <p className="text-base text-white shadow-text pt-3">
-        Tracking is where most teams fall down. If you cannot see whether a call, web form, or email came from Google,
+        Tracking is where most teams fall down. If you cannot see whether a call, <GlossaryLink slug="webforms">web form</GlossaryLink>, or email came from Google,
         Facebook, or a local business listing, you cannot tell what is working. Leads slip through the cracks because
         there is no unified database to track who filled out a form or called after seeing an ad. Following up with
         leads becomes manual and error-prone, and real sales opportunities are lost simply because they were not

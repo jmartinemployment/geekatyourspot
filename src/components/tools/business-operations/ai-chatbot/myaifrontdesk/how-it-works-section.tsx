@@ -1,3 +1,4 @@
+import { GlossaryLink } from "@/components/glossary/glossary-link";
 
 export default function HowItWorksSection() {
   const body = (
@@ -12,7 +13,7 @@ export default function HowItWorksSection() {
       <p className="text-base text-white shadow-text pt-3">
         The mechanics start with channel integration. In the Channels tab, you connect each of your messaging
         and voice platforms. From that point, every message, call, or DM flows into the Unified Inbox.
-        Incoming SMS, web chats, and social DMs are instantly visible, with the AI handling replies in real
+        Incoming SMS, <GlossaryLink slug="web-chat" className="text-[#0B162A] hover:underline">web chats</GlossaryLink>, and social DMs are instantly visible, with the AI handling replies in real
         time. If a customer reaches out on Instagram and then texts the next day, both threads are merged
         under the same identity, so your team never misses the context or repeats questions already answered.</p>
       <p className="text-base text-white shadow-text pt-3">
@@ -22,7 +23,7 @@ export default function HowItWorksSection() {
         booking, logging it directly to the&nbsp;CRM. If the question
         falls outside the AI’s scope, it escalates the conversation to a human operator, who can step in
         instantly and take over from any channel. The AI hands back control when the operator is done, so
-        there is no break in the customer experience.</p>
+        there is no break in the <GlossaryLink slug="customer-experience" className="text-[#0B162A] hover:underline">customer experience</GlossaryLink>.</p>
       <p className="text-base text-white shadow-text pt-3">
         For businesses that struggle to keep up with after-hours or peak time inquiries, My AI Front Desk’s
         24/7 coverage is a direct fix. The AI answers calls and messages even when your team is away,

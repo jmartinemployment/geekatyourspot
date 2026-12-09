@@ -43,11 +43,11 @@ export default function BenefitsSection() {
       <p className="pt-3 text-base font-normal text-white shadow-text"><GlossaryLink slug="personalized-marketing" className="text-[#0B162A] hover:underline">Personalization</GlossaryLink> is key to engaging customers, and AI makes it achievable at scale. By analyzing data such as
         browsing history and purchase patterns, AI systems can suggest products or services that align with individual
         customer interests, enhancing the likelihood of conversion.</p>
-      <p className="pt-3 text-base font-normal text-white shadow-text">Geek @ Your Spot LLC configures AI tools to automate these personalized interactions, ensuring small businesses can
+      <p className="pt-3 text-base font-normal text-white shadow-text">Geek @ Your Spot LLC configures AI tools to automate these <GlossaryLink slug="personalized-interaction" className="text-[#0B162A] hover:underline">personalized interactions</GlossaryLink>, ensuring small businesses can
         deliver relevant content without manual intervention. This approach not only saves time but also improves marketing
         effectiveness.</p>
       <h4 id={`automated-customer-support${idSuffix}`} className="text-white pt-2 text-[4vw] sm:text-2xl lg:text-2xl leading-[0.95] font-black font-[var(--font-sora)] shadow-text">Automated Customer Support</h4>
-      <p className="pt-3 text-base font-normal text-white shadow-text">AI-driven chatbots and virtual assistants provide 24/7 customer support, addressing queries instantly. This
+      <p className="pt-3 text-base font-normal text-white shadow-text">AI-driven chatbots and virtual assistants provide 24/7 <GlossaryLink slug="customer-support" className="text-[#0B162A] hover:underline">customer support</GlossaryLink>, addressing queries instantly. This
         automation reduces the need for extensive <GlossaryLink slug="customer-service" className="text-[#0B162A] hover:underline">customer service</GlossaryLink> teams and allows businesses to provide continuous support
         without additional costs.</p>
       <p className="pt-3 text-base font-normal text-white shadow-text">Geek @ Your Spot LLC helps small businesses integrate chatbot solutions that handle routine inquiries, freeing human

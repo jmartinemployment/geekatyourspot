@@ -8,6 +8,7 @@ import {
   faPlug,
   faSliders,
 } from "@fortawesome/free-solid-svg-icons";
+import { GlossaryLink } from "@/components/glossary/glossary-link";
 
 export default function ConfiguringSection() {
   const points = [
@@ -67,7 +68,7 @@ export default function ConfiguringSection() {
         open&nbsp;API&nbsp;allows for custom data syncs, again set up
         and maintained by Geek @ Your Spot LLC so your team never has to touch the raw integration code.</p>
       <p className="text-base text-white shadow-text pt-3">
-        Deel’s extension mechanism is not a generic scripting language or SDK; it is a set of open APIs and
+        Deel’s extension mechanism is not a generic scripting language or <GlossaryLink slug="software-development-kit" className="text-[#0B162A] hover:underline">SDK</GlossaryLink>; it is a set of open APIs and
         marketplace integrations. This means you can automate custom workflows, like syncing workforce data to a
         benefits platform or pushing payroll data to a financial planning dashboard, without building from
         scratch. The platform’s marketplace lists supported integrations, and Geek @ Your Spot LLC configures these

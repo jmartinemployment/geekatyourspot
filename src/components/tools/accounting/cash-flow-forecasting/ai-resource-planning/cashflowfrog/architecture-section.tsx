@@ -38,7 +38,7 @@ export default function ArchitectureSection() {
         Security is enterprise-grade. Cashflowfrog holds ISO 27001 certification, follows GDPR compliance
         standards, and uses 256-bit encryption for data at rest and in transit. Role-based access controls and
         audit-friendly design mean that only authorized users can view or manage sensitive information.
-        Two-factor authentication is available, and you can disconnect your data at any time, there is no
+        {" "}<GlossaryLink slug="two-factor-authentication" className="text-[#0B162A] hover:underline">Two-factor authentication</GlossaryLink> is available, and you can disconnect your data at any time, there is no
         lock-in or hidden data retention.</p>
       <p className="text-base text-white shadow-text pt-3">
         The data model inside Cashflowfrog is structured for cash flow planning, not just reporting. It supports

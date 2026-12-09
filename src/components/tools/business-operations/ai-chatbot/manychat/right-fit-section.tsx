@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { GlossaryLink } from "@/components/glossary/glossary-link";
 export default function RightFitSection() {
   const body = (idSuffix = "") => (
     <>
@@ -41,7 +42,7 @@ export default function RightFitSection() {
         missed message is a missed sale.</p>
       <p className="text-base text-white shadow-text pt-3">
         There are cases where Manychat is not the right answer. If you need a chatbot to handle complex
-        support tickets, integrate deeply with ERP systems, or manage multi-step sales workflows inside a
+        {" "}<GlossaryLink slug="support-ticket">support tickets</GlossaryLink>, integrate deeply with ERP systems, or manage multi-step sales workflows inside a
         single platform, you will run up against its limits. Manychat is not a replacement for a purpose-built
         support desk or a full-featured&nbsp;CRM. It is not designed
         for businesses that operate mostly through phone, email, or in-person channels with little social

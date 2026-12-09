@@ -47,7 +47,7 @@ export default function ArchitectureSection() {
       <p className="text-base text-white shadow-text pt-3">
         All user data, including writing samples for Personas and content plans, is stored securely in the
         cloud. HyperWrite’s architecture is built for privacy and compliance, keeping customer data separate
-        from the AI’s global training data. This means your business’s unique voice and strategy stay
+        from the AI’s global <GlossaryLink slug="training-data" className="text-[#0B162A] hover:underline">training data</GlossaryLink>. This means your business’s unique voice and strategy stay
         confidential, while the AI continues to learn and improve from your inputs.</p>
       <p className="text-base text-white shadow-text pt-3">
         The modular design of HyperWrite allows for easy expansion. New AI tools and integrations can be added

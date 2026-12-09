@@ -1,3 +1,4 @@
+import { GlossaryLink } from "@/components/glossary/glossary-link";
 export default function FaqSection() {
   return (
     <section className="min-h-screen bg-[#024059] text-white py-5">
@@ -24,7 +25,7 @@ export default function FaqSection() {
             </h3>
             <p className="text-base text-white shadow-text pt-3">
               Cometly combines website tracking, server-side events, advertising-platform data, and CRM or payment data.
-              Its attribution reporting connects customer touchpoints to downstream outcomes, helping teams see which
+              Its attribution reporting connects <GlossaryLink slug="customer-touchpoint">customer touchpoints</GlossaryLink> to downstream outcomes, helping teams see which
               sources, campaigns, and ads contribute to revenue, not just platform-reported conversions.</p>
             <hr className="border-t-1 border-[#C83803] my-6 text-[#C83803] w-full" />
             <h3 className="text-white pt-2 text-[5vw] sm:text-3xl lg:text-3xl leading-[0.95] font-black font-[var(--font-sora)] shadow-text">

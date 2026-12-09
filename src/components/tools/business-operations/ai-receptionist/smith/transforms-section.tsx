@@ -1,3 +1,4 @@
+import { GlossaryLink } from "@/components/glossary/glossary-link";
 
 export default function TransformsSection() {
   const body = (
@@ -15,12 +16,12 @@ export default function TransformsSection() {
         learning. Smith.ai’s system adapts to your business, using custom call flows that match your actual
         intake needs, whether that is qualifying leads for a law firm, booking urgent appointments for a
         plumber, or handling multi-step intake for a marketing agency. AI captures the basics quickly, but when
-        a caller is upset, confused, or facing a high-stakes decision, a live agent is there instantly. The
+        a caller is upset, confused, or facing a high-stakes decision, a <GlossaryLink slug="live-agent" className="text-[#0B162A] hover:underline">live agent</GlossaryLink> is there instantly. The
         caller never has to repeat themselves, because the agent picks up with full context from the AI’s
         intake. This seamless handoff is the key difference: it means no lost opportunities and no awkward
         transitions that frustrate clients.</p>
       <blockquote cite="https://smith.ai/industries/home-services-answering-service" className="mt-3 border-l-4 border-white/60 pl-4 italic text-base text-white shadow-text">
-        Smith.ai provides AI receptionists and live virtual receptionists that answer, qualify, and route your
+        Smith.ai provides AI receptionists and live <GlossaryLink slug="virtual-receptionist" className="text-[#0B162A] hover:underline">virtual receptionists</GlossaryLink> that answer, qualify, and route your
         calls 24/7, tailored to the needs of HVAC, plumbing, electrical, and contracting businesses.</blockquote>
       <p className="text-base text-white shadow-text pt-3">
         Smith.ai’s approach directly removes the invisible costs that drag down small businesses. Every call is
@@ -49,7 +50,7 @@ export default function TransformsSection() {
       <p className="text-base text-white shadow-text pt-3">
         Spam and robocalls are filtered out before they ever reach your team, so you only pay for real business
         conversations. Bilingual fluency in English and Spanish comes standard, opening your business to a
-        broader client base without hiring extra staff. Custom scripts and call flows mean that the intake
+        broader client base without hiring extra staff. <GlossaryLink slug="custom-script" className="text-[#0B162A] hover:underline">Custom scripts</GlossaryLink> and call flows mean that the intake
         process fits your brand and your needs, not a generic template. For urgent or emergency calls,
         Smith.ai’s routing logic ensures the right person is reached immediately, protecting both revenue and
         reputation.</p>

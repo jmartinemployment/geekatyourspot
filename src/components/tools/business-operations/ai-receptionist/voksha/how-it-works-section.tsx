@@ -27,8 +27,8 @@ export default function HowItWorksSection() {
       <p className="text-base text-white shadow-text pt-3">
         Voksha’s logic routes each call based on what the caller says. Routine questions get answered on the
         spot: hours, pricing, parking, or service menus. If the caller wants to book an appointment, Voksha
-        handles the scheduling directly, on Premium and Enterprise plans, it books into your connected Google
-        Calendar, Microsoft Outlook, or Apple iCloud, checking your real-time availability. For restaurants, it
+        handles the scheduling directly, on Premium and Enterprise plans, it books into your connected <GlossaryLink slug="google-calendar" className="text-[#0B162A] hover:underline">Google
+        Calendar</GlossaryLink>, Microsoft Outlook, or Apple iCloud, checking your real-time availability. For restaurants, it
         can handle reservation requests and, on Enterprise, even confirm and process takeout orders. If a call
         is too complex or falls outside what the AI is set up to handle, Voksha flags it for human follow-up,
         takes a detailed message, and alerts you by email or SMS so nothing gets lost in the shuffle.</p>

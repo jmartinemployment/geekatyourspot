@@ -5,7 +5,7 @@ export default function OverviewSection() {
   const body = (idSuffix = "") => (
     <>
       <p className="text-base text-white shadow-text pt-3">
-        Picture a small sales team in Miami-Dade, working the phones from a cramped office, list of prospects
+        Picture a small sales team in Miami-Dade, working the phones from a cramped office, list of <GlossaryLink slug="prospects">prospects</GlossaryLink>{" "}
         on the desk. Every day, they spend hours dialing company numbers, only to be sent to voicemail or
         blocked by a receptionist who will never pass on the message. They try LinkedIn, sending messages that
         vanish unread. The real decision-makers remain out of reach, and every call that lands on a dead line

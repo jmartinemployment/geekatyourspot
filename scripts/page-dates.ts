@@ -172,7 +172,7 @@ export async function collectPages(root: string): Promise<Map<string, string>> {
     root,
     "src/data/navigation/site-menus.ts",
   );
-  const { DEFAULT_LETTER, groupByLetter, letterHref } = await load<
+  const { DEFAULT_LETTER, groupByLetter } = await load<
     typeof import("../src/lib/glossary-letters.ts")
   >(root, "src/lib/glossary-letters.ts");
 
@@ -210,11 +210,10 @@ export async function collectPages(root: string): Promise<Map<string, string>> {
   // shortSummary is on no page, so it is left out.
   const termContent = (term: GlossaryTerm): string => JSON.stringify({ ...term, shortSummary: undefined });
   for (const term of GLOSSARY_TERMS) pages.set(`/glossary/${term.slug}`, termContent(term));
-  for (const [letter, terms] of groupByLetter([...GLOSSARY_TERMS])) {
-    const content = terms.map(termContent).join("\n");
-    if (letter === DEFAULT_LETTER) append("/glossary", content);
-    else pages.set(letterHref(letter), content);
-  }
+  // The A terms are on /glossary. The other letter pages are noindex and not in the sitemap, so
+  // they have no date.
+  const aTerms = groupByLetter([...GLOSSARY_TERMS]).get(DEFAULT_LETTER) ?? [];
+  append("/glossary", aTerms.map(termContent).join("\n"));
   // /glossary also lists every term by name.
   append("/glossary", GLOSSARY_TERMS.map((term) => `${term.slug}|${term.title}`).sort().join("\n"));
 

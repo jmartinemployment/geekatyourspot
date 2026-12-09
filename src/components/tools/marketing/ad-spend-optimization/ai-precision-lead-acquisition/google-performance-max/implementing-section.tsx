@@ -45,7 +45,7 @@ export default function ImplementingSection() {
         once. You can start with one campaign, validate results, and expand as you see fit.</p>
       <p className="text-base text-white shadow-text pt-3">
         What shortens go-live with Google Performance Max is the combination of direct integrations, templated setup
-        flows, and automation that adapts to your current environment. There is no need for custom scripts, manual
+        flows, and automation that adapts to your current environment. There is no need for <GlossaryLink slug="custom-script">custom scripts</GlossaryLink>, manual
         data mapping, or third-party middleware. You get a system that understands the realities of running local
         ads on a small budget, and you see the impact in how quickly you move from setup to real results.</p>
       <p className="text-base text-white shadow-text pt-3">

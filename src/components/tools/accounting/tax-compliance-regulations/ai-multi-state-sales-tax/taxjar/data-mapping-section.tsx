@@ -30,7 +30,7 @@ export default function DataMappingSection() {
       <p className="text-base text-white shadow-text pt-3">
         A small business in West Palm Beach, for example, might sell apparel, digital downloads, and food items
         across its own website and several marketplaces. Each product type faces different tax rules in
-        different states. By mapping each SKU to the correct tax code in TaxJar, and ensuring address data is
+        different states. By mapping each <GlossaryLink slug="stock-keeping-unit">SKU</GlossaryLink> to the correct tax code in TaxJar, and ensuring address data is
         complete, the business can trust that sales tax is calculated and filed correctly for every order, no
         matter where it ships.</p>
       <p className="text-base text-white shadow-text pt-3">
@@ -47,7 +47,7 @@ export default function DataMappingSection() {
       <p className="text-base text-white shadow-text pt-3">
         In the end, the accuracy and structure of your data are what let TaxJar automate compliance instead of
         just moving manual work from spreadsheets to a dashboard. The right data decisions upfront mean less
-        time troubleshooting and more time growing your business across state lines.</p>
+        time <GlossaryLink slug="troubleshooting">troubleshooting</GlossaryLink> and more time growing your business across state lines.</p>
     </>
   );
 

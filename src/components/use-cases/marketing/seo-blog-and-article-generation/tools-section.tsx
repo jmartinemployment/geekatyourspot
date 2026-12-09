@@ -37,7 +37,7 @@ export default function ToolsSection() {
       </p>
       <h4 className="text-white pt-2 text-[4vw] sm:text-2xl lg:text-2xl leading-[0.95] font-black font-[var(--font-sora)] shadow-text" id={`integration-with-existing-workflows${idSuffix}`}>Integration with Existing Workflows</h4>
       <p className="pt-3 text-base font-normal text-white shadow-text">
-        Seamless integration with existing workflows is vital for maximizing the benefits of AI tools. HubSpot AI, for instance, integrates with CRM systems, allowing for personalized content generation based on customer insights. This ensures that the content not only engages but also converts.
+        Seamless integration with existing workflows is vital for maximizing the benefits of AI tools. HubSpot AI, for instance, integrates with CRM systems, allowing for personalized content generation based on <GlossaryLink slug="customer-insights" className="text-[#0B162A] hover:underline">customer insights</GlossaryLink>. This ensures that the content not only engages but also converts.
       </p>
       <p className="pt-3 text-base font-normal text-white shadow-text">
         Our consultancy services at Geek @ Your Spot LLC focus on ensuring smooth tool integration, minimizing disruptions and enhancing overall productivity.

@@ -1,3 +1,4 @@
+import { GlossaryLink } from "@/components/glossary/glossary-link";
 export default function RightFitSection() {
   const body = (
     <>
@@ -32,7 +33,7 @@ export default function RightFitSection() {
         and basic logging, this is a match. But if you need deep integrations or advanced routing, the
         simplicity may become a limitation as you grow.</p>
       <p className="text-base text-white shadow-text pt-3">
-        Nextiva addresses a different pain: disconnected communication channels. If your team is juggling
+        Nextiva addresses a different pain: disconnected <GlossaryLink slug="communication-channel" className="text-[#0B162A] hover:underline">communication channels</GlossaryLink>. If your team is juggling
         separate apps for calls, texts, and chat, or if you are losing context because nothing syncs, Nextiva
         brings it all together. Calls, SMS, and web chat are unified on one platform, with agent profiles and
         multi-language support ready in under a minute. For small businesses struggling with tool sprawl and

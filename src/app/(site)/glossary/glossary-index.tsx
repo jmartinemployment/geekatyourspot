@@ -78,8 +78,11 @@ export function glossaryIndexMetadata(active: string): Metadata {
     alternates: {
       canonical: letterHref(active),
     },
+    // A letter page repeats what /glossary already lists, every term under its letter, so only
+    // /glossary is indexed. Search Console listed the letter pages as crawled but not indexed
+    // (2026-12-05). Google still follows their links to the terms.
     robots: {
-      index: true,
+      index: active === DEFAULT_LETTER,
       follow: true,
     },
     openGraph: {

@@ -26,7 +26,7 @@ export default function ArchitectureSection() {
         creative is inside the platform.</p>
       <p className="text-base text-white shadow-text pt-3">
         Google Performance Max’s AI-driven budget management is powered by features like campaign total budgets,
-        budget pacing, and dynamic allocation. Campaign total budgets let a business set a fixed spend for a
+        {" "}<GlossaryLink slug="budget-pacing" className="text-[#0B162A] hover:underline">budget pacing</GlossaryLink>, and dynamic allocation. Campaign total budgets let a business set a fixed spend for a
         campaign flight, say, a weekend promotion or a month-long test, without worrying about daily manual
         adjustments. The system automatically optimizes spend to use the full budget by the end date, so teams do
         not leave money on the table or overspend by accident. Budget pacing tools monitor spend in real time,

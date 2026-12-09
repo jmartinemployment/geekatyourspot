@@ -36,7 +36,7 @@ export default function ArchitectureSection() {
       <p className="text-base text-white shadow-text pt-3">
         On the data side, Rytr keeps things simple and secure. Content inputs and outputs are handled within
         the platform, without exposing your drafts to third-party vendors or requiring complex data mapping.
-        Each use case module stores its own templates and user preferences, so you can pick up where you left
+        Each use case module stores its own templates and <GlossaryLink slug="user-preferences" className="text-[#0B162A] hover:underline">user preferences</GlossaryLink>, so you can pick up where you left
         off without re-entering information. There is no requirement to upload or sync large datasets, Rytr is
         designed for the “just in time” creation model that fits small business workflows.</p>
       <p className="text-base text-white shadow-text pt-3">

@@ -1,3 +1,4 @@
+import { GlossaryLink } from "@/components/glossary/glossary-link";
 export default function ConfiguringSection() {
   const body = (
     <>
@@ -45,7 +46,7 @@ export default function ConfiguringSection() {
       <p className="text-base text-white shadow-text pt-3">
         The extension mechanism in GetResponse is integration-driven, not open scripting. You can connect with
         outside tools using prebuilt integrations (like Facebook Lead Ads or Leadpages), but the platform does not
-        expose custom scripting or an SDK for deep custom logic. Where you need to connect GetResponse to other
+        expose custom scripting or an <GlossaryLink slug="software-development-kit" className="text-[#0B162A] hover:underline">SDK</GlossaryLink> for deep custom logic. Where you need to connect GetResponse to other
         systems, your CRM, ecommerce store, or analytics, Geek @ Your Spot handles the data mapping and integration
         setup, using the platform’s supported connectors. This keeps your stack simple and avoids the maintenance
         burden of custom code.</p>

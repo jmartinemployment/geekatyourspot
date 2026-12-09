@@ -15,7 +15,7 @@ export default function ImplementingSection() {
         Ads, Google Ads, Segment CDP, and Slack, among others. No need to build a
         custom&nbsp;<GlossaryLink slug="api">API</GlossaryLink>&nbsp;or manually export and import lists. The
         setup is about connecting accounts and mapping fields, not writing code. This alone cuts weeks from
-        the typical go-live timeline compared to platforms that require middleware or custom scripts.</p>
+        the typical go-live timeline compared to platforms that require middleware or <GlossaryLink slug="custom-script">custom scripts</GlossaryLink>.</p>
       <p className="text-base text-white shadow-text pt-3">
         Second, the onboarding process is structured and phased. Factors treats onboarding as a product
         function, not an afterthought. Every customer gets a dedicated customer success manager and a

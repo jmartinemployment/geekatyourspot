@@ -1,3 +1,4 @@
+import { GlossaryLink } from "@/components/glossary/glossary-link";
 export default function HowDextTransformsSection() {
   const body = (idSuffix = "") => (
     <>
@@ -13,7 +14,7 @@ export default function HowDextTransformsSection() {
         long run. By automating routine tasks, Dext allows teams to focus on higher-value work such as
         financial analysis and strategic decision-making.</p>
       <p className="text-base text-white shadow-text pt-3">
-        Dext&#39;s AI Assist takes automation a step further by learning from user preferences and decisions.
+        Dext&#39;s AI Assist takes automation a step further by learning from <GlossaryLink slug="user-preferences" className="text-[#0B162A] hover:underline">user preferences</GlossaryLink> and decisions.
         It surfaces suggestions for automating repetitive tasks, allowing firms to apply their unique
         judgment consistently across transactions. This human-in-the-loop approach ensures that
         professionals remain in control, with every suggestion being transparent and reviewable.</p>

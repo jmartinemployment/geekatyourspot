@@ -1,3 +1,4 @@
+import { GlossaryLink } from "@/components/glossary/glossary-link";
 export default function FaqSection() {
   return (
     <section className="min-h-screen bg-[#024059] text-white py-5">
@@ -75,7 +76,7 @@ export default function FaqSection() {
             </h3>
             <p className="text-base text-white shadow-text pt-3">
               No coding experience is needed for Claude and ChatGPT. You can connect these tools by following
-              the steps in your AI tool’s connector settings. For Gemini and Microsoft Copilot, you will need
+              the steps in your AI tool’s connector settings. For <GlossaryLink slug="gemini">Gemini</GlossaryLink> and Microsoft Copilot, you will need
               IT admin access for setup. Once connected, you can use Hootsuite with plain language, no code or
               complex queries required.</p>
             <hr className="border-t-1 border-[#C83803] my-6 text-[#C83803] w-full" />

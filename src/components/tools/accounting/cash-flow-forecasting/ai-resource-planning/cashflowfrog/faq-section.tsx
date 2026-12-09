@@ -1,3 +1,4 @@
+import { GlossaryLink } from "@/components/glossary/glossary-link";
 export default function FaqSection() {
   return (
     <section className="min-h-screen bg-[#024059] text-white py-5">
@@ -47,7 +48,7 @@ export default function FaqSection() {
             </h3>
             <p className="text-base text-white shadow-text pt-3">
               Yes. CashFlowFrog has an AI Connector using the Model Context Protocol. You can link your
-              preferred AI agent, like Claude, ChatGPT, Copilot, or Gemini, and manage your forecast by chatting
+              preferred <GlossaryLink slug="ai-agent">AI agent</GlossaryLink>, like Claude, ChatGPT, Copilot, or <GlossaryLink slug="gemini">Gemini</GlossaryLink>, and manage your forecast by chatting
               in plain language. Ask questions or give instructions, and the forecast updates instantly.</p>
             <hr className="border-t-1 border-[#C83803] my-6 text-[#C83803] w-full" />
             <h3 className="text-white pt-2 text-[5vw] sm:text-3xl lg:text-3xl leading-[0.95] font-black font-[var(--font-sora)] shadow-text">
@@ -63,7 +64,7 @@ export default function FaqSection() {
             </h3>
             <ul className="list-disc list-outside pl-3 space-y-2 text-base font-normal text-white shadow-text pt-3">
                 <li>CashFlowFrog gives you Strategic Insights from your invoice workflows:</li>
-                <li>Customer Insights: It flags and ranks customers by payment punctuality, so you know who to collect from first.</li>
+                <li><GlossaryLink slug="customer-insights">Customer Insights</GlossaryLink>: It flags and ranks customers by payment punctuality, so you know who to collect from first.</li>
                 <li>Tax Planning: It builds projected tax returns into your forecast, so you are ready for regional tax deadlines and avoid surprises.</li>
             </ul>
           </div>

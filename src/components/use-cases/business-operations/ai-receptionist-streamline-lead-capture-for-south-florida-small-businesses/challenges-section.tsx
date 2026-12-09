@@ -1,3 +1,4 @@
+import { GlossaryLink } from "@/components/glossary/glossary-link";
 export default function ChallengesSection() {
   const body = (
     <>
@@ -28,7 +29,7 @@ export default function ChallengesSection() {
         half-heard names, and guess which messages are worth chasing.</p>
       <p className="text-base text-white shadow-text pt-3">
         Disconnected apps make the problem worse. Teams often rely on fragmented systems for phone calls, SMS,
-        and chat. Calls might be answered on a landline, texts checked on a mobile, and web chats ignored
+        and chat. Calls might be answered on a landline, texts checked on a mobile, and <GlossaryLink slug="web-chat">web chats</GlossaryLink> ignored
         because nobody is monitoring the dashboard. Leads scatter across platforms, and nobody has the full
         picture of a prospect’s history or intent. It is all too easy for a hot lead to text in, get no
         response, and move on.</p>

@@ -47,7 +47,7 @@ export default function TransformsSection() {
         templates or can be customized to fit your process.</p>
       <p className="text-base text-white shadow-text pt-3">
         AI-driven content suggestions and no-code tools mean you spend less time writing, designing, and
-        troubleshooting campaigns. Mailchimp’s Content Optimizer checks your emails for readability, calls to
+        {" "}<GlossaryLink slug="troubleshooting" className="text-[#0B162A] hover:underline">troubleshooting</GlossaryLink> campaigns. Mailchimp’s Content Optimizer checks your emails for readability, calls to
         action, and errors before you send, so you catch mistakes early. Its <GlossaryLink slug="generative-ai" className="text-[#0B162A] hover:underline">generative
         AI</GlossaryLink> can draft entire emails, subject lines, and preview text in a few clicks, freeing you from
         writer’s block and speeding up your workflow.</p>

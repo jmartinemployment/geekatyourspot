@@ -1,3 +1,4 @@
+import { GlossaryLink } from "@/components/glossary/glossary-link";
 export default function KeyFactorsSection() {
   const body = (
     <>
@@ -11,7 +12,7 @@ export default function KeyFactorsSection() {
         The most common pitfall is skipping the business objective phase. When a small business jumps straight to
         configuring Mailchimp or Brevo without first deciding what “success” looks like, the result is a jumble of
         campaigns, half-used segments, and a team that quickly reverts to old habits. The strongest projects start
-        with a single problem, like lost leads from web forms going unanswered, and build one workflow to address
+        with a single problem, like lost leads from <GlossaryLink slug="webforms" className="text-[#0B162A] hover:underline">web forms</GlossaryLink> going unanswered, and build one workflow to address
         it. This approach means the team can see progress (like more appointments booked each week), which builds
         buy-in for further automation.</p>
       <p className="text-base text-white shadow-text pt-3">

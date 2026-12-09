@@ -2,7 +2,6 @@ import path from "node:path";
 import type { MetadataRoute } from "next";
 import { listEntries } from "@/lib/content-writer/content";
 import { getAllGlossaryTerms } from "@/lib/glossary";
-import { DEFAULT_LETTER, groupByLetter, letterHref } from "@/lib/glossary-letters";
 import { staticRoutes } from "@/lib/seo/static-routes";
 import pageDates from "@/data/seo/page-dates.json";
 
@@ -44,17 +43,6 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     priority: 0.5,
   }));
 
-  // Letters past A each have their own page and canonical; A is the bare /glossary, listed above.
-  const letterPages = [...groupByLetter(glossaryTerms).keys()]
-    .filter((letter) => letter !== DEFAULT_LETTER)
-    .map((letter) => ({
-      url: `${BASE_URL}${letterHref(letter)}`,
-      lastModified: lastModified(letterHref(letter)),
-      changeFrequency: "monthly" as const,
-      priority: 0.5,
-    }));
-
-  return [...pages, ...posts, ...glossaryPages, ...letterPages].sort((a, b) =>
-    a.url.localeCompare(b.url),
-  );
+  // The letter pages past A are noindex and left out: /glossary lists every term under its letter.
+  return [...pages, ...posts, ...glossaryPages].sort((a, b) => a.url.localeCompare(b.url));
 }

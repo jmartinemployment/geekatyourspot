@@ -5,7 +5,7 @@ export default function ConfiguringSection() {
     <>
       <p className="text-base text-white shadow-text pt-3">
         BotPenguin stands out for its direct, no-code configuration model. Every rule, trigger, and workflow
-        is set up in the BotPenguin dashboard, there is no SDK or scripting layer to extend with code.
+        is set up in the BotPenguin dashboard, there is no <GlossaryLink slug="software-development-kit" className="text-[#0B162A] hover:underline">SDK</GlossaryLink> or scripting layer to extend with code.
         Instead, all automation logic is built from the platform’s own menus, templates, and channel-specific
         settings. For a small business in South Florida, this means you get a system that can be launched and
         maintained by non-developers, but the real value comes from how those configuration choices are mapped
@@ -37,7 +37,7 @@ export default function ConfiguringSection() {
         team member without delay.</p>
       <p className="text-base text-white shadow-text pt-3">
         BotPenguin handles automation for marketing and sales, not just support. You can set up automated DMs,
-        comment replies, and broadcast messages to turn social engagement into leads. The platform’s rules
+        comment replies, and <GlossaryLink slug="broadcast" className="text-[#0B162A] hover:underline">broadcast</GlossaryLink> messages to turn social engagement into leads. The platform’s rules
         allow you to trigger flows from social comments, schedule outbound campaigns, and score leads based on
         their responses or channel of origin. Geek @ Your Spot LLC works with you to define these triggers and
         scoring models to fit your actual sales cycle, not just generic best practices.</p>
@@ -65,7 +65,7 @@ export default function ConfiguringSection() {
         For a small business, the real challenge is not just picking a chatbot, but making sure it runs the
         way your team works and connects to your&nbsp;CRM, calendar,
         and marketing stack. BotPenguin’s configuration tools are flexible enough for most lead capture and
-        sales automation needs, but the expertise from Geek @ Your Spot LLC is what ensures no lead slips through
+        {" "}<GlossaryLink slug="sales-automation" className="text-[#0B162A] hover:underline">sales automation</GlossaryLink> needs, but the expertise from Geek @ Your Spot LLC is what ensures no lead slips through
         the cracks and your staff spends less time copying and more time closing.</p>
     </>
   );

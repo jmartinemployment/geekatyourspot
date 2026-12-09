@@ -7,7 +7,7 @@ export default function ImplementingSection() {
         Rolling out Wask in a small business environment means connecting your Google Ads and Meta Ads accounts, mapping
         your campaign structure, and letting Wask&rsquo;s automation layer take over routine optimization. The process
         is fast for most teams because Wask uses pre-built connectors, visual setup, and a phased rollout that keeps risk
-        low and learning periods short. You do not need to rebuild your campaigns from scratch or write custom scripts,
+        low and learning periods short. You do not need to rebuild your campaigns from scratch or write <GlossaryLink slug="custom-script">custom scripts</GlossaryLink>,
         Wask is built to fit into what you already run.</p>
       <p className="text-base text-white shadow-text pt-3">
         The first step is account connection. Wask links directly to both Google Ads and Meta Ads with a simple

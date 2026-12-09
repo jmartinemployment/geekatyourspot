@@ -1,3 +1,4 @@
+import { GlossaryLink } from "@/components/glossary/glossary-link";
 
 export default function ConfiguringSection() {
   const body = (
@@ -34,7 +35,7 @@ export default function ConfiguringSection() {
         and content plans, so your team is not stuck in endless research or debate.</p>
       <p className="text-base text-white shadow-text pt-3">
         If you want to extend MarketMuse, you are limited to what the platform itself exposes. There is no
-        public&nbsp;API&nbsp;or SDK for custom integrations or
+        public&nbsp;API&nbsp;or <GlossaryLink slug="software-development-kit" className="text-[#0B162A] hover:underline">SDK</GlossaryLink> for custom integrations or
         scripting. All configuration happens inside the web interface. This keeps the workflow simple and
         focused but means that if you need deep integration with other systems, like pushing data into a
         custom dashboard or automating task creation in a third-party project manager, you will need to handle

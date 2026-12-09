@@ -5,6 +5,7 @@ import { SchedulerShell } from "@/components/shared/scheduler/scheduler-shell";
 import type { Graph } from "schema-dts";
 import { safeJsonLd } from "@/lib/seo/json-ld";
 import { SHARE_IMAGE } from "@/lib/seo/share-image";
+import { GlossaryLink } from "@/components/glossary/glossary-link";
 
 const TITLE = "Dapta";
 const PAGE_TITLE = "Dapta as an AI Receptionist";
@@ -149,7 +150,7 @@ export default async function Page() {
                                 <ul className="text-base text-white shadow-text list-disc list-outside pl-4 space-y-2 pt-3">
                                     <li>Answers calls in English and Spanish with a custom greeting and business-specific knowledge base.</li>
                                     <li>Handles unlimited parallel calls so no caller reaches a busy signal.</li>
-                                    <li>Qualifies prospects and books appointments to your live calendar during the call.</li>
+                                    <li>Qualifies <GlossaryLink slug="prospects">prospects</GlossaryLink> and books appointments to your live calendar during the call.</li>
                                     <li>Sends real-time call summaries so your team has full context without listening to recordings.</li>
                                     <li>Transfers calls to a live team member with full context when escalation is needed.</li>
                                 </ul>
@@ -166,13 +167,13 @@ export default async function Page() {
                                     Voice and Chat in One Platform
                                 </h2>
                                 <p className="pt-3 text-base font-normal text-white shadow-text">
-                                    Dapta's receptionist capability is part of a broader unified platform. The same AI that answers calls also responds to web chat, WhatsApp, and Facebook Messenger using the same centralized knowledge base. This means a prospect who first messages you on Instagram and then calls an hour later is recognized as the same contact. Your team sees the complete interaction history in one place rather than piecing it together from separate apps.
+                                    Dapta's receptionist capability is part of a broader unified platform. The same AI that answers calls also responds to <GlossaryLink slug="web-chat" className="text-[#0B162A] hover:underline">web chat</GlossaryLink>, WhatsApp, and Facebook Messenger using the same centralized knowledge base. This means a prospect who first messages you on Instagram and then calls an hour later is recognized as the same contact. Your team sees the complete interaction history in one place rather than piecing it together from separate apps.
                                 </p>
                                 <p className="pt-3 text-base font-normal text-white shadow-text">
                                     For businesses in South Florida where customers expect to reach you through multiple channels, this coverage matters. A customer who calls after hours, sends a WhatsApp message at noon, and fills out your website contact form the next morning should get one seamless experience, not three disconnected conversations. Dapta maintains that continuity automatically.
                                 </p>
                                 <p className="pt-3 text-base font-normal text-white shadow-text">
-                                    This also means your team spends less time copying information between apps. A lead captured in web chat goes into the same CRM record as the follow-up call. Appointment bookings from any channel sync to the same calendar. There is one source of truth for every contact regardless of how they first reached out.
+                                    This also means your team spends less time copying information between apps. A lead captured in web chat goes into the same CRM record as the follow-up call. <GlossaryLink slug="appointment-bookings" className="text-[#0B162A] hover:underline">Appointment bookings</GlossaryLink> from any channel sync to the same calendar. There is one source of truth for every contact regardless of how they first reached out.
                                 </p>
 
                                 <h3 className="text-white pt-6 text-[5vw] sm:text-3xl lg:text-3xl leading-[0.95] font-black font-[var(--font-sora)] shadow-text">
@@ -198,7 +199,7 @@ export default async function Page() {
                                     CRM and Calendar Integrations
                                 </h2>
                                 <p className="pt-3 text-base font-normal text-white shadow-text">
-                                    Dapta connects to Google Calendar and Outlook so the AI can check your real-time availability and book appointments during a call or chat without your team having to touch the schedule. Every booking lands on the correct calendar with the customer's contact details and a conversation summary attached.
+                                    Dapta connects to <GlossaryLink slug="google-calendar">Google Calendar</GlossaryLink> and Outlook so the AI can check your real-time availability and book appointments during a call or chat without your team having to touch the schedule. Every booking lands on the correct calendar with the customer's contact details and a conversation summary attached.
                                 </p>
                                 <p className="pt-3 text-base font-normal text-white shadow-text">
                                     For CRM integrations, Dapta pushes qualified lead records directly into your system. Contact name, phone number, email, service interest, and a summary of the conversation are all captured automatically. Your team starts follow-up with full context rather than a name and a phone number and nothing else.

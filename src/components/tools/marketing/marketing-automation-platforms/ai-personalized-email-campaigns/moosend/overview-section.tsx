@@ -5,7 +5,7 @@ export default function OverviewSection() {
   const body = (idSuffix = "") => (
     <>
       <p className="text-base text-white shadow-text pt-3">
-        Why does sending relevant emails to prospects and customers feel so hard for a small business, even with a
+        Why does sending relevant emails to <GlossaryLink slug="prospects">prospects</GlossaryLink> and customers feel so hard for a small business, even with a
         well-built list? The problem is that most teams in West Palm Beach, Broward and Miami-Dade counties already
         have the data, but not a system for sending the right follow-up. Manual effort means generic blasts go out
         because tailoring every message is not practical at local business scale. The result: prospects tune out,

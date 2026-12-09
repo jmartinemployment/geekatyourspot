@@ -1,3 +1,4 @@
+import { GlossaryLink } from "@/components/glossary/glossary-link";
 
 export default function HowItWorksSection() {
   const body = (
@@ -37,7 +38,7 @@ export default function HowItWorksSection() {
         e-signature on the spot. Every agent interaction is tracked and scored for quality, and clients can
         provide feedback on call handling to keep standards high.</p>
       <p className="text-base text-white shadow-text pt-3">
-        For businesses that operate across locations or service areas, Smith.ai uses intelligent routing to
+        For businesses that operate across locations or service areas, Smith.ai uses <GlossaryLink slug="intelligent-routing" className="text-[#0B162A] hover:underline">intelligent routing</GlossaryLink> to
         direct calls based on zip code, project type, or any custom rule you set. Calls can be transferred to
         the right team member or location, or referred to a partner business if the lead is not a fit. The
         system adapts as your needs change: update your intake questions, escalation rules, or routing logic at

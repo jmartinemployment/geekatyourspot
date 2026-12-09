@@ -22,7 +22,7 @@ export default function OverviewToolSection() {
               <p className="text-base text-white shadow-text pt-3">Optimove is equipped with advanced features that facilitate seamless integration with existing systems, making the
                 transition to automated ad spend optimization smooth and efficient. By using machine learning, Optimove can predict
                 customer behavior and personalize marketing efforts, thereby increasing the effectiveness of ad campaigns. This
-                results in higher&nbsp;<GlossaryLink slug="conversion-funnel">conversion rates</GlossaryLink>, reduced costs, and ultimately, improved customer satisfaction.</p>
+                results in higher&nbsp;<GlossaryLink slug="conversion-funnel">conversion rates</GlossaryLink>, reduced costs, and ultimately, improved <GlossaryLink slug="customer-satisfaction">customer satisfaction</GlossaryLink>.</p>
               <p className="text-base text-white shadow-text pt-3">Unlike traditional ad management tools, Optimove continuously learns and adapts to changing market conditions,
                 ensuring that businesses can maintain a competitive edge. Its ability to provide actionable insights and automate
                 complex data analysis processes sets it apart from other solutions like Google Ads Smart Bidding and&nbsp;Madgicx. As a

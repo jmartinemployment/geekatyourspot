@@ -35,7 +35,7 @@ export default function LedeSection() {
       <p className="text-base text-white shadow-text pt-3">
         An AI Receptionist closes this gap. Not a call tree or a message pad, but a virtual front desk
         that picks up the phone on the first ring, answers questions in natural language, screens out spam,
-        qualifies prospects, and books real appointments, automated, but always on brand. The tools here are
+        qualifies <GlossaryLink slug="prospects">prospects</GlossaryLink>, and books real appointments, automated, but always on brand. The tools here are
         built for the scale and unpredictability of a local service business: handling dozens of calls at once,
         never letting a lead hit voicemail, and keeping your schedule full even when you are out in the field.
         No more lost weekends catching up on callbacks. No more paying for missed opportunities.</p>

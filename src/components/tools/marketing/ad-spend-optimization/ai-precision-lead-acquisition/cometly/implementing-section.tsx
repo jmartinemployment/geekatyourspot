@@ -26,7 +26,7 @@ export default function ImplementingSection() {
       <p className="text-base text-white shadow-text pt-3">
         Phased rollout is the best approach for most small teams. Start by connecting your highest-value conversion
         events, those that drive revenue or qualified leads. Once you see accurate, real-time data for these, expand
-        tracking to secondary actions. This lets you validate results and spot errors early, instead of troubleshooting
+        tracking to secondary actions. This lets you validate results and spot errors early, instead of <GlossaryLink slug="troubleshooting">troubleshooting</GlossaryLink>{" "}
         across your entire funnel at once. Weekly check-ins during rollout keep the process on track and let you address
         any gaps in data capture or mapping.</p>
       <p className="text-base text-white shadow-text pt-3">

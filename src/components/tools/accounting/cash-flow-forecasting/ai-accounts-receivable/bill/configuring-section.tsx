@@ -1,3 +1,4 @@
+import { GlossaryLink } from "@/components/glossary/glossary-link";
 
 export default function ConfiguringSection() {
   const body = (
@@ -22,7 +23,7 @@ export default function ConfiguringSection() {
         are never overlooked.</p>
       <p className="text-base text-white shadow-text pt-3">
         Bill&#39;s extension mechanism further enhances its configurability. While it does not offer a
-        traditional&nbsp;API&nbsp;or SDK, it provides integration
+        traditional&nbsp;API&nbsp;or <GlossaryLink slug="software-development-kit" className="text-[#0B162A] hover:underline">SDK</GlossaryLink>, it provides integration
         capabilities with popular accounting software such as QuickBooks, Xero, and Oracle NetSuite. This means
         businesses can seamlessly sync their financial data across platforms, ensuring consistency and accuracy.
         Geek @ Your Spot LLC specializes in setting up these integrations, ensuring that Bill works smoothly within your

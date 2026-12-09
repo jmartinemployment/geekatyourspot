@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { GlossaryLink } from "@/components/glossary/glossary-link";
 
 export default function OverviewSection() {
   const body = (idSuffix = "") => (
@@ -8,7 +9,7 @@ export default function OverviewSection() {
         small businesses try to run <Link id={`tools-marketing-ai-personalized-email-campaigns-getresponse-overview-ai-personalized-email-campaigns${idSuffix}`} href="/use-cases/marketing/marketing-automation-platforms/ai-personalized-email-campaigns" className="text-[#C83803] hover:underline">AI Personalized Email Campaigns</Link> by hand, each new lead brings more manual work: copying, pasting, tweaking, and
         sending. Leads come from website forms, ads, and social media, but everyone gets the same basic follow-up.
         That means a lot of missed chances. The real cost is time spent on repetitive tasks and sales lost because
-        prospects never see a message that speaks directly to them.</p>
+        {" "}<GlossaryLink slug="prospects">prospects</GlossaryLink> never see a message that speaks directly to them.</p>
       <p className="text-base text-white shadow-text pt-3">
         The answer is to automate the process so each person gets a message matched to what they care about. An
         AI-powered approach makes it possible to segment your audience and send timely, relevant follow-ups at

@@ -1,3 +1,4 @@
+import { GlossaryLink } from "@/components/glossary/glossary-link";
 export default function RolesSection() {
   const body = () => (
     <>
@@ -42,7 +43,7 @@ export default function RolesSection() {
         safety net.</p>
       <p className="text-base text-white shadow-text pt-3">
         A small business that used to meet twice a month to review ad performance might now hold a quick weekly
-        check-in, focused on insights and next steps, not troubleshooting. The owner reviews a summary from Adzooma or
+        check-in, focused on insights and next steps, not <GlossaryLink slug="troubleshooting" className="text-[#0B162A] hover:underline">troubleshooting</GlossaryLink>. The owner reviews a summary from Adzooma or
         Wask, approves key recommendations, and the team moves forward. Customer service gets lead alerts from LocaliQ,
         marketing tests new creative in Triplewhale, and finance tracks ROI in real time. The work becomes faster, more
         focused, and less stressful across the board. That is the real change: less firefighting, more time for

@@ -1,3 +1,4 @@
+import { GlossaryLink } from "@/components/glossary/glossary-link";
 export default function FaqSection() {
   return (
     <section className="min-h-screen bg-[#024059] text-white py-5">
@@ -33,7 +34,7 @@ export default function FaqSection() {
             </h3>
             <p className="text-base text-white shadow-text pt-3">
               Compass combines multi-touch attribution, marketing mix modeling, and incrementality testing in its
-              measurement framework. These give different views on performance: customer touchpoints, the broader
+              measurement framework. These give different views on performance: <GlossaryLink slug="customer-touchpoint">customer touchpoints</GlossaryLink>, the broader
               marketing mix, and proof of a channel&rsquo;s incremental impact. Triple Whale presents this combination as
               a base for budget allocation and growth validation, not just picking whichever platform reports the
               highest return.</p>

@@ -1,3 +1,4 @@
+import { GlossaryLink } from "@/components/glossary/glossary-link";
 export default function FaqSection() {
   return (
     <section className="min-h-screen bg-[#024059] text-white py-5">
@@ -14,7 +15,7 @@ export default function FaqSection() {
               What is Brevo?
             </h3>
             <p className="text-base text-white shadow-text pt-3">
-              Brevo is a customer engagement platform that brings together email marketing, SMS, WhatsApp, marketing
+              Brevo is a <GlossaryLink slug="customer-engagement-platform">customer engagement platform</GlossaryLink> that brings together email marketing, SMS, WhatsApp, marketing
               automation, CRM, and transactional messaging. It also includes live chat, chatbots, appointment scheduling,
               and tools to help manage customer relationships.</p>
             <hr className="border-t-1 border-[#C83803] my-6 text-[#C83803] w-full" />
@@ -54,7 +55,7 @@ export default function FaqSection() {
               Can Brevo send transactional emails?
             </h3>
             <p className="text-base text-white shadow-text pt-3">
-              Yes. All Brevo plans include transactional email features through SMTP and REST APIs. These support messages
+              Yes. All Brevo plans include transactional email features through SMTP and <GlossaryLink slug="rest-api">REST APIs</GlossaryLink>. These support messages
               like order confirmations and password resets. Brevo also offers webhooks, SDKs, and developer documentation
               for integration.</p>
             <hr className="border-t-1 border-[#C83803] my-6 text-[#C83803] w-full" />
@@ -62,7 +63,7 @@ export default function FaqSection() {
               Does Brevo support SMS and WhatsApp marketing?
             </h3>
             <p className="text-base text-white shadow-text pt-3">
-              Yes. Brevo supports both SMS and WhatsApp marketing, but availability and costs depend on your plan. SMS
+              Yes. Brevo supports both SMS and <GlossaryLink slug="whatsapp-marketing">WhatsApp marketing</GlossaryLink>, but availability and costs depend on your plan. SMS
               credits are sold separately, and WhatsApp is listed as an extra channel in the Professional plan. Email
               subscriptions do not include all messaging channels by default.</p>
             <hr className="border-t-1 border-[#C83803] my-6 text-[#C83803] w-full" />

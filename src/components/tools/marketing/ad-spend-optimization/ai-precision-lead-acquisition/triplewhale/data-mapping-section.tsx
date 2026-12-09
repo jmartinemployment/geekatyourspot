@@ -49,7 +49,7 @@ export default function DataMappingSection() {
         numbers.</p>
       <p className="text-base text-white shadow-text pt-3">
         Custom metric mapping is available for businesses with unique reporting needs. You can define columns for metrics
-        like average order value, <GlossaryLink slug="customer-acquisition-cost">new customer acquisition
+        like <GlossaryLink slug="average-order-value">average order value</GlossaryLink>, <GlossaryLink slug="customer-acquisition-cost">new customer acquisition
         cost</GlossaryLink>, or blended ROAS, and ensure they persist across dashboard refreshes. This is especially
         useful if your team tracks KPIs that standard dashboards miss, or if you need to report on contribution margin,
         product journey, or other advanced metrics. Setting these up at the start saves hours of manual reporting

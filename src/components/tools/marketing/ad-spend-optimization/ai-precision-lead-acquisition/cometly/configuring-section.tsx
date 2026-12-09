@@ -36,7 +36,7 @@ export default function ConfiguringSection() {
         configured as part of the onboarding. These alerts are what let you act before wasted spend adds up, rather than
         after the fact.</p>
       <p className="text-base text-white shadow-text pt-3">
-        Cometly&rsquo;s extension mechanism is integration-based, not scripting or SDK-driven. The platform offers
+        Cometly&rsquo;s extension mechanism is integration-based, not scripting or <GlossaryLink slug="software-development-kit" className="text-[#0B162A] hover:underline">SDK</GlossaryLink>-driven. The platform offers
         native integrations with over 70 services, including Stripe for revenue tracking and leading CRMs for pipeline
         and closed-won data. There is no open API for custom coding or scripting business logic; all automation and
         extensions happen through configuration and supported integrations. Geek @ Your Spot&rsquo;s role is to connect

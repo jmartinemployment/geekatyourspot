@@ -11,7 +11,7 @@ export default function ArchitectureSection() {
       <p className="text-base text-white shadow-text pt-3">
         The tool operates on a read-only basis, meaning it accesses your financial data without making any changes
         to it. This is crucial for maintaining the accuracy of your accounting records while still providing the
-        insights needed for effective cash flow management. By using an OAuth process for integration, Cashflowfrog
+        insights needed for effective cash flow management. By using an <GlossaryLink slug="oauth" className="text-[#0B162A] hover:underline">OAuth</GlossaryLink> process for integration, Cashflowfrog
         ensures that data transfer is secure and that user permissions are respected.</p>
       <p className="text-base text-white shadow-text pt-3">
         Cashflowfrog&#39;s architecture supports multi-entity and multi-currency operations, making it suitable for

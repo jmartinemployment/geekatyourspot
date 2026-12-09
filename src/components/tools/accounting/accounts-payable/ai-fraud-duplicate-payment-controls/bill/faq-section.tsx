@@ -1,3 +1,4 @@
+import { GlossaryLink } from "@/components/glossary/glossary-link";
 export default function FaqSection() {
   return (
     <section className="min-h-screen bg-[#025E73] text-white py-5">
@@ -79,8 +80,8 @@ export default function FaqSection() {
               What should I do if I notice suspicious activity on my BILL account?
             </h3>
             <p className="text-base text-white shadow-text pt-3">
-              If you notice suspicious activity on your BILL account, it is important to contact customer
-              support as soon as possible. BILL advises reporting any unauthorized transfers or errors within 60
+              If you notice suspicious activity on your BILL account, it is important to contact <GlossaryLink slug="customer-support" className="text-[#0B162A] hover:underline">customer
+              support</GlossaryLink> as soon as possible. BILL advises reporting any unauthorized transfers or errors within 60
               days of the transaction posting to your account. They will investigate and resolve any suspected
               errors to ensure your account remains secure.&nbsp;
               <a id="tools-accounting-fraud-controls-bill-faq-eft-disclosure"

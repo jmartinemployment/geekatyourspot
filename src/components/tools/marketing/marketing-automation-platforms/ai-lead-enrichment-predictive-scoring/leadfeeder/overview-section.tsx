@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { GlossaryLink } from "@/components/glossary/glossary-link";
 
 export default function OverviewSection() {
   const body = (idSuffix = "") => (
@@ -14,7 +15,7 @@ export default function OverviewSection() {
       <p className="text-base text-white shadow-text pt-3">
         This is the real cost of relying on cold outreach and generic lead lists. Most small businesses spend
         nearly all their marketing time chasing contacts who have zero intent to buy, while the handful of
-        real prospects, the ones who are actively comparing, evaluating, and ready to talk, are invisible to
+        real <GlossaryLink slug="prospects">prospects</GlossaryLink>, the ones who are actively comparing, evaluating, and ready to talk, are invisible to
         the sales team. In practice, about 98% of high-intent website visitors remain anonymous. That means
         almost every warm lead disappears before anyone can follow up, and the team is left with a pipeline
         full of dead ends. The wasted effort is visible in missed revenue, rising ad spend, and the

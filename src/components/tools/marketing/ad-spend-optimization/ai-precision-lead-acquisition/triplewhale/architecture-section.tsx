@@ -24,7 +24,7 @@ export default function ArchitectureSection() {
       <p className="text-base text-white shadow-text pt-3">
         The platform also incorporates post-purchase survey data, which can be gathered through its own survey tool or
         third-party providers like Fairing or Kno. This zero-party data is used to adjust attribution weights and fill
-        in gaps that click or view data cannot cover, such as word-of-mouth or offline influences. The result is a more
+        in gaps that click or view data cannot cover, such as <GlossaryLink slug="word-of-mouth" className="text-[#0B162A] hover:underline">word-of-mouth</GlossaryLink> or offline influences. The result is a more
         complete picture of what really drives conversions, not just what gets tracked online.</p>
       <p className="text-base text-white shadow-text pt-3">
         Creative analysis is handled by the Moby AI layer, which plugs directly into the attribution workflow. Moby

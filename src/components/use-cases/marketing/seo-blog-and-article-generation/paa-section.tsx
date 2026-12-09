@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { GlossaryLink } from "@/components/glossary/glossary-link";
 
 export default function PAASection() {
   return (
@@ -30,7 +31,7 @@ export default function PAASection() {
               <div>
                 <h3 className="text-white pt-2 text-[5vw] sm:text-3xl lg:text-3xl leading-[0.95] font-black font-[var(--font-sora)] shadow-text" id="how-to-create-seo-optimized-marketing-content">How to Create SEO Optimized Marketing Content?</h3>
                 <p className="pt-3 text-base font-normal text-white shadow-text">
-                  To create SEO optimized marketing content, start by selecting relevant keywords that match your audience&apos;s search intent. Use these keywords naturally throughout the content. Structure your content with clear headings and subheadings. Make use of internal and external links to improve site authority and user experience. Finally, ensure the content is mobile-friendly and loads quickly to enhance user engagement.
+                  To create SEO optimized marketing content, start by selecting relevant keywords that match your audience&apos;s search intent. Use these keywords naturally throughout the content. Structure your content with clear headings and subheadings. Make use of internal and external links to improve site authority and user experience. Finally, ensure the content is mobile-friendly and loads quickly to enhance <GlossaryLink slug="user-engagement">user engagement</GlossaryLink>.
                 </p>
               </div>
               <hr className="border-t-1 border-[#C83803]" />

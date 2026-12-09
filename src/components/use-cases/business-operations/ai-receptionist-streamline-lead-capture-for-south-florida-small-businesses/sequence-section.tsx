@@ -1,3 +1,4 @@
+import { GlossaryLink } from "@/components/glossary/glossary-link";
 
 export default function SequenceSection() {
   const body = (
@@ -51,7 +52,7 @@ export default function SequenceSection() {
       <p className="text-base text-white shadow-text pt-3">
         The hand-offs are where a rollout either earns trust or loses it. If the system cannot pass a sensitive
         or urgent call to a real person, fast, with all the context intact, you will hear about it in your first
-        bad review. Smith.ai is built for these moments, with a network of live agents who step in seamlessly.
+        bad review. Smith.ai is built for these moments, with a network of <GlossaryLink slug="live-agent">live agents</GlossaryLink> who step in seamlessly.
         My AI Front Desk and LobbyStack route calls based on clear rules, but if you have not set up the handoff
         logic, the caller ends up in a loop or, worse, is dropped.</p>
       <p className="text-base text-white shadow-text pt-3">

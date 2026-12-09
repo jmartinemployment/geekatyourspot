@@ -1,3 +1,4 @@
+import { GlossaryLink } from "@/components/glossary/glossary-link";
 
 export default function EvaluatingSection() {
   const body = (
@@ -29,7 +30,7 @@ export default function EvaluatingSection() {
         even during peak sales periods. Its
         high-performance&nbsp;API&nbsp;ensures
         that tax calculations are accurate and delivered in real-time, which is vital for maintaining a seamless
-        customer experience.</p>
+        {" "}<GlossaryLink slug="customer-experience" className="text-[#0B162A] hover:underline">customer experience</GlossaryLink>.</p>
       <p className="text-base text-white shadow-text pt-3">
         Geek @ Your Spot LLC provides expert guidance in evaluating TaxJar, helping businesses understand how it can
         be tailored to their specific needs and ensuring a smooth implementation. Their local expertise is

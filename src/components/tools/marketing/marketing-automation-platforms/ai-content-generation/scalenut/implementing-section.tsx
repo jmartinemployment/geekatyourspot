@@ -23,8 +23,8 @@ export default function ImplementingSection() {
       <p className="text-base text-white shadow-text pt-3">
         Once the workspace and brand kit are in place, Scalenut’s guided workflow takes over. The process is
         broken into clear stages: context, title, outline, and draft. The platform uses pre-built connectors
-        for WordPress and other major platforms, so publishing is seamless. There’s no need to write custom
-        scripts or manage complicated&nbsp;<GlossaryLink slug="api">API</GlossaryLink>&nbsp;calls, most
+        for WordPress and other major platforms, so publishing is seamless. There’s no need to write <GlossaryLink slug="custom-script">custom
+        scripts</GlossaryLink> or manage complicated&nbsp;<GlossaryLink slug="api">API</GlossaryLink>&nbsp;calls, most
         integrations are available out of the box. This shortens go-live time and reduces technical risk.</p>
       <p className="text-base text-white shadow-text pt-3">
         The workflow itself is templated. Scalenut’s cruise mode automates the heavy lifting by benchmarking

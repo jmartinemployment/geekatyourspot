@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { GlossaryLink } from "@/components/glossary/glossary-link";
 
 export default function OverviewSection() {
   const body = (idSuffix = "") => (
@@ -13,7 +14,7 @@ export default function OverviewSection() {
         It is not just about one lost sale. For local service businesses, a missed call often means losing the
         lifetime value of a customer, plus the referrals they would have made. Even a handful of missed calls
         each month can add up to tens of thousands of dollars in lost business over a year. Meanwhile, relying
-        on traditional virtual receptionist services brings its own pain: unpredictable bills that spike with
+        on traditional <GlossaryLink slug="virtual-receptionist">virtual receptionist</GlossaryLink> services brings its own pain: unpredictable bills that spike with
         every minute spent on the line, expensive monthly minimums, and after-hours coverage that costs extra.
         Many of these systems are built for enterprise budgets and lock small teams into contracts sized for
         companies ten times their size. The result: businesses either pay for more than they need, or run thin

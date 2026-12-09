@@ -1,3 +1,4 @@
+import { GlossaryLink } from "@/components/glossary/glossary-link";
 export default function DataMappingSection() {
   const body = (
     <>
@@ -38,7 +39,7 @@ export default function DataMappingSection() {
       <ul className="list-disc list-outside pl-3 space-y-2 text-base font-normal text-white shadow-text pt-3">
         <li>Key data mapping decisions in a TaxValet deployment:</li>
         <li>Sales channel integration: Every platform where you make sales must be connected, not just your main storefront.</li>
-        <li>Product-level taxability: Each SKU is mapped to its correct tax status in every state, not just a default setting.</li>
+        <li>Product-level taxability: Each <GlossaryLink slug="stock-keeping-unit">SKU</GlossaryLink> is mapped to its correct tax status in every state, not just a default setting.</li>
         <li>Inventory location tracking: All fulfillment centers and inventory moves are monitored, so you do not miss physical nexus triggers.</li>
         <li>Returns and adjustments: Negative transactions are mapped to reflect refunds, preventing double-counting or missed credits.</li>
         <li>Permit and registration data: Every state account is tracked, so filings go to the right place with the right credentials.</li>

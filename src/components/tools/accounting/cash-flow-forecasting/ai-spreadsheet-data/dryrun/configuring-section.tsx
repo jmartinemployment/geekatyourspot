@@ -1,3 +1,4 @@
+import { GlossaryLink } from "@/components/glossary/glossary-link";
 
 export default function ConfiguringSection() {
   const body = (
@@ -27,7 +28,7 @@ export default function ConfiguringSection() {
         also enhances the reliability of financial data.</p>
       <p className="text-base text-white shadow-text pt-3">
         Dryrun&#39;s extension mechanism, while not involving
-        an&nbsp;API&nbsp;or SDK, allows for significant customization
+        an&nbsp;API&nbsp;or <GlossaryLink slug="software-development-kit" className="text-[#0B162A] hover:underline">SDK</GlossaryLink>, allows for significant customization
         through its configuration options. Geek @ Your Spot LLC utilizes these capabilities to tailor the tool to your
         specific needs, ensuring that it fits seamlessly into your existing systems. This includes setting up custom
         alerts, reports, and dashboards that provide insights into cash flow and liquidity, tailored to your

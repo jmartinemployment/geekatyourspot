@@ -17,7 +17,7 @@ export default function OverviewSection() {
         Every dollar you put into ads is at risk when you cannot keep up with the pace of change. Creative
         bottlenecks force you to reuse tired images or copy, so ads wear out before you can replace them. As a
         result, your cost per lead surges, and your budget now pays for <GlossaryLink slug="impressions">impressions</GlossaryLink> that
-        bring in fewer real prospects. Worse, if your customer data lives in old spreadsheets or siloed <GlossaryLink slug="crm">CRMs</GlossaryLink>,
+        bring in fewer real <GlossaryLink slug="prospects">prospects</GlossaryLink>. Worse, if your customer data lives in old spreadsheets or siloed <GlossaryLink slug="crm">CRMs</GlossaryLink>,
         you end up wasting money on people who have already ignored your offer, while missing real buyers who need a
         different message. The scaling trap is real: try to increase spend, and the algorithms often break, sending
         costs up and margins down.</p>

@@ -13,7 +13,7 @@ export default function ImplementingSection() {
       <p className="text-base text-white shadow-text pt-3">
         The first step is connecting Dapta to the channels where your customers already reach you, website
         chat, SMS, WhatsApp, phone, and email. For a plumbing service in Miami-Dade or a law office in
-        Broward, this means linking the business phone number, WhatsApp Business account, and website chat
+        Broward, this means linking the business phone number, <GlossaryLink slug="whatsapp-business-account">WhatsApp Business account</GlossaryLink>, and website chat
         widget to Dapta’s agent. The platform’s guided setup walks you through each connection, so there is no
         need to write code or wait for IT. WhatsApp and web chat setup, for example, use embedded sign-up
         flows and guided forms, not&nbsp;<GlossaryLink slug="api">API</GlossaryLink>&nbsp;keys or developer

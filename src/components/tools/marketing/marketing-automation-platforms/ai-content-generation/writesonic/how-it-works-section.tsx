@@ -1,3 +1,4 @@
+import { GlossaryLink } from "@/components/glossary/glossary-link";
 export default function HowItWorksSection() {
   const body = (
     <>
@@ -35,7 +36,7 @@ export default function HowItWorksSection() {
         whitepaper, or a product page.</p>
       <p className="text-base text-white shadow-text pt-3">
         Review is not left to a single pass. Writesonic runs multiple expert-role reviews for each draft. One
-        pass checks for technical accuracy, another for tone and SEO structure. A second expert or AI agent
+        pass checks for technical accuracy, another for tone and SEO structure. A second expert or <GlossaryLink slug="ai-agent" className="text-[#0B162A] hover:underline">AI agent</GlossaryLink>{" "}
         reviews the draft to catch what the first missed. Quality gates are set for factual accuracy, brand
         safety, and fluency. If a draft falls short, the system revises and re-checks it before you see it.
         This means less time spent fixing errors and more time spent publishing.</p>

@@ -28,7 +28,7 @@ export default function ArchitectureSection() {
         online.</p>
       <p className="text-base text-white shadow-text pt-3">
         Beyond&nbsp;CRM, Apollo integrates with platforms like Slack
-        (for team notifications), ChatGPT and Claude (for AI-powered research and automation), and Prospeo
+        (for team notifications), <GlossaryLink slug="chatgpt" className="text-[#0B162A] hover:underline">ChatGPT</GlossaryLink> and <GlossaryLink slug="claude-ai" className="text-[#0B162A] hover:underline">Claude</GlossaryLink> (for AI-powered research and automation), and Prospeo
         (for deeper email and phone verification). Each integration is designed to keep your workflow smooth,
         no jumping between tools, no manual exports or imports. For example, Apollo’s connection with ChatGPT
         or Claude can let you research companies or contacts in natural language, enrich records, or even

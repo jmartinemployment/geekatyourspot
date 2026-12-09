@@ -34,7 +34,7 @@ export default function TransformsSection() {
         Lead management is built in. LocaliQ captures every inbound inquiry, whether it starts as a web form, a text,
         or a call, and tracks it in one place. No more spreadsheets or missed follow-ups. The platform&rsquo;s
         AI-powered lead management tools qualify, summarize, and prioritize leads so your team can focus on the
-        hottest opportunities first. Automated email messaging and SMS responses keep prospects engaged, even after
+        hottest opportunities first. Automated email messaging and SMS responses keep <GlossaryLink slug="prospects" className="text-[#0B162A] hover:underline">prospects</GlossaryLink> engaged, even after
         hours, so you never lose a lead because you could not respond fast enough.</p>
       <p className="text-base text-white shadow-text pt-3">
         For businesses that rely on local customers, LocaliQ&rsquo;s geofencing and smart-radius targeting lock down

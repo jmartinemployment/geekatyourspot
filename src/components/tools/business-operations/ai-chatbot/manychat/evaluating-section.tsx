@@ -1,3 +1,4 @@
+import { GlossaryLink } from "@/components/glossary/glossary-link";
 
 export default function EvaluatingSection() {
   const body = (
@@ -19,7 +20,7 @@ export default function EvaluatingSection() {
       <p className="text-base text-white shadow-text pt-3">
         The platform’s pricing is structured to scale with your business. Manychat offers a free trial, so you
         can test its core features before committing. Paid plans start with a Pro tier that includes unlimited
-        custom automations, multi-channel support, and basic inbox management. Essential and higher tiers add
+        custom automations, <GlossaryLink slug="multi-channel-support" className="text-[#0B162A] hover:underline">multi-channel support</GlossaryLink>, and basic inbox management. Essential and higher tiers add
         features like AI-powered conversations, advanced broadcasts, and more granular inbox rules. The
         pricing is monthly, with discounts for annual billing. Each plan includes a set number of channels and
         user seats, making it easy to predict costs as your team grows.</p>

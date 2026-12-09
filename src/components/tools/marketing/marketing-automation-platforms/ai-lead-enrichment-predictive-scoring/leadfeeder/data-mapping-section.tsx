@@ -1,3 +1,4 @@
+import { GlossaryLink } from "@/components/glossary/glossary-link";
 
 export default function DataMappingSection() {
   const body = (
@@ -37,7 +38,7 @@ export default function DataMappingSection() {
       <p className="text-base text-white shadow-text pt-3">
         Data enrichment is built into Leadfeeder, but you control what is appended and what is not. The tool
         can pull in firmographic details, industry, company size, location, and even technology stack. You
-        decide which of these attributes are necessary for your sales process. For some teams, just knowing
+        decide which of these <GlossaryLink slug="attributes">attributes</GlossaryLink> are necessary for your sales process. For some teams, just knowing
         the company and location is enough; others may want to see the tech stack or recent news to inform
         outreach. Upfront mapping prevents information overload and keeps the workflow lean.</p>
       <p className="text-base text-white shadow-text pt-3">

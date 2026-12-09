@@ -15,7 +15,7 @@ export default function OverviewSection() {
         billable work, growing the business, or taking a well-earned break.</p>
       <p className="text-base text-white shadow-text pt-3">
         You already know that most callers will not leave a message. Instead, they move on, often to a company
-        that answers the phone or replies to a web chat first. The cost is not just in missed revenue, but in
+        that answers the phone or replies to a <GlossaryLink slug="web-chat">web chat</GlossaryLink> first. The cost is not just in missed revenue, but in
         the constant distraction and context switching. Your focus is fractured by routine questions,
         rescheduling requests, and basic directions, breaking your day into fragments and making it impossible
         to concentrate on the work that matters. The more you try to keep up, the more you risk dropping
@@ -30,7 +30,7 @@ export default function OverviewSection() {
         lose another prospect to a missed ring or an after-hours inquiry. For small teams in Miami-Dade,
         Broward, and West Palm Beach counties, it means you stay responsive and professional without adding
         headcount or burning out. Smart chatbots keep your marketing campaigns running around the
-        clock,&nbsp;<GlossaryLink slug="lead-scoring">lead scoring</GlossaryLink>&nbsp;surfaces the prospects
+        clock,&nbsp;<GlossaryLink slug="lead-scoring">lead scoring</GlossaryLink>&nbsp;surfaces the <GlossaryLink slug="prospects">prospects</GlossaryLink>{" "}
         most likely to buy, and voice assistants handle routine questions so your team can focus on real work.
         The bottom line: more sales, fewer errors, and a business that feels twice as big without doubling your
         costs.</p>

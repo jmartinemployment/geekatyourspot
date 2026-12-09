@@ -7,7 +7,7 @@ export default function ConfiguringSection() {
         Configuring Moosend for personalized email campaigns means setting up rules, automation logic, and audience
         segments that match your business’s real workflows. Moosend is built for configuration, not custom coding:
         you work through its visual workflow builder, automation templates, and segmentation tools, not by writing
-        scripts or running an SDK. Everything that drives automation, triggers, conditions, actions, and content
+        scripts or running an <GlossaryLink slug="software-development-kit" className="text-[#0B162A] hover:underline">SDK</GlossaryLink>. Everything that drives automation, triggers, conditions, actions, and content
         personalization, gets set in the platform’s own interface, so a small team can control complex journeys
         without a developer.</p>
       <p className="text-base text-white shadow-text pt-3">
@@ -30,7 +30,7 @@ export default function ConfiguringSection() {
         example, you can set up a sequence that sends a welcome message, waits three days, checks if the contact has
         opened it, and if not, sends a different follow-up. You can create multi-step journeys that change based on
         how each recipient interacts with your emails, all without manual intervention. Moosend’s automation
-        recipes, pre-built workflows for common needs like cart abandonment, onboarding, or upselling, are a
+        recipes, pre-built workflows for common needs like cart abandonment, onboarding, or <GlossaryLink slug="upselling" className="text-[#0B162A] hover:underline">upselling</GlossaryLink>, are a
         starting point, and you can tweak them to fit your business. The AI Writer built into Moosend drafts subject
         lines and body copy variations, so you spend less time staring at a blank screen and more time refining what
         works.</p>

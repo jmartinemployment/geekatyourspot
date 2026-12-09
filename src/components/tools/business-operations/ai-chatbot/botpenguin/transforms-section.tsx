@@ -1,3 +1,4 @@
+import { GlossaryLink } from "@/components/glossary/glossary-link";
 
 export default function TransformsSection() {
   const body = (
@@ -27,7 +28,7 @@ export default function TransformsSection() {
         <li>WhatsApp, Instagram, Facebook Messenger, SMS, and website chat all managed in one inbox, no more switching tabs or missing messages.</li>
         <li>Automated replies and qualification flows start the second a lead reaches out, so no one waits for a response.</li>
         <li>Lead details and conversation context are pushed straight into the&nbsp;CRM, so the sales team always works from the latest information.</li>
-        <li>Live agent handoff is built in, when a customer needs a real person, the conversation transfers smoothly, with no lost context.</li>
+        <li><GlossaryLink slug="live-agent" className="text-[#0B162A] hover:underline">Live agent</GlossaryLink> handoff is built in, when a customer needs a real person, the conversation transfers smoothly, with no lost context.</li>
         <li>After-hours and weekend inquiries are handled automatically; prospects never see a blank screen or get left waiting.</li>
         <li>Customizable workflows mean the chatbot can be tailored to the business’s own sales process, qualifying leads before a person ever gets involved.</li>
       </ul>
@@ -46,10 +47,10 @@ export default function TransformsSection() {
         captured, fewer missed opportunities, and a pipeline that is always full.</p>
       <p className="text-base text-white shadow-text pt-3">
         For small businesses in South Florida, the difference is not just in the technology. It’s in the hours
-        returned to the team, the reduction in missed leads, and the confidence that every customer touchpoint
+        returned to the team, the reduction in missed leads, and the confidence that every <GlossaryLink slug="customer-touchpoint" className="text-[#0B162A] hover:underline">customer touchpoint</GlossaryLink>{" "}
         is covered. Staff can focus on serving customers and closing deals instead of chasing down lost chats
-        or updating spreadsheets. The business sees real gains in productivity, revenue, and customer
-        satisfaction, all without adding headcount or extra tools.</p>
+        or updating spreadsheets. The business sees real gains in productivity, revenue, and <GlossaryLink slug="customer-satisfaction" className="text-[#0B162A] hover:underline">customer
+        satisfaction</GlossaryLink>, all without adding headcount or extra tools.</p>
       <blockquote cite="https://botpenguin.com/alternatives/tawk-to" className="mt-3 border-l-4 border-white/60 pl-4 italic text-base text-white shadow-text">
         But when your business needs AI as part of the setup, WhatsApp alongside your website widget, and
         automation that runs without a human on the other end, BotPenguin closes those gaps.</blockquote>

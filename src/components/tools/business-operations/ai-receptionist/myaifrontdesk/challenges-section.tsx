@@ -1,3 +1,4 @@
+import { GlossaryLink } from "@/components/glossary/glossary-link";
 
 export default function ChallengesSection() {
   const body = (
@@ -13,8 +14,8 @@ export default function ChallengesSection() {
       <p className="text-base text-white shadow-text pt-3">
         The pain is sharpest for small teams who cannot afford a dedicated receptionist or a live answering
         service. Hiring a full-time front desk is out of reach for most local operators, and the per-minute cost
-        of traditional answering services quickly eats into margins. Even at the low end, a single day of live
-        agent coverage can cost more than a month of My AI Front Desk. But the real cost is in the work you do
+        of traditional answering services quickly eats into margins. Even at the low end, a single day of <GlossaryLink slug="live-agent">live
+        agent</GlossaryLink> coverage can cost more than a month of My AI Front Desk. But the real cost is in the work you do
         not get to. Every time the phone rings, someone on your team has to stop what they are doing, whether
         that is a technician in the field, a clinician with a patient, or a business owner catching up on
         bookkeeping, to answer a basic question or book an appointment. The result is fractured attention,

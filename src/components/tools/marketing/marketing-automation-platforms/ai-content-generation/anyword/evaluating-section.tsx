@@ -53,7 +53,7 @@ export default function EvaluatingSection() {
         Finally, look at support and implementation. Anyword is self-serve for basic use, but the real value
         comes from a setup that matches your business’s actual processes and goals. Geek @ Your Spot LLC handles
         the heavy lifting, mapping data, training the AI, and configuring automation rules, so your team can
-        focus on results instead of troubleshooting. If you are weighing DIY against professional
+        focus on results instead of <GlossaryLink slug="troubleshooting" className="text-[#0B162A] hover:underline">troubleshooting</GlossaryLink>. If you are weighing DIY against professional
         implementation, factor in the risk of wasted time or missed opportunities from a poorly configured
         rollout. For most small businesses, the added up-front investment in expert setup pays off in faster
         results and fewer headaches.</p>

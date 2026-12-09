@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { GlossaryLink } from "@/components/glossary/glossary-link";
 export default function RightFitSection() {
   const body = (idSuffix = "") => (
     <>
@@ -18,7 +19,7 @@ export default function RightFitSection() {
         you are never stuck waiting for a freelancer or blocked by a creative dry spell.</p>
       <p className="text-base text-white shadow-text pt-3">
         Copy.ai is also a good fit for teams that need to maintain a strict brand voice across many hands. If
-        you have multiple people contributing to content, whether it’s marketing, sales, or customer support,
+        you have multiple people contributing to content, whether it’s marketing, sales, or <GlossaryLink slug="customer-support">customer support</GlossaryLink>,
         Copy.ai’s Infobase and Brand Voice features keep every asset on-message. This matters most for
         businesses that have grown beyond a single owner writing everything, but are not big enough to justify
         a full-time content manager. The system enforces your standards automatically, so you do not have to

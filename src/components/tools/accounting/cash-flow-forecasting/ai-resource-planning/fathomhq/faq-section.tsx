@@ -1,3 +1,4 @@
+import { GlossaryLink } from "@/components/glossary/glossary-link";
 export default function FaqSection() {
   return (
     <section className="min-h-screen bg-[#024059] text-white py-5">
@@ -129,7 +130,7 @@ export default function FaqSection() {
               Is our sensitive financial data safe when connecting a system like Fathom to our ledger?
             </h3>
             <p className="text-base text-white shadow-text pt-3">
-              Fathom uses bank-grade encryption and secure OAuth connections to access your data, so your
+              Fathom uses bank-grade encryption and secure <GlossaryLink slug="oauth">OAuth</GlossaryLink> connections to access your data, so your
               accounting credentials are never stored or exposed. Role-based permissions make sure only
               authorized users see specific dashboards or entities.</p>
           </div>

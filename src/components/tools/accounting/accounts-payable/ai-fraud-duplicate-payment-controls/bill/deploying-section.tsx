@@ -36,7 +36,7 @@ export default function DeployingSection() {
         once.</p>
       <p className="text-base text-white shadow-text pt-3">
         While Bill does not currently offer an&nbsp;
-        <GlossaryLink slug="api" className="text-[#0B162A] hover:underline">API</GlossaryLink>&nbsp;or SDK for
+        <GlossaryLink slug="api" className="text-[#0B162A] hover:underline">API</GlossaryLink>&nbsp;or <GlossaryLink slug="software-development-kit" className="text-[#0B162A] hover:underline">SDK</GlossaryLink> for
         further customization, its comprehensive feature set and configurable workflows provide ample
         flexibility for most small business needs. The platform&#39;s design emphasizes ease of use and minimal
         setup time, allowing your business to quickly transition to a more efficient&nbsp;

@@ -1,3 +1,4 @@
+import { GlossaryLink } from "@/components/glossary/glossary-link";
 export default function FaqSection() {
   return (
     <section className="min-h-screen bg-[#024059] text-white py-5">
@@ -15,7 +16,7 @@ export default function FaqSection() {
             </h3>
             <p className="text-base text-white shadow-text pt-3">
               Apollo is platform-agnostic and does not require any coding skills. A small business owner just
-              maps their web form fields using HTML identifiers in Apollo, then copies a short JavaScript
+              maps their <GlossaryLink slug="webforms">web form</GlossaryLink> fields using HTML identifiers in Apollo, then copies a short JavaScript
               snippet into their website header. Apollo automatically starts an enrichment workflow when a
               lead submits the form, adding over 65 data points like job title, company size, local data,
               revenue, and technology stack by matching against its database.</p>

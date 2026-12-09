@@ -30,7 +30,7 @@ export default function ArchitectureSection() {
         for businesses with recurring offers or seasonal campaigns.</p>
       <p className="text-base text-white shadow-text pt-3">
         Plai also provides deep support for branded experiences. The platform can be fully white-labeled, logos,
-        domains, client portals, and even the user interface can be customized. For agencies or franchises, this means
+        domains, client portals, and even the <GlossaryLink slug="user-interface" className="text-[#0B162A] hover:underline">user interface</GlossaryLink> can be customized. For agencies or franchises, this means
         every client or location can log in to a dashboard that looks and feels like their own, while Plai handles the
         backend infrastructure, security, and updates behind the scenes.</p>
       <p className="text-base text-white shadow-text pt-3">

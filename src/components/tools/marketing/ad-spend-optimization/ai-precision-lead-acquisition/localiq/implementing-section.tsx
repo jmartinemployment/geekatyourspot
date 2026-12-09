@@ -1,3 +1,4 @@
+import { GlossaryLink } from "@/components/glossary/glossary-link";
 export default function ImplementingSection() {
   const body = () => (
     <>
@@ -12,7 +13,7 @@ export default function ImplementingSection() {
         HubSpot, Liine, ServiceTitan, or Yardi, directly into LocaliQ. LocaliQ&rsquo;s open API and built-in
         integrations allow Geek @ Your Spot to pull in your historical campaign data, set up call and lead tracking,
         and unify reporting across platforms. This avoids the common pain point of fragmented data, where you have to
-        guess which ad platform is driving real leads. With LocaliQ, you see every call, form fill, and web chat in
+        guess which ad platform is driving real leads. With LocaliQ, you see every call, form fill, and <GlossaryLink slug="web-chat">web chat</GlossaryLink> in
         one place, tied to the originating campaign.</p>
       <p className="text-base text-white shadow-text pt-3">
         Templated setup is what shortens the timeline for most small businesses. LocaliQ provides campaign blueprints

@@ -5,7 +5,7 @@ export default function OverviewSection() {
   const body = (idSuffix = "") => (
     <>
       <p className="text-base text-white shadow-text pt-3">
-        A local plumbing service in Miami-Dade answers calls all day, but most web chat requests land in a
+        A local plumbing service in Miami-Dade answers calls all day, but most <GlossaryLink slug="web-chat">web chat</GlossaryLink> requests land in a
         forgotten inbox. A Broward law firm juggles WhatsApp messages and Facebook DMs, but never knows if the
         same person is reaching out twice or if a hot lead slips through when a staff member is busy with
         paperwork. In West Palm Beach, a home services team fields texts, phone calls, and Instagram messages,

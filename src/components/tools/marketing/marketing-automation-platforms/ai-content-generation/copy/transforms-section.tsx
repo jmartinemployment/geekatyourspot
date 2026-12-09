@@ -23,7 +23,7 @@ export default function TransformsSection() {
         emails, blogs, and social posts all sound like the same business, building trust with local clients
         and making the business look bigger and more professional than its headcount would suggest.</p>
       <p className="text-base text-white shadow-text pt-3">
-        The platform’s ability to connect with top-tier models (OpenAI, Anthropic, Gemini) means the business
+        The platform’s ability to connect with top-tier models (OpenAI, Anthropic, <GlossaryLink slug="gemini" className="text-[#0B162A] hover:underline">Gemini</GlossaryLink>) means the business
         isn’t stuck with one approach or limited by the quirks of a single AI. Copy.ai brings these models
         together in a single workspace, so the team can generate content that fits the technical details of
         their business and the expectations of their local market. This is especially important for businesses

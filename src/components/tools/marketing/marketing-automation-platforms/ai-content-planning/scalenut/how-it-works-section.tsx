@@ -1,10 +1,11 @@
+import { GlossaryLink } from "@/components/glossary/glossary-link";
 export default function HowItWorksSection() {
   const body = (
     <>
       <p className="text-base text-white shadow-text pt-3">
         Scalenut is not just another dashboard that shows you what to fix. It is a platform that moves
         strategy, content, and technical changes from idea to execution in parallel, so a small team can act
-        with the speed and coverage of a much larger one. The system is built around specialized AI agents,
+        with the speed and coverage of a much larger one. The system is built around specialized <GlossaryLink slug="ai-agent" className="text-[#0B162A] hover:underline">AI agents</GlossaryLink>,
         each handling a discrete piece of the workflow, strategy, content writing, visibility tracking,
         community engagement, link building, and publishing. This is not a queue where one step waits for the
         last. In Scalenut, these agents run at the same time, each working to the same brief. The result: what
@@ -12,7 +13,7 @@ export default function HowItWorksSection() {
       <p className="text-base text-white shadow-text pt-3">
         The process starts with a strategist building a growth blueprint by auditing your current visibility.
         That means looking at where your brand appears across Google and every major AI-powered engine,
-        ChatGPT, Perplexity, Gemini, Claude, and Grok. The strategist identifies which topics, prompts, and
+        ChatGPT, Perplexity, Gemini, <GlossaryLink slug="claude-ai" className="text-[#0B162A] hover:underline">Claude</GlossaryLink>, and Grok. The strategist identifies which topics, prompts, and
         keywords matter most for your audience and where your competitors are already being cited. This is not
         a manual spreadsheet exercise. Scalenut’s GEO Core and Watchtower modules automate the scan, surfacing
         gaps in both traditional SEO and AI answer engine visibility.</p>

@@ -27,7 +27,7 @@ export default function ConfiguringSection() {
         workflow that reduces manual intervention and minimizes errors.</p>
       <p className="text-base text-white shadow-text pt-3">
         Floatapp does not currently offer an extension mechanism like
-        an&nbsp;<GlossaryLink slug="api" className="text-[#0B162A] hover:underline">API</GlossaryLink>&nbsp;or SDK for custom development. However, its
+        an&nbsp;<GlossaryLink slug="api" className="text-[#0B162A] hover:underline">API</GlossaryLink>&nbsp;or <GlossaryLink slug="software-development-kit" className="text-[#0B162A] hover:underline">SDK</GlossaryLink> for custom development. However, its
         configurable nature allows for significant customization within the platform&#39;s existing framework. Geek @ Your Spot LLC leverages this flexibility to tailor Floatapp&#39;s features to your specific needs, ensuring
         that the tool works seamlessly with your current systems and processes.</p>
     </>

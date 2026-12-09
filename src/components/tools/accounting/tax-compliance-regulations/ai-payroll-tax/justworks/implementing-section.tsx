@@ -1,3 +1,4 @@
+import { GlossaryLink } from "@/components/glossary/glossary-link";
 export default function ImplementingSection() {
   const body = (
     <>
@@ -43,7 +44,7 @@ export default function ImplementingSection() {
         so you can fix it before you run your first live payroll.</p>
       <p className="text-base text-white shadow-text pt-3">
         What actually speeds up go-live with Justworks is the combination of templated onboarding, bulk data
-        upload, and proactive compliance checks. There is no need to build custom scripts or manual checklists.
+        upload, and proactive compliance checks. There is no need to build <GlossaryLink slug="custom-script">custom scripts</GlossaryLink> or manual checklists.
         The platform’s integrations with accounting and time tracking systems mean you can keep your existing
         workflows for expense management and hours tracking, pulling that data straight into payroll without
         duplicate entry. For teams that have struggled with manual spreadsheets and last-minute tax filings,

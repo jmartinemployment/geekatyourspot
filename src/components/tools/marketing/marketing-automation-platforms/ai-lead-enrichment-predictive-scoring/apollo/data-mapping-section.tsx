@@ -23,7 +23,7 @@ export default function DataMappingSection() {
         a clear Ideal Customer Profile (ICP). This profile is not just a list of industries or company sizes;
         it includes firmographic filters like location, revenue, headcount, and even technology stack. Apollo
         lets you apply more than 65 filters across its 240 million contacts, so you can get as granular as you
-        need. Upfront, you decide which attributes matter most, maybe it is companies in South Florida with
+        need. Upfront, you decide which <GlossaryLink slug="attributes">attributes</GlossaryLink> matter most, maybe it is companies in South Florida with
         over 20 employees, or decision-makers in a specific vertical. The more precise your ICP mapping, the
         more accurate Apollo’s scoring and prioritization become.</p>
       <p className="text-base text-white shadow-text pt-3">

@@ -28,7 +28,7 @@ export default function ChallengesSection() {
         adjustments made on a hunch, like doubling down on a campaign because its dashboard looked good that morning,
         often push the account into instability, tripping the platform&rsquo;s learning phase and wiping out weeks of
         progress. <Link id={`use-cases-marketing-ai-precision-lead-acquisition-challenges-bir${idSuffix}`} href="/tools/marketing/ad-spend-optimization/ai-precision-lead-acquisition/bir" className="text-[#C83803] hover:underline">Bir</Link>&rsquo;s
-        automation scripts were built to step in here, running checks every fifteen minutes, scaling up top performers
+        {" "}<GlossaryLink slug="automation-scripts">automation scripts</GlossaryLink> were built to step in here, running checks every fifteen minutes, scaling up top performers
         only when conditions are met, and pausing drainers instantly. But in most accounts, these guardrails do not
         exist.</p>
       <p className="text-base text-white shadow-text pt-3">

@@ -7,7 +7,7 @@ export default function ConfiguringSection() {
         My AI Front Desk is built for small businesses that need to control every inbound conversation without
         adding complexity or technical overhead. The platform’s configuration happens inside its own
         interface, no code, no scripting, and no developer time required. Every rule and automation is set up
-        using the options and workflows My AI Front Desk itself provides. There is no SDK or external
+        using the options and workflows My AI Front Desk itself provides. There is no <GlossaryLink slug="software-development-kit" className="text-[#0B162A] hover:underline">SDK</GlossaryLink> or external
         scripting layer; everything is managed through the product’s own admin tools. This is a deliberate
         choice: it means you get a system that is fast to launch, easy to adapt, and does not require you to
         hire or train technical staff just to keep up with changes.</p>
@@ -29,7 +29,7 @@ export default function ConfiguringSection() {
       <p className="text-base text-white shadow-text pt-3">
         Lead qualification is another area you configure up front. My AI Front Desk lets you define what data
         to capture, intent, budget, timeline, contact details, before a visitor leaves the page or ends a
-        call. The system asks follow-up questions in real time, not just canned responses. You decide which
+        call. The system asks follow-up questions in real time, not just <GlossaryLink slug="canned-messages" className="text-[#0B162A] hover:underline">canned responses</GlossaryLink>. You decide which
         answers trigger further automation, like booking an appointment, sending a follow-up SMS, or syncing
         the lead to your&nbsp;CRM. The AI can book appointments live,
         check calendar availability, and log the outcome automatically. If a conversation needs to be routed

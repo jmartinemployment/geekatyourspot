@@ -23,7 +23,7 @@ export default function RightFitSection() {
         integration, advanced SMS or multi-channel automation, or highly customized workflows that span multiple
         business units, MailerLite’s focus on simplicity may feel limiting. Larger organizations or those with
         complex sales cycles might find its automation builder less flexible than the top-end enterprise suites. And
-        if your team already relies on a platform that combines email, CRM, SMS, and web chat in one, MailerLite’s
+        if your team already relies on a platform that combines email, CRM, SMS, and <GlossaryLink slug="web-chat">web chat</GlossaryLink> in one, MailerLite’s
         email-first approach may not replace that stack.</p>
       <p className="text-base text-white shadow-text pt-3">
         For businesses that want to move forward with MailerLite, the next step is a focused implementation. This

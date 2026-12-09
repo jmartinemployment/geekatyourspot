@@ -1,3 +1,4 @@
+import { GlossaryLink } from "@/components/glossary/glossary-link";
 export default function StatusQuoSection() {
   const body = (
     <>
@@ -23,7 +24,7 @@ export default function StatusQuoSection() {
         Delays are built into the status quo. When a call comes in after hours or when the front desk is busy,
         the prospect waits for a callback, if they wait at all. In the time it takes to return the call, the
         lead may have already booked with someone else. This lag between inquiry and response is deadly in a
-        market where speed-to-lead decides who gets the business. For businesses that rely on appointments,
+        market where <GlossaryLink slug="speed-to-lead" className="text-[#0B162A] hover:underline">speed-to-lead</GlossaryLink> decides who gets the business. For businesses that rely on appointments,
         dental practices, HVAC, legal services, a slow response means empty slots and wasted marketing spend.</p>
       <p className="text-base text-white shadow-text pt-3">
         The risk does not stop with lost sales. When communication systems are disconnected, important details

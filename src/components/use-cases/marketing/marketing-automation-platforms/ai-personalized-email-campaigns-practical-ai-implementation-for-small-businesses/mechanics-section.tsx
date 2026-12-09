@@ -26,7 +26,7 @@ export default function MechanicsSection() {
         duplicates, and mapping what lives in each system. For most small businesses, this means getting lead
         capture forms, website signups, and any CRM (however basic) aligned so each new contact lands in one place,
         with the right tags or fields to enable segmentation later. The groundwork here saves weeks of
-        troubleshooting later.</p>
+        {" "}<GlossaryLink slug="troubleshooting" className="text-[#0B162A] hover:underline">troubleshooting</GlossaryLink> later.</p>
       <p className="text-base text-white shadow-text pt-3">
         The third phase is technology selection and architecture. This is where the right platform earns its keep.
         Mailchimp is often chosen by small businesses for its approachable interface and free tier, but it stands

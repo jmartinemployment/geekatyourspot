@@ -40,7 +40,7 @@ export default function HowItWorksSection() {
         system&rsquo;s actions, reviewing flagged issues, and planning new campaigns or creative tests.</p>
       <p className="text-base text-white shadow-text pt-3">
         Wask&rsquo;s automation covers both tactical and strategic optimization. On the tactical side, it handles bid
-        adjustments, negative keyword detection, creative fatigue alerts, and budget pacing, tasks that would otherwise
+        adjustments, negative keyword detection, creative fatigue alerts, and <GlossaryLink slug="budget-pacing" className="text-[#0B162A] hover:underline">budget pacing</GlossaryLink>, tasks that would otherwise
         require hours of manual effort each week. On the strategic side, it helps you set and enforce performance
         thresholds, ensures your campaigns are aligned with business objectives, and provides the data needed to make
         informed decisions about scaling spend or reallocating budget. The result is a consistent, owner-facing process

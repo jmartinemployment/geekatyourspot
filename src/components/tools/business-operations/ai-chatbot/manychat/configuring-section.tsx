@@ -65,13 +65,13 @@ export default function ConfiguringSection() {
         yourself. For teams used to copying leads from DMs into spreadsheets, this setup is a major time-saver
         and removes a key source of dropped opportunities.</p>
       <p className="text-base text-white shadow-text pt-3">
-        If your business relies on regular campaigns or seasonal offers, Manychat’s broadcast and segmentation
+        If your business relies on regular campaigns or seasonal offers, Manychat’s <GlossaryLink slug="broadcast" className="text-[#0B162A] hover:underline">broadcast</GlossaryLink> and segmentation
         logic can be configured to send targeted messages to just the right audience. Geek @ Your Spot LLC works
         with you to define these segments, past buyers, hot leads, people who asked about a specific service,
         and schedules or triggers broadcasts in line with your calendar. This keeps your outreach relevant and
         avoids spamming your full list with every update.</p>
       <p className="text-base text-white shadow-text pt-3">
-        In summary, what gets configured in Manychat is not just a set of canned responses or a basic
+        In summary, what gets configured in Manychat is not just a set of <GlossaryLink slug="canned-messages" className="text-[#0B162A] hover:underline">canned responses</GlossaryLink> or a basic
         autoresponder. It is a connected logic tree that turns every inbound message, comment, or DM into a
         structured, trackable step in your sales pipeline. Geek @ Your Spot LLC handles the mapping, rules,
         tagging, segmentation, and integrations, so the system fits your real process and scales as you grow.

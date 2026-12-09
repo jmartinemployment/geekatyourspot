@@ -1,3 +1,4 @@
+import { GlossaryLink } from "@/components/glossary/glossary-link";
 
 export default function ConfiguringSection() {
   const body = (
@@ -18,7 +19,7 @@ export default function ConfiguringSection() {
         automation.</p>
       <p className="text-base text-white shadow-text pt-3">
         Every business’s workflow is different. Smith.ai lets you set up custom call flows, these are the
-        step-by-step scripts and decision trees that guide both the AI and human agents. For example, a plumbing
+        step-by-step scripts and <GlossaryLink slug="chatbot-decision-tree" className="text-[#0B162A] hover:underline">decision trees</GlossaryLink> that guide both the AI and human agents. For example, a plumbing
         company can define specific keywords that trigger emergency routing, like &quot;flooding&quot; or
         &quot;no heat.&quot; Service qualification rules can be tailored to your intake criteria: budget
         minimums, service area checks, or project types. In legal, you can set up jurisdiction checks, conflict
@@ -39,7 +40,7 @@ export default function ConfiguringSection() {
         required. For WordPress sites, Smith.ai can use Ninja Forms for lead intake, feeding qualified leads
         straight into your workflow.</p>
       <p className="text-base text-white shadow-text pt-3">
-        Smith.ai does not offer a scripting or SDK environment for custom extensions. All customization is
+        Smith.ai does not offer a scripting or <GlossaryLink slug="software-development-kit" className="text-[#0B162A] hover:underline">SDK</GlossaryLink> environment for custom extensions. All customization is
         handled through its configuration interface and integration catalog. This makes it accessible for small
         businesses that do not have a developer on staff, but it also means that if you need a function outside
         what Smith.ai’s existing integrations and logic support, it is not a fit. Geek @ Your Spot LLC’s role is to

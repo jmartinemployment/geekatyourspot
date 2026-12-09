@@ -20,7 +20,7 @@ export default function DataIntegrationSection() {
       <p className="text-base text-white shadow-text pt-3">
         The calendar integration is not optional. For the system to book appointments during live calls or text
         threads, it must read and write to your chosen calendar. Voksha and Smith.ai both support direct
-        calendar connections, Google Calendar, Outlook, and, in some cases, industry-specific schedulers. When a
+        calendar connections, <GlossaryLink slug="google-calendar" className="text-[#0B162A] hover:underline">Google Calendar</GlossaryLink>, Outlook, and, in some cases, industry-specific schedulers. When a
         caller wants to book, the AI offers real-time availability, confirms the slot, and writes the meeting to
         your system. If your scheduling is still on paper or siloed in a front-desk computer, the receptionist
         cannot do its job, and you will end up with double bookings or missed confirmations.</p>

@@ -1,3 +1,4 @@
+import { GlossaryLink } from "@/components/glossary/glossary-link";
 
 export default function HowItWorksSection() {
   const body = (
@@ -66,8 +67,8 @@ export default function HowItWorksSection() {
         offline and re-upload changes as needed. This keeps the workflow flexible for teams that still rely on
         Excel for some tasks but want the automation and accuracy of a live forecasting tool.</p>
       <p className="text-base text-white shadow-text pt-3">
-        AI assistant access is built in. You can query and update your forecast directly from tools like Claude
-        or ChatGPT, thanks to integration through MCP. This means you can ask questions, add projections, or run
+        AI assistant access is built in. You can query and update your forecast directly from tools like <GlossaryLink slug="claude-ai" className="text-[#0B162A] hover:underline">Claude</GlossaryLink>{" "}
+        or <GlossaryLink slug="chatgpt" className="text-[#0B162A] hover:underline">ChatGPT</GlossaryLink>, thanks to integration through MCP. This means you can ask questions, add projections, or run
         scenarios using plain language, and see the results reflected in your dashboard in real time.</p>
       <p className="text-base text-white shadow-text pt-3">
         In short, Cashflowfrog replaces the manual, error-prone steps of

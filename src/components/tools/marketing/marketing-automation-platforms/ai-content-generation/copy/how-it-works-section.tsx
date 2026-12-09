@@ -23,14 +23,14 @@ export default function HowItWorksSection() {
         Brand consistency is not left to chance. Copy.ai’s Infobase acts as the single source of truth for
         brand messaging, tone, and key facts. Every agent and workflow draws from this repository, so the
         content always reflects the business’s actual voice and priorities. Copy.ai’s approach does not
-        require prompt engineering or manual tweaking for every piece, once the brand voice is set, the system
+        require <GlossaryLink slug="prompt-engineering" className="text-[#0B162A] hover:underline">prompt engineering</GlossaryLink> or manual tweaking for every piece, once the brand voice is set, the system
         applies it automatically, even as team members change or new campaigns launch. This is critical for
         small businesses that cannot afford to lose time retraining new writers or correcting off-brand
         drafts.</p>
       <p className="text-base text-white shadow-text pt-3">
         When a workflow runs, Copy.ai’s agents handle the details. They research topics, generate drafts,
         adapt content for each platform, and even repurpose long-form articles into short posts or emails. The
-        system can process raw transcripts, product manuals, or customer feedback, turning them into
+        system can process raw transcripts, product manuals, or <GlossaryLink slug="customer-feedback" className="text-[#0B162A] hover:underline">customer feedback</GlossaryLink>, turning them into
         structured, publishable content. Each step is automated, but human review is built in at the right
         points. The team can set approval gates so nothing goes live without a final check, but the heavy
         lifting, drafting, reformatting, and aligning to strategy, happens automatically.</p>

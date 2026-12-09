@@ -15,7 +15,7 @@ export default function ImplementingSection() {
         most small businesses do not need to build or maintain custom bridges between their content platforms
         and the tool. Setting up these integrations is usually a matter of authenticating accounts and mapping
         which social handles, analytics properties, or creative asset libraries should sync in real time. This
-        shortcut, native connectors and simple OAuth handshakes, removes weeks of custom IT work that would
+        shortcut, native connectors and simple <GlossaryLink slug="oauth">OAuth</GlossaryLink> handshakes, removes weeks of custom IT work that would
         otherwise slow down deployment.</p>
       <p className="text-base text-white shadow-text pt-3">
         After integrations, the next time-saver is the templated setup for content calendars, approval

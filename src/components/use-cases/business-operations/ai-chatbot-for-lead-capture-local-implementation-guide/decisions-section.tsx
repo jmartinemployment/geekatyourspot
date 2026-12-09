@@ -1,3 +1,4 @@
+import { GlossaryLink } from "@/components/glossary/glossary-link";
 
 export default function DecisionsSection() {
   const body = (
@@ -15,7 +16,7 @@ export default function DecisionsSection() {
         Scattered social DMs? Leads slipping away in lengthy back-and-forth about qualification? For most
         small teams, it is a mix, but pick the one you will measure against. Geek @ Your Spot LLC’s own approach
         is to define that measurable business objective up front, whether that is a 40% reduction in missed
-        leads, a set number of new appointments booked, or a drop in average response time. A project without
+        leads, a set number of new appointments booked, or a drop in <GlossaryLink slug="average-response-time">average response time</GlossaryLink>. A project without
         this anchor will drift.</p>
       <p className="text-base text-white shadow-text pt-3">
         Channel selection is next. You do not need a bot on every channel just because the tool can do it. If
@@ -41,7 +42,7 @@ export default function DecisionsSection() {
       <p className="text-base text-white shadow-text pt-3">
         Finally, you set the rules for when a human steps in. Too many small businesses automate everything,
         only to frustrate prospects who want a real answer. Tidio and BotPenguin both allow for instant
-        handover to a live agent when a conversation hits a roadblock. Decide in advance where that line sits
+        handover to a <GlossaryLink slug="live-agent">live agent</GlossaryLink> when a conversation hits a roadblock. Decide in advance where that line sits
         for your team and set the trigger rules early. If you try to retrofit this later, you will find
         yourself rewriting core logic and retraining staff.</p>
       <p className="text-base text-white shadow-text pt-3">

@@ -12,7 +12,7 @@ export default function StatusQuoSection() {
         wasting budget on people who will never buy.</p>
       <p className="text-base text-white shadow-text pt-3">
         The next cost is in creative. If you rely on the same images and copy for weeks, ad fatigue sets in. Your
-        best prospects stop noticing you, and your <GlossaryLink slug="click-through-rate" className="text-[#0B162A] hover:underline">click-through
+        best <GlossaryLink slug="prospects" className="text-[#0B162A] hover:underline">prospects</GlossaryLink> stop noticing you, and your <GlossaryLink slug="click-through-rate" className="text-[#0B162A] hover:underline">click-through
         rates</GlossaryLink> drop. But generating new creative takes hours you do not have, so low-performing ads
         stay live, and your cost per lead rises without warning. If no one checks the dashboard over the weekend,
         failing ads burn through your budget until Monday. These leaks are not small; they add up to real dollars

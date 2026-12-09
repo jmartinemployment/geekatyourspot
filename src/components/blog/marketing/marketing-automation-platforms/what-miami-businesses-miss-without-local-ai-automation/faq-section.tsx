@@ -1,3 +1,4 @@
+import { GlossaryLink } from "@/components/glossary/glossary-link";
 export default function FaqSection() {
   return (
     <section className="min-h-screen bg-[#025E73] text-white py-5">
@@ -24,7 +25,7 @@ export default function FaqSection() {
             <p className="text-base text-white shadow-text pt-3">
               Decide on the business goal before you start, this could be qualified replies, booked appointments,
               purchases, or another action you can measure. Track your campaign costs and the results that can be clearly
-              linked to your emails, compared to your starting point. Engagement numbers are useful for troubleshooting,
+              linked to your emails, compared to your starting point. Engagement numbers are useful for <GlossaryLink slug="troubleshooting" className="text-[#0B162A] hover:underline">troubleshooting</GlossaryLink>,
               but true value comes from actual business results.</p>
             <hr className="border-t-1 border-[#C83803] my-6 text-[#C83803] w-full" />
             <h3 className="text-white pt-2 text-[5vw] sm:text-3xl lg:text-3xl leading-[0.95] font-black font-[var(--font-sora)] shadow-text">

@@ -21,7 +21,7 @@ export default function EvaluatingSection() {
         flexibility ensures that you only pay for what you need, without overcommitting to features that may not
         be necessary for your current operations.</p>
       <p className="text-base text-white shadow-text pt-3">
-        For businesses concerned about support and service, TaxCloud provides U.S.-based customer support, which
+        For businesses concerned about support and service, TaxCloud provides U.S.-based <GlossaryLink slug="customer-support" className="text-[#0B162A] hover:underline">customer support</GlossaryLink>, which
         is highly responsive and knowledgeable about sales tax compliance. This support is crucial for
         businesses that may need assistance with complex tax issues or integrations with other platforms.</p>
       <p className="text-base text-white shadow-text pt-3">

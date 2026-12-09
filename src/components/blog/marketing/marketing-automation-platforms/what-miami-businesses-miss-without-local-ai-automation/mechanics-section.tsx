@@ -19,8 +19,8 @@ export default function MechanicsSection() {
         successful conversion looks like for your business. This clarity frames every decision that follows.</p>
       <p className="text-base text-white shadow-text pt-3">
         Next is data quality assessment. This is where most implementations stall if skipped. If your list is split
-        across a web form, a spreadsheet, and a CRM, standardizing it is not optional. The strongest results come
-        when each contact record has not just an email address but at least one or two attributes that matter, like
+        across a <GlossaryLink slug="webforms" className="text-[#0B162A] hover:underline">web form</GlossaryLink>, a spreadsheet, and a CRM, standardizing it is not optional. The strongest results come
+        when each contact record has not just an email address but at least one or two <GlossaryLink slug="attributes" className="text-[#0B162A] hover:underline">attributes</GlossaryLink> that matter, like
         service interest, last interaction, or location. This is where platforms like <Link id={`blog-marketing-ai-personalized-email-campaigns-mechanics-brevo${idSuffix}`} href="/tools/marketing/marketing-automation-platforms/ai-personalized-email-campaigns/brevo" className="text-[#0B162A] hover:underline">Brevo</Link> and <Link id={`blog-marketing-ai-personalized-email-campaigns-mechanics-moosend${idSuffix}`} href="/tools/marketing/marketing-automation-platforms/ai-personalized-email-campaigns/moosend" className="text-[#0B162A] hover:underline">Moosend</Link> stand
         out. Brevo’s segmentation tools can automatically group contacts by behavior or web activity, while Moosend
         uses <GlossaryLink slug="contact-tagging" className="text-[#0B162A] hover:underline">tags</GlossaryLink> and

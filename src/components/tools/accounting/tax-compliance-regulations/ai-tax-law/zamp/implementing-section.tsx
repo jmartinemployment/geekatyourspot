@@ -1,3 +1,4 @@
+import { GlossaryLink } from "@/components/glossary/glossary-link";
 
 export default function ImplementingSection() {
   const body = (
@@ -25,7 +26,7 @@ export default function ImplementingSection() {
         transition to the new system.</p>
       <p className="text-base text-white shadow-text pt-3">
         Throughout the process, Zamp provides dedicated support to address any issues that arise. Their team of
-        tax specialists is available to assist with troubleshooting and to ensure that your system is up and
+        tax specialists is available to assist with <GlossaryLink slug="troubleshooting">troubleshooting</GlossaryLink> and to ensure that your system is up and
         running efficiently. This level of support is crucial in maintaining continuity and preventing any
         disruptions to your tax compliance operations.</p>
       <p className="text-base text-white shadow-text pt-3">

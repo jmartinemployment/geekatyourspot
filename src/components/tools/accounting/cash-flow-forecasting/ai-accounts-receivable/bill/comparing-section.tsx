@@ -1,3 +1,4 @@
+import { GlossaryLink } from "@/components/glossary/glossary-link";
 export default function ComparingSection() {
   const body = (
     <>
@@ -18,7 +19,7 @@ export default function ComparingSection() {
         Competing solutions often require manual follow-ups, which can lead to missed payments and strained customer
         relationships. With Bill, businesses can set automated reminders, ensuring that clients are nudged to pay on
         time without the need for constant oversight. This feature not only improves cash flow but also enhances
-        customer satisfaction by reducing the likelihood of disputes over missed payments.</p>
+        {" "}<GlossaryLink slug="customer-satisfaction" className="text-[#0B162A] hover:underline">customer satisfaction</GlossaryLink> by reducing the likelihood of disputes over missed payments.</p>
       <p className="text-base text-white shadow-text pt-3">
         While some solutions offer similar automation features, Bill&#39;s pricing model is transparent and
         competitive, starting at $49 per user per month. This contrasts with other platforms that may have hidden

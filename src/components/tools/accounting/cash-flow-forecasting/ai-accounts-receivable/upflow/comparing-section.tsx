@@ -12,7 +12,7 @@ export default function ComparingSection() {
         This approach makes it particularly effective for businesses where incoming cash flows are unpredictable.</p>
       <p className="text-base text-white shadow-text pt-3">
         Unlike some competitors that require manual input of expected inflows, Upflow calculates the percentage of
-        invoices collected in the first, second, and third months. This detailed cohort analysis offers a more
+        invoices collected in the first, second, and third months. This detailed <GlossaryLink slug="cohort-analysis" className="text-[#0B162A] hover:underline">cohort analysis</GlossaryLink> offers a more
         accurate cash flow projection, crucial for businesses dealing with varying payment timelines. For instance,
         a company with net-30 payment terms but a 51-day DSO benefits significantly from a tool like Upflow, which
         accounts for such discrepancies.</p>
