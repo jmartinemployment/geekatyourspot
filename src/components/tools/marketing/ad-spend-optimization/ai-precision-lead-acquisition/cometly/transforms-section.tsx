@@ -1,6 +1,26 @@
 import { GlossaryLink } from "@/components/glossary/glossary-link";
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import {
+  faBell,
+  faFilter,
+  faImage,
+  faLink,
+  faRotate,
+  faServer,
+  faSliders,
+} from "@fortawesome/free-solid-svg-icons";
 
 export default function TransformsSection() {
+  const points = [
+    { icon: faLink, color: "text-white", label: "Ads, CRM and website in one view" },
+    { icon: faFilter, color: "text-[#0B162A]", label: "Duplicate conversions removed" },
+    { icon: faServer, color: "text-white", label: "Server-side tracking fills the gaps" },
+    { icon: faRotate, color: "text-[#0B162A]", label: "Verified conversions sent to Meta and Google" },
+    { icon: faSliders, color: "text-white", label: "Budget shifted toward revenue" },
+    { icon: faImage, color: "text-[#0B162A]", label: "Creative judged on sales, not clicks" },
+    { icon: faBell, color: "text-white", label: "Alerts before problems snowball" },
+  ];
+
   const body = (idSuffix = "") => (
     <>
       <p className="text-base text-white shadow-text pt-3">
@@ -80,7 +100,22 @@ export default function TransformsSection() {
       <section className="min-h-screen bg-[#025E73] text-white py-5 hidden lg:block">
         <div className="container">
           <div className="grid min-h-screen grid-cols-12 place-items-center gap-x-4">
-            <div className="col-span-5 flex items-center justify-center"></div>
+            <div className="col-span-5 flex items-center justify-center min-h-screen">
+              <ul className="flex flex-col items-center gap-8 text-center">
+                {points.map((point) => (
+                  <li key={point.label} className="flex flex-col items-center">
+                    <FontAwesomeIcon
+                      icon={point.icon}
+                      className={point.color}
+                      style={{ width: "5.5rem", height: "5.5rem" }}
+                    />
+                    <p className="pt-3 text-lg font-bold uppercase tracking-wide text-white shadow-text">
+                      {point.label}
+                    </p>
+                  </li>
+                ))}
+              </ul>
+            </div>
             <div className="col-span-7">
               <h2 id="what-cometly-actually-does-for-ad-spend-optimization-lg" className="text-white lg:text-[3.5rem] leading-[0.95] font-black font-[var(--font-sora)] shadow-text">
                 What Cometly actually does for Ad Spend Optimization

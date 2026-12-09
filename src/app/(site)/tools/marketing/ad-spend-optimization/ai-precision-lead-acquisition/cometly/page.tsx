@@ -104,7 +104,16 @@ export default async function Page() {
     return (
         <>
             <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: safeJsonLd(jsonLd) }} />
-            <ToolsHeroSection path="/tools/marketing/ad-spend-optimization/ai-precision-lead-acquisition/cometly" title={PAGE_TITLE} summary={heroSummary} />
+            <ToolsHeroSection path="/tools/marketing/ad-spend-optimization/ai-precision-lead-acquisition/cometly"
+                title={PAGE_TITLE}
+                summary={heroSummary}
+                heroImage={{
+                    src: "/images/marketing/tools/cometly/cometly-still-guessing.avif",
+                    alt: "Friendly robot pointing to a badge asking if you are still guessing which ads pay off",
+                    width: 1024,
+                    height: 1024
+                }}
+            />
             <OverviewSection />
             <ChallengesSection />
             <TransformsSection />

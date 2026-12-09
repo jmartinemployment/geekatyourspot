@@ -1,6 +1,26 @@
 import { GlossaryLink } from "@/components/glossary/glossary-link";
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import {
+  faAddressCard,
+  faClock,
+  faClone,
+  faCoins,
+  faFlagCheckered,
+  faHandshake,
+  faTags,
+} from "@fortawesome/free-solid-svg-icons";
 
 export default function DataMappingSection() {
+  const points = [
+    { icon: faFlagCheckered, color: "text-[#C83803]", label: "Conversion event definitions" },
+    { icon: faTags, color: "text-white", label: "Consistent UTM tagging" },
+    { icon: faAddressCard, color: "text-[#BF5934]", label: "Source fields in the CRM" },
+    { icon: faClone, color: "text-[#C83803]", label: "Deduplication logic" },
+    { icon: faCoins, color: "text-white", label: "Revenue and lifetime value" },
+    { icon: faHandshake, color: "text-[#BF5934]", label: "Offline conversion imports" },
+    { icon: faClock, color: "text-[#C83803]", label: "Syncs within 24 to 48 hours" },
+  ];
+
   const body = (idSuffix = "") => (
     <>
       <p className="text-base text-white shadow-text pt-3">
@@ -77,7 +97,22 @@ export default function DataMappingSection() {
       <section className="min-h-screen bg-[#024059] text-white py-5 hidden lg:block">
         <div className="container">
           <div className="grid min-h-screen grid-cols-12 place-items-center gap-x-4">
-            <div className="col-span-5 flex items-center justify-center"></div>
+            <div className="col-span-5 flex items-center justify-center min-h-screen">
+              <ul className="flex flex-col items-center gap-8 text-center">
+                {points.map((point) => (
+                  <li key={point.label} className="flex flex-col items-center">
+                    <FontAwesomeIcon
+                      icon={point.icon}
+                      className={point.color}
+                      style={{ width: "5.5rem", height: "5.5rem" }}
+                    />
+                    <p className="pt-3 text-lg font-bold uppercase tracking-wide text-white shadow-text">
+                      {point.label}
+                    </p>
+                  </li>
+                ))}
+              </ul>
+            </div>
             <div className="col-span-7">
               <h2 id="the-data-structure-and-mapping-choices-that-make-or-break-cometlys-value-lg" className="text-white lg:text-[3.5rem] leading-[0.95] font-black font-[var(--font-sora)] shadow-text">
                 The data structure and mapping choices that make or break Cometly&rsquo;s value

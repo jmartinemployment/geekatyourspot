@@ -1,6 +1,26 @@
 import { GlossaryLink } from "@/components/glossary/glossary-link";
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import {
+  faAddressBook,
+  faArrowsLeftRight,
+  faClone,
+  faCreditCard,
+  faFingerprint,
+  faPlug,
+  faServer,
+} from "@fortawesome/free-solid-svg-icons";
 
 export default function ArchitectureSection() {
+  const points = [
+    { icon: faServer, color: "text-white", label: "Server-side tracking infrastructure" },
+    { icon: faPlug, color: "text-[#0B162A]", label: "70+ native integrations" },
+    { icon: faCreditCard, color: "text-white", label: "Stripe revenue data" },
+    { icon: faAddressBook, color: "text-[#0B162A]", label: "CRM closed-won deals" },
+    { icon: faFingerprint, color: "text-white", label: "Identity that persists across devices" },
+    { icon: faClone, color: "text-[#0B162A]", label: "Deduplication by event and transaction ID" },
+    { icon: faArrowsLeftRight, color: "text-white", label: "Conversion API and Enhanced Conversions" },
+  ];
+
   const body = (idSuffix = "") => (
     <>
       <p className="text-base text-white shadow-text pt-3">
@@ -75,7 +95,22 @@ export default function ArchitectureSection() {
       <section className="min-h-screen bg-[#BF5934] text-white py-5 hidden lg:block">
         <div className="container">
           <div className="grid min-h-screen grid-cols-12 place-items-center gap-x-4">
-            <div className="col-span-5 flex items-center justify-center"></div>
+            <div className="col-span-5 flex items-center justify-center min-h-screen">
+              <ul className="flex flex-col items-center gap-8 text-center">
+                {points.map((point) => (
+                  <li key={point.label} className="flex flex-col items-center">
+                    <FontAwesomeIcon
+                      icon={point.icon}
+                      className={point.color}
+                      style={{ width: "5.5rem", height: "5.5rem" }}
+                    />
+                    <p className="pt-3 text-lg font-bold uppercase tracking-wide text-white shadow-text">
+                      {point.label}
+                    </p>
+                  </li>
+                ))}
+              </ul>
+            </div>
             <div className="col-span-7">
               <h2 id="cometlys-architecture-integrations-and-data-handling-explained-lg" className="text-white lg:text-[3.5rem] leading-[0.95] font-black font-[var(--font-sora)] shadow-text">
                 Cometly&rsquo;s Architecture, Integrations, and Data Handling Explained

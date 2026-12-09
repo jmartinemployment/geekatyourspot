@@ -1,6 +1,26 @@
 import { GlossaryLink } from "@/components/glossary/glossary-link";
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import {
+  faArrowsRotate,
+  faClone,
+  faFingerprint,
+  faGauge,
+  faRoute,
+  faServer,
+  faSliders,
+} from "@fortawesome/free-solid-svg-icons";
 
 export default function HowItWorksSection() {
+  const points = [
+    { icon: faServer, color: "text-white", label: "1. Server-side event capture" },
+    { icon: faFingerprint, color: "text-[#0B162A]", label: "2. Click IDs and first-party data" },
+    { icon: faRoute, color: "text-white", label: "3. Journeys stitched across devices" },
+    { icon: faClone, color: "text-[#0B162A]", label: "4. Each conversion counted once" },
+    { icon: faArrowsRotate, color: "text-white", label: "5. Enriched data back to the platforms" },
+    { icon: faSliders, color: "text-[#0B162A]", label: "6. Real-time budget reallocation" },
+    { icon: faGauge, color: "text-white", label: "7. One unified dashboard" },
+  ];
+
   const body = () => (
     <>
       <p className="text-base text-white shadow-text pt-3">
@@ -82,6 +102,22 @@ export default function HowItWorksSection() {
                 How Cometly&rsquo;s Tracking and Optimization Engine Works, Step by Step
               </h2>
               {body()}
+            </div>
+            <div className="col-span-5 flex items-center justify-center min-h-screen">
+              <ul className="flex flex-col items-center gap-8 text-center">
+                {points.map((point) => (
+                  <li key={point.label} className="flex flex-col items-center">
+                    <FontAwesomeIcon
+                      icon={point.icon}
+                      className={point.color}
+                      style={{ width: "5.5rem", height: "5.5rem" }}
+                    />
+                    <p className="pt-3 text-lg font-bold uppercase tracking-wide text-white shadow-text">
+                      {point.label}
+                    </p>
+                  </li>
+                ))}
+              </ul>
             </div>
           </div>
         </div>

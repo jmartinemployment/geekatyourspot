@@ -1,6 +1,26 @@
 import { GlossaryLink } from "@/components/glossary/glossary-link";
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import {
+  faCartShopping,
+  faGears,
+  faLayerGroup,
+  faPhone,
+  faRectangleAd,
+  faScaleUnbalanced,
+  faUserSlash,
+} from "@fortawesome/free-solid-svg-icons";
 
 export default function RightFitSection() {
+  const points = [
+    { icon: faLayerGroup, color: "text-[#C83803]", label: "Ads on several platforms" },
+    { icon: faPhone, color: "text-white", label: "Leads from calls, forms and offline sales" },
+    { icon: faUserSlash, color: "text-[#BF5934]", label: "No full-time analyst" },
+    { icon: faScaleUnbalanced, color: "text-[#C83803]", label: "Ad reports that miss the CRM" },
+    { icon: faRectangleAd, color: "text-white", label: "A few ads on one platform" },
+    { icon: faCartShopping, color: "text-[#BF5934]", label: "Fully online sales with no CRM link" },
+    { icon: faGears, color: "text-[#C83803]", label: "Custom systems without connectors" },
+  ];
+
   const body = (idSuffix = "") => (
     <>
       <p className="text-base text-white shadow-text pt-3">
@@ -88,7 +108,22 @@ export default function RightFitSection() {
       <section className="min-h-screen bg-[#023059] text-white py-5 hidden lg:block">
         <div className="container">
           <div className="grid min-h-screen grid-cols-12 place-items-center gap-x-4">
-            <div className="col-span-5 flex items-center justify-center"></div>
+            <div className="col-span-5 flex items-center justify-center min-h-screen">
+              <ul className="flex flex-col items-center gap-8 text-center">
+                {points.map((point) => (
+                  <li key={point.label} className="flex flex-col items-center">
+                    <FontAwesomeIcon
+                      icon={point.icon}
+                      className={point.color}
+                      style={{ width: "5.5rem", height: "5.5rem" }}
+                    />
+                    <p className="pt-3 text-lg font-bold uppercase tracking-wide text-white shadow-text">
+                      {point.label}
+                    </p>
+                  </li>
+                ))}
+              </ul>
+            </div>
             <div className="col-span-7">
               <h2 id="which-businesses-should-choose-cometly-and-what-to-do-before-you-decide-lg" className="text-white lg:text-[3.5rem] leading-[0.95] font-black font-[var(--font-sora)] shadow-text">
                 Which Businesses Should Choose Cometly and What to Do Before You Decide
