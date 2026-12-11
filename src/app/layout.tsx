@@ -26,6 +26,10 @@ export const metadata: Metadata = {
     "I help small businesses try AI without betting the business on it. Pilot-first AI for South Florida, proven before you switch. Get a free AI assessment.",
   verification: {
     google: "_-qUvWhC_7YB2xCo9XYrMclpfDQZsSVTJuv-7pI4dYI",
+    other: {
+      "linkedin-app-verification":
+        "https://www.linkedin.com/developers/apps/verification/31175a3f-e660-4084-8c5c-4ca608adc791",
+    },
   },
   openGraph: {
     title: "AI Consultancy for South Florida Business | Geek @ Your Spot LLC",
