@@ -133,6 +133,7 @@ export function AssessmentWizard({
   const advanceTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
   const optionRefs = useRef<Array<HTMLButtonElement | null>>([]);
   const stepHeadingRef = useRef<HTMLHeadingElement | null>(null);
+  const hasNavigatedRef = useRef(false);
 
   const currentQuestion = ASSESSMENT_QUESTIONS[stepIndex];
   const progressPercent = Math.round((currentQuestion.step / totalSteps) * 100);
@@ -151,10 +152,11 @@ export function AssessmentWizard({
   }, [clearPendingAdvance]);
 
   useEffect(() => {
-    optionRefs.current = [];
-    if (stepIndex > 0) {
-      stepHeadingRef.current?.focus();
+    if (!hasNavigatedRef.current) {
+      hasNavigatedRef.current = true;
+      return;
     }
+    stepHeadingRef.current?.focus();
   }, [stepIndex]);
 
   const goBack = useCallback(() => {
@@ -312,9 +314,9 @@ export function AssessmentWizard({
       }
 
       if (event.key === "ArrowDown" || event.key === "ArrowUp") {
-        const buttons = optionRefs.current.filter(
-          (el): el is HTMLButtonElement => el !== null,
-        );
+        const buttons = optionRefs.current
+          .slice(0, optionCount)
+          .filter((el): el is HTMLButtonElement => el !== null);
         if (buttons.length === 0) return;
 
         event.preventDefault();
