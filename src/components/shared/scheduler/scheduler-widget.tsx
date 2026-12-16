@@ -13,6 +13,10 @@ import type {
   SlotHold,
 } from "@/components/shared/scheduler/state/types";
 
+export interface SchedulerWidgetProps {
+  onBookingConfirmed?: () => void;
+}
+
 /**
  * The interactive half of the scheduler: calendar, contact drawer and time slots. SchedulerShell
  * renders the section, heading and copy on the server and loads this only when the section nears
@@ -20,7 +24,9 @@ import type {
  *
  * It returns two grid items for the shell's grid: the calendar column and the row of times.
  */
-export default function SchedulerWidget(): React.JSX.Element {
+export default function SchedulerWidget({
+  onBookingConfirmed,
+}: Readonly<SchedulerWidgetProps> = {}): React.JSX.Element {
   const [selectedDate, setSelectedDate] = useState<string | null>(null);
   const [selectedSlot, setSelectedSlot] = useState<TimeSlot | null>(null);
   const [availableSlots, setAvailableSlots] = useState<TimeSlot[]>([]);
@@ -148,6 +154,7 @@ export default function SchedulerWidget(): React.JSX.Element {
           selectedSlot={selectedSlot}
           hold={hold}
           onHoldExpired={handleHoldExpired}
+          onBookingConfirmed={onBookingConfirmed}
         />
       </div>
 

@@ -31,6 +31,7 @@ interface ContactDrawerProps {
   selectedSlot: TimeSlot | null;
   hold: SlotHold | null;
   onHoldExpired: () => void;
+  onBookingConfirmed?: () => void;
 }
 
 function isValidEmail(email: string): boolean {
@@ -58,6 +59,7 @@ export function ContactDrawer({
   selectedSlot,
   hold,
   onHoldExpired,
+  onBookingConfirmed,
 }: Readonly<ContactDrawerProps>): React.JSX.Element {
   const router = useRouter();
   const [firstName, setFirstName] = useState("");
@@ -119,6 +121,7 @@ export function ContactDrawer({
     const result = await createBooking(booking, contact, hold.holdEventId, readVisitorIds());
     if (result.success) {
       emitVisitorEvent("scheduler_booked");
+      onBookingConfirmed?.();
       onOpenChange(false);
       router.push("/booking-confirmed");
       return;
