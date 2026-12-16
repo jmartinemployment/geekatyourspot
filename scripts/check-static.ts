@@ -23,6 +23,13 @@ const RUNS_PER_REQUEST: ReadonlyMap<string, string> = new Map([
   ["/api/gone", "the 410 answer for removed addresses; one line of text"],
   ["/api/revalidate", "the publishing system's cache call; refused without its secret"],
   ["/booking-confirmed", "shows one visitor their own booking from their cookie; never indexed"],
+  ["/assessment/results/[id]", "renders one visitor's personalized AI Readiness report by UUID; never indexed"],
+  ["/assessment/unsubscribe", "validates a visitor's unsubscribe token from the query string; never indexed"],
+  ["/api/assessment", "submits a completed assessment and proxies scoring to GeekBackend"],
+  ["/api/assessment/[id]", "fetches one visitor's saved assessment report by UUID"],
+  ["/api/assessment/[id]/track-click", "records a report CTA click event for one assessment"],
+  ["/api/assessment/[id]/email", "queues the visitor's personalized report email"],
+  ["/api/assessment/unsubscribe", "processes a one-click assessment email unsubscribe token"],
 ]);
 
 type PrerenderRoute = { initialRevalidateSeconds?: number | false };

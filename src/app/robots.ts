@@ -15,7 +15,11 @@ export default function robots(): MetadataRoute.Robots {
   return {
     rules: [
       { userAgent: "Bytespider", disallow: "/" },
-      { userAgent: "*", allow: "/" },
+      {
+        userAgent: "*",
+        allow: "/",
+        disallow: ["/assessment/results/", "/assessment/unsubscribe"],
+      },
     ],
     sitemap: `${BASE_URL}/sitemap.xml`,
   };
