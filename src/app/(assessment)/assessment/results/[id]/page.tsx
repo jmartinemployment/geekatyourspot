@@ -1,8 +1,9 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { AlertCircle, ArrowRight, RotateCcw } from "lucide-react";
+import { AlertCircle, ArrowRight } from "lucide-react";
 import { ResultsView } from "@/components/assessment/results-view";
+import { RetryButton } from "@/components/assessment/retry-button";
 import { getAssessment } from "@/lib/assessment/geek-api-client";
 import { gtmLinkIdFromHref } from "@/lib/gtm/link-id";
 import { isUuid } from "@/lib/visitors/visitor-events";
@@ -58,17 +59,12 @@ export default async function AssessmentResultsPage({
             </p>
           </div>
           <div className="flex flex-wrap items-center justify-center gap-3 pt-1">
-            <Link
-              href={`/assessment/results/${encodeURIComponent(id)}`}
+            <RetryButton
               id={gtmLinkIdFromHref(
                 `/assessment/results/${id}`,
                 "results-error-retry",
               )}
-              className="inline-flex items-center gap-2 rounded-xl bg-[#023059] px-5 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-[#025e73]"
-            >
-              <RotateCcw className="h-4 w-4" aria-hidden="true" />
-              <span>Try Again</span>
-            </Link>
+            />
             <Link
               href="/assessment"
               id={gtmLinkIdFromHref("/assessment", "results-error-restart")}

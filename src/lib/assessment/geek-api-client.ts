@@ -95,11 +95,19 @@ async function requestJson<T>(
 
   if (!response.ok) {
     console.error(`[assessment] ${routeLabel} failed with status ${response.status}`);
-    const error = await parseErrorMessage(response);
+    if (response.status === 400 || response.status === 404) {
+      const error = await parseErrorMessage(response);
+      return {
+        ok: false,
+        status: response.status,
+        error,
+      };
+    }
+
     return {
       ok: false,
-      status: response.status >= 500 ? 503 : response.status,
-      error,
+      status: 503,
+      error: "Assessment service is temporarily unavailable.",
     };
   }
 
