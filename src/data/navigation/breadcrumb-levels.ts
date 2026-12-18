@@ -63,4 +63,6 @@ export const BREADCRUMB_LEVELS: ReadonlyMap<string, string> = new Map([
   ["/use-cases/marketing", "Marketing"],
   ["/use-cases/marketing/ad-spend-optimization", "Ad Spend Optimization"],
   ["/use-cases/marketing/marketing-automation-platforms", "Marketing Automation Platforms (MAP)"],
+  ["/assessment", "AI Readiness Assessment"],
+  ["/rubric", "AI Classification Rubric"],
 ]);

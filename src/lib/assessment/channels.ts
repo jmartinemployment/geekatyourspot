@@ -69,7 +69,7 @@ export const CHANNEL_CONFIG: Record<SourceChannel, ChannelConfig> = {
     badge: "90-Second AI Checkup",
     heroHeadline: "See where AI saves you hours every week.",
     heroSubhead:
-      "7 fast taps. Instant score, monthly savings estimate, and copy-paste prompts—no email required.",
+      "7 fast taps. Instant score, monthly savings estimate, and copy-paste prompts. No email required.",
     startButtonLabel: "Start Free Checkup",
     compactHero: true,
     framing: {
@@ -86,7 +86,7 @@ export const CHANNEL_CONFIG: Record<SourceChannel, ChannelConfig> = {
   facebook: {
     slug: "facebook",
     label: "Facebook",
-    badge: "Free SMB AI Checkup",
+    badge: "Free AI Checkup for Small Businesses",
     heroHeadline: "Find out how AI can take busywork off your plate.",
     heroSubhead:
       "7 quick questions. Get your instant AI Readiness Score, estimated monthly savings, and practical prompts.",
@@ -127,7 +127,7 @@ export const CHANNEL_CONFIG: Record<SourceChannel, ChannelConfig> = {
   gbp: {
     slug: "gbp",
     label: "Google Business Profile",
-    badge: "Trusted by South Florida SMBs",
+    badge: "Built for South Florida Small Businesses",
     heroHeadline: "See how Delray Beach & South Florida businesses use AI to save hours.",
     heroSubhead:
       "Take our 90-second assessment for an instant AI Readiness Score, estimated monthly savings, and local-business-tested prompts.",

@@ -1,4 +1,6 @@
 import type { Metadata } from "next";
+import { landingBreadcrumb } from "@/components/shared/landing-breadcrumb";
+import { LandingHero, LandingSection } from "@/components/shared/landing-pattern";
 import { UnsubscribeCard } from "@/components/assessment/unsubscribe-card";
 import { isUuid } from "@/lib/visitors/visitor-events";
 
@@ -28,5 +30,16 @@ export default async function AssessmentUnsubscribePage({
   const token = typeof rawToken === "string" ? rawToken.trim() : null;
   const valid = isUuid(token);
 
-  return <UnsubscribeCard token={token} isValidToken={valid} />;
+  return (
+    <>
+      <LandingHero
+        breadcrumb={landingBreadcrumb("/assessment", "AI Readiness Assessment")}
+        title="Unsubscribe from Assessment Emails"
+        summary={<p>Manage the emails you get from the Geek @ Your Spot AI Readiness Assessment.</p>}
+      />
+      <LandingSection>
+        <UnsubscribeCard token={token} isValidToken={valid} />
+      </LandingSection>
+    </>
+  );
 }

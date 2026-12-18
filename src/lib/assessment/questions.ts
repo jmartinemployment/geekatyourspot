@@ -91,7 +91,7 @@ export const ASSESSMENT_QUESTIONS: readonly AssessmentQuestion[] = [
     kind: "single-choice",
     field: "aiMaturity",
     title: "How are you using AI today?",
-    subtitle: "No wrong answers—this helps us tailor your starting point.",
+    subtitle: "No wrong answers. This helps us tailor your starting point.",
     options: [
       {
         value: "none",
@@ -129,12 +129,12 @@ export const ASSESSMENT_QUESTIONS: readonly AssessmentQuestion[] = [
       },
       {
         value: "5-15",
-        label: "5–15 hours / week",
+        label: "5 to 15 hours / week",
         description: "Roughly a full day or two lost every week",
       },
       {
         value: "15-30",
-        label: "15–30 hours / week",
+        label: "15 to 30 hours / week",
         description: "Equivalent to a part-time role spent on repetitive work",
       },
       {
@@ -158,12 +158,12 @@ export const ASSESSMENT_QUESTIONS: readonly AssessmentQuestion[] = [
       },
       {
         value: "2-5",
-        label: "2–5 people",
+        label: "2 to 5 people",
         description: "Small, nimble team",
       },
       {
         value: "6-20",
-        label: "6–20 people",
+        label: "6 to 20 people",
         description: "Growing business with defined roles",
       },
       {
@@ -207,12 +207,12 @@ export const ASSESSMENT_QUESTIONS: readonly AssessmentQuestion[] = [
       {
         value: "DiyLowBudget",
         label: "Affordable AI tools I can set up myself",
-        description: "DIY-friendly, fast wins ($0–$100/mo)",
+        description: "DIY-friendly, fast wins ($0 to $100/mo)",
       },
       {
         value: "TurnkeySaaS",
         label: "Ready-made software that works out of the box",
-        description: "Turnkey platform with minimal setup ($100–$500/mo)",
+        description: "Turnkey platform with minimal setup ($100 to $500/mo)",
       },
       {
         value: "DoneForYou",
@@ -226,7 +226,7 @@ export const ASSESSMENT_QUESTIONS: readonly AssessmentQuestion[] = [
     kind: "context",
     field: "context",
     title: "Want us to personalize your report? (Optional)",
-    subtitle: "Skip straight to your results or add your business name—no email required.",
+    subtitle: "Skip straight to your results or add your business name. No email required.",
     optional: true,
     businessNameLabel: "Business Name",
     businessNamePlaceholder: "e.g., Coastal Dental Group",
@@ -249,7 +249,7 @@ export const READINESS_TIER_META: Record<
   Beginner: {
     badge: "AI Curious",
     summary:
-      "You have major low-hanging fruit—simple prompts and plug-and-play tools can free up hours immediately.",
+      "You have major low-hanging fruit. Simple prompts and plug-and-play tools can free up hours immediately.",
   },
   Intermediate: {
     badge: "AI Explorer",

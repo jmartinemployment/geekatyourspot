@@ -2,6 +2,9 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { AlertCircle, ArrowRight } from "lucide-react";
+import { landingBreadcrumb } from "@/components/shared/landing-breadcrumb";
+import { CHANNEL_CONFIG, normalizeSourceChannel } from "@/lib/assessment/channels";
+import { LandingHero, LandingSection } from "@/components/shared/landing-pattern";
 import { ResultsView } from "@/components/assessment/results-view";
 import { RetryButton } from "@/components/assessment/retry-button";
 import { getAssessment } from "@/lib/assessment/geek-api-client";
@@ -41,7 +44,14 @@ export default async function AssessmentResultsPage({
     }
 
     return (
-      <div className="mx-auto flex w-full max-w-xl flex-1 items-center px-4 py-12 sm:px-6">
+      <>
+      <LandingHero
+        breadcrumb={landingBreadcrumb("/assessment", "AI Readiness Assessment")}
+        title="Unable to Load Your Results Right Now"
+        summary={<p>Your results are saved. Please try again in a moment.</p>}
+      />
+      <LandingSection>
+      <div className="mx-auto flex w-full max-w-xl items-center">
         <section
           role="alert"
           className="w-full space-y-5 rounded-2xl border border-slate-200 bg-white p-6 text-center shadow-sm sm:p-8"
@@ -49,15 +59,10 @@ export default async function AssessmentResultsPage({
           <div className="mx-auto flex h-12 w-12 items-center justify-center rounded-full bg-amber-50 text-amber-700">
             <AlertCircle className="h-6 w-6" aria-hidden="true" />
           </div>
-          <div className="space-y-2">
-            <h1 className="text-2xl font-bold text-[#023059]">
-              Unable to Load Your Results Right Now
-            </h1>
             <p className="text-sm leading-relaxed text-slate-600">
               {response.error ||
-                "Our assessment service is temporarily unavailable. Your results are saved—please refresh in a moment."}
+                "Our assessment service is temporarily unavailable. Your results are saved. Please refresh in a moment."}
             </p>
-          </div>
           <div className="flex flex-wrap items-center justify-center gap-3 pt-1">
             <RetryButton
               id={gtmLinkIdFromHref(
@@ -76,8 +81,26 @@ export default async function AssessmentResultsPage({
           </div>
         </section>
       </div>
+      </LandingSection>
+      </>
     );
   }
 
-  return <ResultsView result={response.data} />;
+  const result = response.data;
+  const framing = CHANNEL_CONFIG[normalizeSourceChannel(result.sourceChannel)].framing;
+  const businessTitle = result.businessName?.trim()
+    ? `AI Readiness Report for ${result.businessName.trim()}`
+    : "Your AI Readiness Report";
+
+  return (
+    <>
+      <LandingHero
+        breadcrumb={landingBreadcrumb("/assessment", "AI Readiness Assessment")}
+        eyebrow={framing.resultsEyebrow}
+        title={businessTitle}
+        summary={<p>{framing.resultsSubhead}</p>}
+      />
+      <ResultsView result={result} />
+    </>
+  );
 }

@@ -1,6 +1,6 @@
 {
   "/": {"date":"2026-11-24","hash":"dca40c82e5af4230"},
-  "/assessment": {"date":"2026-12-16","hash":"c1881e42600e7a77"},
+  "/assessment": {"date":"2026-12-18","hash":"572779a81e40c300"},
   "/blog": {"date":"2026-12-02","hash":"6242e4fbe2bc84fa"},
   "/blog/accounting": {"date":"2026-11-03","hash":"e38d0eddd1875ddf"},
   "/blog/accounting/accounts-payable/how-ai-streamlines-fraud-detection-in-accounts-payable": {"date":"2026-11-30","hash":"8e8c59eb7de9da9c"},
@@ -393,6 +393,7 @@
   "/glossary/zero-shot-learning": {"date":"2026-11-30","hash":"65d100462208bf8e"},
   "/methodology": {"date":"2026-11-30","hash":"eaa1e553145dcaae"},
   "/privacy-policy": {"date":"2026-11-18","hash":"1b1dc3673a33cd20"},
+  "/rubric": {"date":"2026-12-18","hash":"807c244a3535db46"},
   "/terms-and-conditions": {"date":"2026-11-18","hash":"5df0400546660a92"},
   "/tools": {"date":"2026-11-24","hash":"faf77615f3f7d73d"},
   "/tools/accounting": {"date":"2026-11-03","hash":"35c0e106707356d2"},

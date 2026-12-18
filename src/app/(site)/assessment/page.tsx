@@ -1,5 +1,6 @@
 import { Suspense } from "react";
 import type { Metadata } from "next";
+import { landingBreadcrumb } from "@/components/shared/landing-breadcrumb";
 import {
   AssessmentWizard,
   AssessmentWizardSkeleton,
@@ -21,7 +22,7 @@ export const metadata: Metadata = {
 export default function AssessmentPage(): React.JSX.Element {
   return (
     <Suspense fallback={<AssessmentWizardSkeleton />}>
-      <AssessmentWizard initialChannel="direct" />
+      <AssessmentWizard initialChannel="direct" breadcrumb={landingBreadcrumb("/assessment", "AI Readiness Assessment")} />
     </Suspense>
   );
 }

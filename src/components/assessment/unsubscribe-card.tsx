@@ -58,16 +58,16 @@ export function UnsubscribeCard({
   }
 
   return (
-    <div className="mx-auto flex w-full max-w-xl flex-1 items-center px-4 py-12 sm:px-6">
+    <div className="mx-auto flex w-full max-w-xl items-center">
       <section className="w-full rounded-2xl border border-slate-200 bg-white p-6 shadow-sm sm:p-8">
         {!token || !isValidToken ? (
           <div className="space-y-4 text-center">
             <div className="mx-auto flex h-12 w-12 items-center justify-center rounded-full bg-amber-50 text-amber-700">
               <AlertCircle className="h-6 w-6" aria-hidden="true" />
             </div>
-            <h1 className="text-2xl font-bold text-[#023059]">
+            <h2 className="text-2xl font-bold text-[#023059]">
               Invalid Unsubscribe Link
-            </h1>
+            </h2>
             <p className="text-sm leading-relaxed text-slate-600">
               This unsubscribe link is missing or malformed. Please use the full
               unsubscribe link at the bottom of your AI Readiness Assessment
@@ -88,9 +88,9 @@ export function UnsubscribeCard({
             <div className="mx-auto flex h-12 w-12 items-center justify-center rounded-full bg-emerald-50 text-emerald-700">
               <CheckCircle2 className="h-6 w-6" aria-hidden="true" />
             </div>
-            <h1 className="text-2xl font-bold text-[#023059]">
+            <h2 className="text-2xl font-bold text-[#023059]">
               You&apos;re Unsubscribed
-            </h1>
+            </h2>
             <p className="text-sm leading-relaxed text-slate-600">
               You have been removed from our AI Readiness Assessment follow-up
               emails. You won&apos;t receive any further messages from this
@@ -112,9 +112,9 @@ export function UnsubscribeCard({
               <MailX className="h-6 w-6" aria-hidden="true" />
             </div>
             <div className="space-y-2">
-              <h1 className="text-2xl font-bold text-[#023059]">
+              <h2 className="text-2xl font-bold text-[#023059]">
                 Unsubscribe from Assessment Emails
-              </h1>
+              </h2>
               <p className="text-sm leading-relaxed text-slate-600">
                 Click below to immediately stop receiving AI Readiness
                 Assessment roadmap tips and follow-up emails from Geek @ Your

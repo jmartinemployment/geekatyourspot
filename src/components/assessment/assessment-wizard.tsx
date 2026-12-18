@@ -10,7 +10,6 @@ import {
   Clock,
   Loader2,
   ShieldCheck,
-  Sparkles,
 } from "lucide-react";
 import {
   CHANNEL_CONFIG,
@@ -33,9 +32,13 @@ import type {
 } from "@/lib/assessment/types";
 import { gtmClickId } from "@/lib/gtm/link-id";
 import { cn } from "@/lib/utils";
+import { LandingHero, LandingSection } from "@/components/shared/landing-pattern";
+import { gtmLinkIdFromHref } from "@/lib/gtm/link-id";
 
 export interface AssessmentWizardProps {
   initialChannel: SourceChannel;
+  /** Server-rendered breadcrumb row for the hero. */
+  breadcrumb?: React.ReactNode;
 }
 
 interface ChoiceAnswers {
@@ -81,30 +84,33 @@ function extractSubmissionId(data: CreateAssessmentApiResponse): string | null {
 
 export function AssessmentWizardSkeleton(): React.JSX.Element {
   return (
-    <div className="mx-auto w-full max-w-2xl px-4 py-8 sm:px-6 sm:py-12">
-      <div className="mb-6 space-y-3">
-        <div className="h-6 w-40 animate-pulse rounded-full bg-slate-200" />
-        <div className="h-9 w-3/4 animate-pulse rounded-md bg-slate-200" />
-        <div className="h-5 w-full animate-pulse rounded-md bg-slate-100" />
-      </div>
-      <div className="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm sm:p-8">
-        <div className="mb-6 h-2 w-full animate-pulse rounded-full bg-slate-100" />
-        <div className="mb-6 h-7 w-2/3 animate-pulse rounded-md bg-slate-200" />
-        <div className="space-y-3">
-          {[0, 1, 2, 3].map((item) => (
-            <div
-              key={item}
-              className="h-20 w-full animate-pulse rounded-xl border border-slate-100 bg-slate-50"
-            />
-          ))}
+    <>
+      <header className="w-full bg-[#0B162A]">
+        <div className="container min-h-[calc(100svh-4rem)]" />
+      </header>
+      <section className="w-full bg-[#023059]">
+        <div className="container py-14 lg:py-20">
+          <div className="mx-auto w-full max-w-2xl rounded-2xl bg-white p-6 sm:p-8">
+            <div className="mb-6 h-2 w-full animate-pulse rounded-full bg-slate-100" />
+            <div className="mb-6 h-7 w-2/3 animate-pulse rounded-md bg-slate-200" />
+            <div className="space-y-3">
+              {[0, 1, 2, 3].map((index) => (
+                <div
+                  key={index}
+                  className="h-20 w-full animate-pulse rounded-xl border border-slate-100 bg-slate-50"
+                />
+              ))}
+            </div>
+          </div>
         </div>
-      </div>
-    </div>
+      </section>
+    </>
   );
 }
 
 export function AssessmentWizard({
   initialChannel,
+  breadcrumb,
 }: Readonly<AssessmentWizardProps>): React.JSX.Element {
   const router = useRouter();
   const searchParams = useSearchParams();
@@ -356,65 +362,38 @@ export function AssessmentWizard({
       : undefined;
 
   return (
-    <div
-      className={cn(
-        "mx-auto flex w-full max-w-2xl flex-1 flex-col justify-center px-4 sm:px-6",
-        channelConfig.compactHero ? "py-5 sm:py-8" : "py-7 sm:py-12",
-      )}
-    >
-      {stepIndex === 0 && (
-        <section
-          aria-label="Assessment introduction"
-          className={cn(
-            "text-center",
-            channelConfig.compactHero ? "mb-5" : "mb-7 sm:mb-8",
-          )}
+    <>
+      <LandingHero
+        breadcrumb={breadcrumb}
+        eyebrow={channelConfig.badge}
+        title={channelConfig.heroHeadline}
+        summary={
+          <>
+            <p>{channelConfig.heroSubhead}</p>
+            <p className="flex flex-wrap gap-x-5 gap-y-2 pt-3 text-base">
+              <span className="inline-flex items-center gap-1.5">
+                <Clock className="h-4 w-4 text-[#C83803]" aria-hidden="true" />
+                Takes about 90 seconds
+              </span>
+              <span className="inline-flex items-center gap-1.5">
+                <ShieldCheck className="h-4 w-4 text-[#C83803]" aria-hidden="true" />
+                Instant results, no email needed
+              </span>
+            </p>
+          </>
+        }
+      >
+        <a
+          href="#assessment-questions"
+          id={gtmLinkIdFromHref("#assessment-questions", "assessment-hero-start")}
+          className="btn btn-primary"
         >
-          <div className="mb-3 inline-flex items-center gap-1.5 rounded-full border border-[#025e73]/20 bg-[#bdf2f2]/40 px-3.5 py-1 text-xs font-semibold tracking-wide text-[#023059]">
-            <Sparkles className="h-3.5 w-3.5 text-[#C83803]" aria-hidden="true" />
-            <span>{channelConfig.badge}</span>
-          </div>
+          {channelConfig.startButtonLabel}
+        </a>
+      </LandingHero>
 
-          <h1
-            className={cn(
-              "font-sora font-bold tracking-tight text-[#012840]",
-              channelConfig.compactHero
-                ? "text-2xl leading-tight sm:text-3xl"
-                : "text-2xl leading-tight sm:text-4xl",
-            )}
-          >
-            {channelConfig.heroHeadline}
-          </h1>
-
-          <p
-            className={cn(
-              "mx-auto mt-3 max-w-xl text-slate-600",
-              channelConfig.compactHero
-                ? "text-sm leading-relaxed sm:text-base"
-                : "text-base leading-relaxed",
-            )}
-          >
-            {channelConfig.heroSubhead}
-          </p>
-
-          {!channelConfig.compactHero && (
-            <div className="mt-4 flex flex-wrap items-center justify-center gap-x-5 gap-y-2 text-xs font-medium text-slate-500">
-              <span className="inline-flex items-center gap-1.5">
-                <Clock className="h-3.5 w-3.5 text-[#025e73]" aria-hidden="true" />
-                Takes ~90 seconds
-              </span>
-              <span className="inline-flex items-center gap-1.5">
-                <ShieldCheck
-                  className="h-3.5 w-3.5 text-[#025e73]"
-                  aria-hidden="true"
-                />
-                Instant results &mdash; no email gate
-              </span>
-            </div>
-          )}
-        </section>
-      )}
-
+      <LandingSection id="assessment-questions">
+      <div className="mx-auto flex w-full max-w-2xl flex-col">
       <section
         aria-label={`Step ${currentQuestion.step} of ${totalSteps}`}
         className="rounded-2xl border border-slate-200/90 bg-white p-5 shadow-md shadow-slate-900/5 sm:p-8"
@@ -645,6 +624,8 @@ export function AssessmentWizard({
           )}
         </div>
       </section>
-    </div>
+      </div>
+      </LandingSection>
+    </>
   );
 }

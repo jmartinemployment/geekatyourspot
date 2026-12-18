@@ -1,6 +1,7 @@
 import { Suspense } from "react";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
+import { landingBreadcrumb } from "@/components/shared/landing-breadcrumb";
 import {
   AssessmentWizard,
   AssessmentWizardSkeleton,
@@ -63,7 +64,10 @@ export default async function ChannelAssessmentPage({
 
   return (
     <Suspense fallback={<AssessmentWizardSkeleton />}>
-      <AssessmentWizard initialChannel={channel} />
+      <AssessmentWizard
+        initialChannel={channel}
+        breadcrumb={landingBreadcrumb(`/assessment/${channel}`, "AI Readiness Assessment")}
+      />
     </Suspense>
   );
 }

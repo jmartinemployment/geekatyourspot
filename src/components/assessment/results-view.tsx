@@ -1,5 +1,7 @@
 "use client";
 
+import { LandingSection } from "@/components/shared/landing-pattern";
+
 import { useCallback, useMemo, useState } from "react";
 import Link from "next/link";
 import {
@@ -90,7 +92,7 @@ const CONSULTING_PHASES = [
     step: "3",
     title: "Tech",
     description:
-      "Build and wire secure AI workflows matched to your stack—no unnecessary software bloat.",
+      "Build and wire secure AI workflows matched to your stack, with no unnecessary software bloat.",
   },
   {
     step: "4",
@@ -304,10 +306,12 @@ export function ResultsView({
     : "Your AI Readiness Report";
 
   return (
+    <>
+      <LandingSection>
     <div
       className={cn(
-        "mx-auto w-full max-w-3xl px-4 sm:px-6",
-        isCompact ? "space-y-5 py-6 sm:py-8" : "space-y-8 py-8 sm:py-12",
+        "mx-auto w-full max-w-3xl",
+        isCompact ? "space-y-5" : "space-y-8",
       )}
     >
       {/* YouTube video tie-in banner */}
@@ -346,9 +350,9 @@ export function ResultsView({
           </span>
         </div>
 
-        <h1 className="mt-4 text-2xl font-extrabold tracking-tight text-[#023059] sm:text-3xl">
+        <h2 className="mt-4 text-2xl font-extrabold tracking-tight text-[#023059] sm:text-3xl">
           {businessTitle}
-        </h1>
+        </h2>
         <p className="mt-2 text-sm leading-relaxed text-slate-600 sm:text-base">
           {framing.resultsSubhead}
         </p>
@@ -500,14 +504,14 @@ export function ResultsView({
               <strong className="font-semibold text-[#023059]">
                 Local South Florida Expertise:
               </strong>{" "}
-              Built by Geek @ Your Spot in Delray Beach—helping small businesses
+              Built by Geek @ Your Spot in Delray Beach, helping small businesses
               across Palm Beach, Broward, and Miami-Dade put AI to work safely.
             </span>
           </div>
         )}
       </section>
 
-      {/* Section 2: 2–3 Copy-Paste Prompt Cards */}
+      {/* Section 2: 2 to 3 Copy-Paste Prompt Cards */}
       {visiblePrompts.length > 0 && (
         <section aria-labelledby="quick-win-prompts-heading" className="space-y-4">
           <div className="space-y-1">
@@ -518,7 +522,7 @@ export function ResultsView({
               Your Copy-Paste Quick-Win Prompts
             </h2>
             <p className="text-sm text-slate-600">
-              Start saving time in the next 5 minutes—copy any prompt below and
+              Start saving time in the next 5 minutes. Copy any prompt below and
               fill in the bracketed details for your business.
             </p>
           </div>
@@ -604,7 +608,7 @@ export function ResultsView({
 
             <p className="mt-4 text-xs text-slate-500">
               Partner disclosure: Some outbound tool links above are affiliate
-              links—we may earn a referral commission at no extra cost to you.
+              links. We may earn a referral commission at no extra cost to you.
             </p>
           </div>
         )}
@@ -629,7 +633,7 @@ export function ResultsView({
             </h2>
             <p className="mt-2 text-sm leading-relaxed text-white/85 sm:text-base">
               {primaryOffer?.summary ??
-                `Geek @ Your Spot's turnkey AI platform is built specifically to eliminate repetitive ${departmentLabel.toLowerCase()} work—so you recover up to ${formatUsd(monthlySavings)}/mo without piecing together fragile tools yourself.`}
+                `Geek @ Your Spot's turnkey AI platform is built specifically to eliminate repetitive ${departmentLabel.toLowerCase()} work, so you recover up to ${formatUsd(monthlySavings)}/mo without piecing together fragile tools yourself.`}
             </p>
 
             <div className="mt-5 flex flex-wrap items-center gap-3">
@@ -744,7 +748,7 @@ export function ResultsView({
                   Book Your Free AI Implementation Consultation
                 </h3>
                 <p className="text-sm text-white/80">
-                  Pick a date and time below—we&apos;ll walk through your
+                  Pick a date and time below. We&apos;ll walk through your
                   assessment results and map out Phase 1 together.
                 </p>
               </div>
@@ -785,7 +789,7 @@ export function ResultsView({
               <p className="text-sm leading-relaxed text-slate-600">
                 We&apos;ve saved your personalized AI Readiness Report and
                 scheduled your Starter Prompt Pack for {departmentLabel}. Check
-                your inbox shortly—you can unsubscribe in 1 click anytime.
+                your inbox shortly. You can unsubscribe in 1 click anytime.
               </p>
             </div>
           </div>
@@ -805,7 +809,7 @@ export function ResultsView({
               <p className="text-sm leading-relaxed text-slate-600">
                 Want a copy of your score, savings breakdown, and extra{" "}
                 {departmentLabel.toLowerCase()} prompts in your inbox? Drop your
-                email below—completely optional.
+                email below. It is completely optional.
               </p>
             </div>
 
@@ -867,7 +871,7 @@ export function ResultsView({
               />
               <span>
                 No spam, ever. We&apos;ll send your roadmap and 3 practical
-                follow-up tips—unsubscribe in 1 click anytime.
+                follow-up tips. Unsubscribe in 1 click anytime.
               </span>
             </p>
           </div>
@@ -886,5 +890,7 @@ export function ResultsView({
         </Link>
       </div>
     </div>
+      </LandingSection>
+    </>
   );
 }
