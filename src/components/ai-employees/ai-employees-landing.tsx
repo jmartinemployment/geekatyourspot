@@ -59,8 +59,8 @@ const AUTOMATIONS: ReadonlyArray<{ name: string; schedule: string }> = [
 
 const STEPS: ReadonlyArray<{ title: string; text: string }> = [
   {
-    title: "Install the plugin globally",
-    text: "Unzip geek-ai-employees-v1.1.0.zip and move the geek-ai-employees folder into ~/.gemini/config/plugins/ (required so Google Antigravity runs all 4 bundled Automations).",
+    title: "Install with one command or prompt",
+    text: "Download geek-ai-employees-v1.1.0.zip and tell Antigravity: \"Install geek-ai-employees-v1.1.0.zip from my Downloads folder into ~/.gemini/config/plugins/\". Or with the Antigravity CLI, run: agy plugin install https://github.com/jmartinemployment/geek-ai-employees-plugin.",
   },
   {
     title: "Enable in Antigravity's native setup dialog",
