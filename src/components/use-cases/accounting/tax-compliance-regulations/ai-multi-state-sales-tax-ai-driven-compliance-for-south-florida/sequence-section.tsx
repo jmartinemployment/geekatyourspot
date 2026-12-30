@@ -1,6 +1,26 @@
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import {
+  faSitemap,
+  faDatabase,
+  faHandshake,
+  faClipboardCheck,
+  faPlug,
+  faFileInvoiceDollar,
+  faShieldHalved,
+} from "@fortawesome/free-solid-svg-icons";
 import { GlossaryLink } from "@/components/glossary/glossary-link";
 
 export default function SequenceSection() {
+  const points = [
+    { icon: faSitemap, color: "text-white", label: "1. Map Sales Channels" },
+    { icon: faDatabase, color: "text-[#0B162A]", label: "2. Audit Data Readiness" },
+    { icon: faHandshake, color: "text-white", label: "3. Select Tax Partner" },
+    { icon: faClipboardCheck, color: "text-[#0B162A]", label: "4. Run Pilot Sandbox" },
+    { icon: faPlug, color: "text-white", label: "5. Integrate ERP & API" },
+    { icon: faFileInvoiceDollar, color: "text-[#0B162A]", label: "6. Register & File Live" },
+    { icon: faShieldHalved, color: "text-white", label: "7. Monitor & Audit" },
+  ];
+
   const body = (
     <>
       <p className="text-base text-white shadow-text pt-3">
@@ -54,7 +74,22 @@ export default function SequenceSection() {
       <section className="min-h-screen bg-[#024059] text-white py-5 hidden lg:block">
         <div className="container">
           <div className="grid min-h-screen grid-cols-12 place-items-center gap-x-4">
-            <div className="col-span-5 flex items-center justify-center"></div>
+            <div className="col-span-5 flex items-center justify-center min-h-screen">
+              <ul className="flex flex-col items-center gap-8 text-center">
+                {points.map((point) => (
+                  <li key={point.label} className="flex flex-col items-center">
+                    <FontAwesomeIcon
+                      icon={point.icon}
+                      className={point.color}
+                      style={{ width: "5.5rem", height: "5.5rem" }}
+                    />
+                    <p className="pt-3 text-lg font-bold uppercase tracking-wide text-white shadow-text">
+                      {point.label}
+                    </p>
+                  </li>
+                ))}
+              </ul>
+            </div>
             <div className="col-span-7">
               <h2 id="rolling-out-multi-state-tax-compliance-what-really-happens-start-to-finish-lg" className="text-white lg:text-[3.5rem] leading-[0.95] font-black font-[var(--font-sora)] shadow-text">
                 Rolling Out Multi-State Tax Compliance: What Really Happens, Start to Finish

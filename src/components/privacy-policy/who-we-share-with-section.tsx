@@ -1,4 +1,23 @@
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import {
+  faCalendarCheck,
+  faCloud,
+  faDatabase,
+  faGavel,
+  faPaperPlane,
+  faPhone,
+} from "@fortawesome/free-solid-svg-icons";
+
 export default function WhoWeShareWithSection() {
+  const points = [
+    { icon: faCalendarCheck, color: "text-white", label: "Google Calendar & Analytics" },
+    { icon: faPaperPlane, color: "text-[#0B162A]", label: "Resend Email Delivery" },
+    { icon: faPhone, color: "text-white", label: "Twilio Voice & SMS" },
+    { icon: faCloud, color: "text-[#0B162A]", label: "Vercel & Railway Hosting" },
+    { icon: faDatabase, color: "text-white", label: "Supabase Visit Database" },
+    { icon: faGavel, color: "text-[#0B162A]", label: "Legal Disclosures Only" },
+  ];
+
   const body = (
     <>
       <p className="text-base text-white shadow-text pt-3">
@@ -38,7 +57,22 @@ export default function WhoWeShareWithSection() {
       <section className="min-h-screen bg-[#BF5934] text-white py-5 hidden lg:block">
         <div className="container">
           <div className="grid min-h-screen grid-cols-12 place-items-center gap-x-4">
-            <div className="col-span-5 flex items-center justify-center"></div>
+            <div className="col-span-5 flex items-center justify-center min-h-screen">
+              <ul className="flex flex-col items-center gap-8 text-center">
+                {points.map((point) => (
+                  <li key={point.label} className="flex flex-col items-center">
+                    <FontAwesomeIcon
+                      icon={point.icon}
+                      className={point.color}
+                      style={{ width: "5.5rem", height: "5.5rem" }}
+                    />
+                    <p className="pt-3 text-lg font-bold uppercase tracking-wide text-white shadow-text">
+                      {point.label}
+                    </p>
+                  </li>
+                ))}
+              </ul>
+            </div>
             <div className="col-span-7">
               <h2 id="who-we-share-it-with-lg" className="text-white lg:text-[3.5rem] leading-[0.95] font-black font-[var(--font-sora)] shadow-text">
                 Who We Share It With

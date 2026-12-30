@@ -1,6 +1,22 @@
 import Link from "next/link";
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import {
+  faLayerGroup,
+  faNetworkWired,
+  faScaleBalanced,
+  faMagnifyingGlass,
+  faClipboardCheck,
+} from "@fortawesome/free-solid-svg-icons";
 
 export default function RightFitSection() {
+  const points = [
+    { icon: faLayerGroup, color: "text-[#C83803]", label: "High Invoice Volume" },
+    { icon: faNetworkWired, color: "text-white", label: "Complex Vendor Networks" },
+    { icon: faScaleBalanced, color: "text-[#BF5934]", label: "Cost-Benefit Analysis" },
+    { icon: faMagnifyingGlass, color: "text-[#C83803]", label: "Real-Time Anomaly Checks" },
+    { icon: faClipboardCheck, color: "text-white", label: "Supports Regular Audits" },
+  ];
+
   const body = (idSuffix = "") => (
     <>
       <p className="text-base text-white shadow-text pt-3">
@@ -80,7 +96,22 @@ export default function RightFitSection() {
               </h2>
               {body("-lg")}
             </div>
-            <div className="col-span-5 flex items-center justify-center"></div>
+            <div className="col-span-5 flex items-center justify-center min-h-screen">
+              <ul className="flex flex-col items-center gap-8 text-center">
+                {points.map((point) => (
+                  <li key={point.label} className="flex flex-col items-center">
+                    <FontAwesomeIcon
+                      icon={point.icon}
+                      className={point.color}
+                      style={{ width: "5.5rem", height: "5.5rem" }}
+                    />
+                    <p className="pt-3 text-lg font-bold uppercase tracking-wide text-white shadow-text">
+                      {point.label}
+                    </p>
+                  </li>
+                ))}
+              </ul>
+            </div>
           </div>
         </div>
       </section>

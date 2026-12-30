@@ -1,4 +1,20 @@
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import {
+  faBan,
+  faCircleExclamation,
+  faCoins,
+  faScaleUnbalanced,
+  faShieldHalved,
+} from "@fortawesome/free-solid-svg-icons";
+
 export default function LiabilitySection() {
+  const points = [
+    { icon: faCircleExclamation, color: "text-[#C83803]", label: "Provided As Is" },
+    { icon: faBan, color: "text-white", label: "No Warranties Implied" },
+    { icon: faScaleUnbalanced, color: "text-[#BF5934]", label: "No Indirect Damages" },
+    { icon: faCoins, color: "text-[#C83803]", label: "$100 Liability Cap" },
+    { icon: faShieldHalved, color: "text-white", label: "Misuse Indemnification" },
+  ];
   const body = (
     <>
       <h3 className="text-white pt-2 text-[5vw] sm:text-3xl lg:text-3xl leading-[0.95] font-black font-[var(--font-sora)] shadow-text">
@@ -53,7 +69,22 @@ export default function LiabilitySection() {
               </h2>
               {body}
             </div>
-            <div className="col-span-5 flex items-center justify-center"></div>
+            <div className="col-span-5 flex items-center justify-center min-h-screen">
+              <ul className="flex flex-col items-center gap-8 text-center">
+                {points.map((point) => (
+                  <li key={point.label} className="flex flex-col items-center">
+                    <FontAwesomeIcon
+                      icon={point.icon}
+                      className={point.color}
+                      style={{ width: "5.5rem", height: "5.5rem" }}
+                    />
+                    <p className="pt-3 text-lg font-bold uppercase tracking-wide text-white shadow-text">
+                      {point.label}
+                    </p>
+                  </li>
+                ))}
+              </ul>
+            </div>
           </div>
         </div>
       </section>

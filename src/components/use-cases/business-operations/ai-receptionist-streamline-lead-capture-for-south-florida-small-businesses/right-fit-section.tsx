@@ -1,5 +1,23 @@
 import { GlossaryLink } from "@/components/glossary/glossary-link";
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import {
+  faCoins,
+  faComments,
+  faHeadset,
+  faPhone,
+  faScaleBalanced,
+  faServer,
+} from "@fortawesome/free-solid-svg-icons";
+
 export default function RightFitSection() {
+  const points = [
+    { icon: faPhone, color: "text-white", label: "Stop Missed Calls" },
+    { icon: faHeadset, color: "text-[#0B162A]", label: "Hybrid Human Backup" },
+    { icon: faCoins, color: "text-white", label: "Predictable Call Costs" },
+    { icon: faComments, color: "text-[#0B162A]", label: "Unify Voice & SMS" },
+    { icon: faServer, color: "text-white", label: "Self-Hosted Control" },
+    { icon: faScaleBalanced, color: "text-[#0B162A]", label: "Human Judgment Limits" },
+  ];
   const body = (
     <>
       <p className="text-base text-white shadow-text pt-3">
@@ -79,7 +97,22 @@ export default function RightFitSection() {
               </h2>
               {body}
             </div>
-            <div className="col-span-5 flex items-center justify-center"></div>
+            <div className="col-span-5 flex items-center justify-center min-h-screen">
+              <ul className="flex flex-col items-center gap-8 text-center">
+                {points.map((point) => (
+                  <li key={point.label} className="flex flex-col items-center">
+                    <FontAwesomeIcon
+                      icon={point.icon}
+                      className={point.color}
+                      style={{ width: "5.5rem", height: "5.5rem" }}
+                    />
+                    <p className="pt-3 text-lg font-bold uppercase tracking-wide text-white shadow-text">
+                      {point.label}
+                    </p>
+                  </li>
+                ))}
+              </ul>
+            </div>
           </div>
         </div>
       </section>

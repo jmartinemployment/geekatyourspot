@@ -1,6 +1,48 @@
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import {
+  faCalendarCheck,
+  faCheckDouble,
+  faClipboardCheck,
+  faDatabase,
+  faRoute,
+  faShieldHalved,
+} from "@fortawesome/free-solid-svg-icons";
 import { GlossaryLink } from "@/components/glossary/glossary-link";
 
 export default function DataIntegrationSection() {
+  const points = [
+    {
+      icon: faRoute,
+      color: "text-white",
+      label: "Call Routing & Hours",
+    },
+    {
+      icon: faCalendarCheck,
+      color: "text-[#0B162A]",
+      label: "Live Calendar Sync",
+    },
+    {
+      icon: faDatabase,
+      color: "text-white",
+      label: "CRM Lead Logging",
+    },
+    {
+      icon: faShieldHalved,
+      color: "text-[#0B162A]",
+      label: "Data Control & APIs",
+    },
+    {
+      icon: faClipboardCheck,
+      color: "text-white",
+      label: "Structured Data Audit",
+    },
+    {
+      icon: faCheckDouble,
+      color: "text-[#0B162A]",
+      label: "Ongoing Data Quality",
+    },
+  ];
+
   const body = (
     <>
       <p className="text-base text-white shadow-text pt-3">
@@ -82,7 +124,22 @@ export default function DataIntegrationSection() {
               </h2>
               {body}
             </div>
-            <div className="col-span-5 flex items-center justify-center"></div>
+            <div className="col-span-5 flex items-center justify-center min-h-screen">
+              <ul className="flex flex-col items-center gap-8 text-center">
+                {points.map((point) => (
+                  <li key={point.label} className="flex flex-col items-center">
+                    <FontAwesomeIcon
+                      icon={point.icon}
+                      className={point.color}
+                      style={{ width: "5.5rem", height: "5.5rem" }}
+                    />
+                    <p className="pt-3 text-lg font-bold uppercase tracking-wide text-white shadow-text">
+                      {point.label}
+                    </p>
+                  </li>
+                ))}
+              </ul>
+            </div>
           </div>
         </div>
       </section>

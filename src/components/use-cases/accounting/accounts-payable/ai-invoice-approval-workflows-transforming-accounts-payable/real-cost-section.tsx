@@ -1,4 +1,20 @@
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import {
+  faComments,
+  faScaleUnbalanced,
+  faUserLock,
+  faBell,
+  faShieldHalved,
+} from "@fortawesome/free-solid-svg-icons";
+
 export default function RealCostSection() {
+  const points = [
+    { icon: faComments, color: "text-white", label: "Informal Verbal Approvals" },
+    { icon: faScaleUnbalanced, color: "text-[#0B162A]", label: "No Risk-Based Routing" },
+    { icon: faUserLock, color: "text-white", label: "Owner Approval Bottlenecks" },
+    { icon: faBell, color: "text-[#0B162A]", label: "Reactive Overdue Tracking" },
+    { icon: faShieldHalved, color: "text-white", label: "Missing Financial Guardrails" },
+  ];
   const body = (
     <>
       <p className="text-base text-white shadow-text pt-3">
@@ -61,7 +77,22 @@ export default function RealCostSection() {
               </h2>
               {body}
             </div>
-            <div className="col-span-5 flex items-center justify-center"></div>
+            <div className="col-span-5 flex items-center justify-center min-h-screen">
+              <ul className="flex flex-col items-center gap-8 text-center">
+                {points.map((point) => (
+                  <li key={point.label} className="flex flex-col items-center">
+                    <FontAwesomeIcon
+                      icon={point.icon}
+                      className={point.color}
+                      style={{ width: "5.5rem", height: "5.5rem" }}
+                    />
+                    <p className="pt-3 text-lg font-bold uppercase tracking-wide text-white shadow-text">
+                      {point.label}
+                    </p>
+                  </li>
+                ))}
+              </ul>
+            </div>
           </div>
         </div>
       </section>

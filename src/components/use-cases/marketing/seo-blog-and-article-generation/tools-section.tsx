@@ -1,6 +1,21 @@
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import {
+  faPenNib,
+  faChartLine,
+  faFileLines,
+  faSliders,
+  faPlug,
+} from "@fortawesome/free-solid-svg-icons";
 import { GlossaryLink } from "@/components/glossary/glossary-link";
 
 export default function ToolsSection() {
+  const points = [
+    { icon: faPenNib, color: "text-white", label: "Natural Language Drafting" },
+    { icon: faChartLine, color: "text-[#0B162A]", label: "Keyword & Readability Scoring" },
+    { icon: faFileLines, color: "text-white", label: "Content Briefs & Topic Gaps" },
+    { icon: faSliders, color: "text-[#0B162A]", label: "Brand Voice & Tone Control" },
+    { icon: faPlug, color: "text-white", label: "Seamless CRM Integration" },
+  ];
   const body = (idSuffix = "") => (
     <>
       <p className="pt-3 text-base font-normal text-white shadow-text">
@@ -68,7 +83,22 @@ export default function ToolsSection() {
               <h2 className="text-white lg:text-[3.5rem] leading-[0.95] font-black font-[var(--font-sora)] shadow-text" id="top-ai-blog-article-generator-tools-desktop-lg">Top AI Blog &amp; Article Generator Tools</h2>
               {body("-lg")}
             </div>
-            <div className="col-span-5"></div>
+            <div className="col-span-5 flex items-center justify-center min-h-screen">
+              <ul className="flex flex-col items-center gap-8 text-center">
+                {points.map((point) => (
+                  <li key={point.label} className="flex flex-col items-center">
+                    <FontAwesomeIcon
+                      icon={point.icon}
+                      className={point.color}
+                      style={{ width: "5.5rem", height: "5.5rem" }}
+                    />
+                    <p className="pt-3 text-lg font-bold uppercase tracking-wide text-white shadow-text">
+                      {point.label}
+                    </p>
+                  </li>
+                ))}
+              </ul>
+            </div>
           </div>
         </div>
       </section>

@@ -1,5 +1,24 @@
 
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import {
+  faCopy,
+  faHourglassHalf,
+  faCalendarXmark,
+  faTriangleExclamation,
+  faCircleExclamation,
+  faChartPie,
+} from "@fortawesome/free-solid-svg-icons";
+
 export default function HiddenCostsSection() {
+  const points = [
+    { icon: faCopy, color: "text-white", label: "Duplicate Payments" },
+    { icon: faHourglassHalf, color: "text-[#0B162A]", label: "Manual Entry Delays" },
+    { icon: faCalendarXmark, color: "text-white", label: "Missed Due Dates" },
+    { icon: faTriangleExclamation, color: "text-[#0B162A]", label: "Fraud Exposure" },
+    { icon: faCircleExclamation, color: "text-white", label: "Staff Burnout" },
+    { icon: faChartPie, color: "text-[#0B162A]", label: "Cash Flow Blind Spots" },
+  ];
+
   const body = (
     <>
       <p className="text-base text-white shadow-text pt-3">
@@ -60,7 +79,22 @@ export default function HiddenCostsSection() {
               </h2>
               {body}
             </div>
-            <div className="col-span-5 flex items-center justify-center"></div>
+            <div className="col-span-5 flex items-center justify-center min-h-screen">
+              <ul className="flex flex-col items-center gap-8 text-center">
+                {points.map((point) => (
+                  <li key={point.label} className="flex flex-col items-center">
+                    <FontAwesomeIcon
+                      icon={point.icon}
+                      className={point.color}
+                      style={{ width: "5.5rem", height: "5.5rem" }}
+                    />
+                    <p className="pt-3 text-lg font-bold uppercase tracking-wide text-white shadow-text">
+                      {point.label}
+                    </p>
+                  </li>
+                ))}
+              </ul>
+            </div>
           </div>
         </div>
       </section>

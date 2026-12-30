@@ -1,6 +1,22 @@
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import {
+  faScaleBalanced,
+  faCalculator,
+  faPlug,
+  faFileContract,
+  faDatabase,
+} from "@fortawesome/free-solid-svg-icons";
 import { GlossaryLink } from "@/components/glossary/glossary-link";
 
 export default function PhaseThreeSection() {
+  const points = [
+    { icon: faScaleBalanced, color: "text-white", label: "1. Score Against Rulebook" },
+    { icon: faCalculator, color: "text-[#0B162A]", label: "2. Full Ownership Cost" },
+    { icon: faPlug, color: "text-white", label: "3. Fit Existing Stack" },
+    { icon: faFileContract, color: "text-[#0B162A]", label: "4. Review Contract Terms" },
+    { icon: faDatabase, color: "text-white", label: "5. Confirm Exit Path" },
+  ];
+
   const body = (
     <>
       <h3 className="text-white pt-2 text-[5vw] sm:text-3xl lg:text-3xl leading-[0.95] font-black font-[var(--font-sora)] shadow-text">
@@ -67,7 +83,22 @@ export default function PhaseThreeSection() {
               </h2>
               {body}
             </div>
-            <div className="col-span-5 flex items-center justify-center"></div>
+            <div className="col-span-5 flex items-center justify-center min-h-screen">
+              <ul className="flex flex-col items-center gap-8 text-center">
+                {points.map((point) => (
+                  <li key={point.label} className="flex flex-col items-center">
+                    <FontAwesomeIcon
+                      icon={point.icon}
+                      className={point.color}
+                      style={{ width: "5.5rem", height: "5.5rem" }}
+                    />
+                    <p className="pt-3 text-lg font-bold uppercase tracking-wide text-white shadow-text">
+                      {point.label}
+                    </p>
+                  </li>
+                ))}
+              </ul>
+            </div>
           </div>
         </div>
       </section>

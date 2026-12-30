@@ -1,7 +1,42 @@
 import Link from "next/link";
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import {
+  faChartLine,
+  faMagnifyingGlass,
+  faPlug,
+  faSliders,
+  faWandMagicSparkles,
+} from "@fortawesome/free-solid-svg-icons";
 import { GlossaryLink } from "@/components/glossary/glossary-link";
 
 export default function AIDrivenWorkflowSection() {
+  const points = [
+    {
+      icon: faMagnifyingGlass,
+      color: "text-white",
+      label: "Automated Keyword Research",
+    },
+    {
+      icon: faPlug,
+      color: "text-[#0B162A]",
+      label: "Seamless Tool Integration",
+    },
+    {
+      icon: faSliders,
+      color: "text-white",
+      label: "Tailored Data Models",
+    },
+    {
+      icon: faWandMagicSparkles,
+      color: "text-[#0B162A]",
+      label: "AI-Assisted Drafting",
+    },
+    {
+      icon: faChartLine,
+      color: "text-white",
+      label: "Real-Time SEO Tracking",
+    },
+  ];
   const body = (idSuffix = "") => (
     <>
       <p className="pt-3 text-base font-normal text-white shadow-text">
@@ -82,7 +117,22 @@ export default function AIDrivenWorkflowSection() {
               <h2 className="text-white lg:text-[3.5rem] leading-[0.95] font-black font-[var(--font-sora)] shadow-text" id="ai-driven-workflow-for-seo-optimization-desktop-lg">AI-Driven Workflow for SEO Optimization</h2>
               {body("-lg")}
             </div>
-            <div className="col-span-5"></div>
+            <div className="col-span-5 flex items-center justify-center min-h-screen">
+              <ul className="flex flex-col items-center gap-8 text-center">
+                {points.map((point) => (
+                  <li key={point.label} className="flex flex-col items-center">
+                    <FontAwesomeIcon
+                      icon={point.icon}
+                      className={point.color}
+                      style={{ width: "5.5rem", height: "5.5rem" }}
+                    />
+                    <p className="pt-3 text-lg font-bold uppercase tracking-wide text-white shadow-text">
+                      {point.label}
+                    </p>
+                  </li>
+                ))}
+              </ul>
+            </div>
           </div>
         </div>
       </section>

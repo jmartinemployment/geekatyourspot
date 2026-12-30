@@ -1,4 +1,20 @@
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import {
+  faCalendarCheck,
+  faGraduationCap,
+  faListCheck,
+  faPlug,
+  faPuzzlePiece,
+} from "@fortawesome/free-solid-svg-icons";
+
 export default function PreparingSection() {
+  const points = [
+    { icon: faListCheck, color: "text-[#C83803]", label: "1. Review current processes" },
+    { icon: faPuzzlePiece, color: "text-white", label: "2. Select tools and partners" },
+    { icon: faPlug, color: "text-[#BF5934]", label: "3. Integrate sales channels" },
+    { icon: faGraduationCap, color: "text-[#C83803]", label: "4. Train your team" },
+    { icon: faCalendarCheck, color: "text-white", label: "5. Schedule regular reviews" },
+  ];
   const body = (idSuffix = "") => (
     <>
       <p className="text-base text-white shadow-text pt-3">
@@ -66,7 +82,22 @@ export default function PreparingSection() {
       <section className="min-h-screen bg-[#023059] text-white py-5 hidden lg:block">
         <div className="container">
           <div className="grid min-h-screen grid-cols-12 place-items-center gap-x-4">
-            <div className="col-span-5 flex items-center justify-center"></div>
+            <div className="col-span-5 flex items-center justify-center min-h-screen">
+              <ul className="flex flex-col items-center gap-8 text-center">
+                {points.map((point) => (
+                  <li key={point.label} className="flex flex-col items-center">
+                    <FontAwesomeIcon
+                      icon={point.icon}
+                      className={point.color}
+                      style={{ width: "5.5rem", height: "5.5rem" }}
+                    />
+                    <p className="pt-3 text-lg font-bold uppercase tracking-wide text-white shadow-text">
+                      {point.label}
+                    </p>
+                  </li>
+                ))}
+              </ul>
+            </div>
             <div className="col-span-7">
               <h2 id="next-steps-for-implementing-tax-compliance-automation-lg" className="text-white lg:text-[3.5rem] leading-[0.95] font-black font-[var(--font-sora)] shadow-text">
                 Next Steps for Implementing Tax Compliance Automation

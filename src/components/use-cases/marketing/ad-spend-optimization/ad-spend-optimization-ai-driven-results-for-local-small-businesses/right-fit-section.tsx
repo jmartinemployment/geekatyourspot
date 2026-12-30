@@ -1,4 +1,21 @@
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import {
+  faSackDollar,
+  faLayerGroup,
+  faDatabase,
+  faTriangleExclamation,
+  faUserCheck,
+} from "@fortawesome/free-solid-svg-icons";
+
 export default function RightFitSection() {
+  const points = [
+    { icon: faSackDollar, color: "text-white", label: "$1,000+ Monthly Ad Spend" },
+    { icon: faLayerGroup, color: "text-[#0B162A]", label: "Multi-Channel Campaigns" },
+    { icon: faDatabase, color: "text-white", label: "Clean Connected Tracking" },
+    { icon: faTriangleExclamation, color: "text-[#0B162A]", label: "Avoid Mid-Overhaul Timing" },
+    { icon: faUserCheck, color: "text-white", label: "Clear Approval Workflow" },
+  ];
+
   const body = (idSuffix = "") => (
     <>
       <p className="text-base text-white shadow-text pt-3">
@@ -78,6 +95,22 @@ export default function RightFitSection() {
                 When Ad Spend Optimization Is the Right Move, and When It Is Not
               </h2>
               {body("-lg")}
+            </div>
+            <div className="col-span-5 flex items-center justify-center min-h-screen">
+              <ul className="flex flex-col items-center gap-8 text-center">
+                {points.map((point) => (
+                  <li key={point.label} className="flex flex-col items-center">
+                    <FontAwesomeIcon
+                      icon={point.icon}
+                      className={point.color}
+                      style={{ width: "5.5rem", height: "5.5rem" }}
+                    />
+                    <p className="pt-3 text-lg font-bold uppercase tracking-wide text-white shadow-text">
+                      {point.label}
+                    </p>
+                  </li>
+                ))}
+              </ul>
             </div>
           </div>
         </div>

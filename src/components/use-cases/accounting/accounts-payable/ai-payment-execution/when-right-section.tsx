@@ -1,6 +1,21 @@
 import Link from "next/link";
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import {
+  faArrowTrendUp,
+  faMagnifyingGlass,
+  faScaleBalanced,
+  faSliders,
+  faUsers,
+} from "@fortawesome/free-solid-svg-icons";
 
 export default function WhenRightSection() {
+  const points = [
+    { icon: faMagnifyingGlass, color: "text-[#C83803]", label: "Audit workflow pain points" },
+    { icon: faArrowTrendUp, color: "text-white", label: "Scale volume without hiring" },
+    { icon: faScaleBalanced, color: "text-[#BF5934]", label: "Weigh low-volume ROI" },
+    { icon: faSliders, color: "text-[#C83803]", label: "Match tool to complexity" },
+    { icon: faUsers, color: "text-white", label: "Train team for rollout" },
+  ];
   const body = (idSuffix = "") => (
     <>
       <p className="text-base text-white shadow-text pt-3">
@@ -100,7 +115,22 @@ export default function WhenRightSection() {
               </h2>
               {body("-lg")}
             </div>
-            <div className="col-span-5 flex items-center justify-center"></div>
+            <div className="col-span-5 flex items-center justify-center min-h-screen">
+              <ul className="flex flex-col items-center gap-8 text-center">
+                {points.map((point) => (
+                  <li key={point.label} className="flex flex-col items-center">
+                    <FontAwesomeIcon
+                      icon={point.icon}
+                      className={point.color}
+                      style={{ width: "5.5rem", height: "5.5rem" }}
+                    />
+                    <p className="pt-3 text-lg font-bold uppercase tracking-wide text-white shadow-text">
+                      {point.label}
+                    </p>
+                  </li>
+                ))}
+              </ul>
+            </div>
           </div>
         </div>
       </section>

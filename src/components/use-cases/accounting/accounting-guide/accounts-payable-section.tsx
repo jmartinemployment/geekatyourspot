@@ -1,7 +1,22 @@
 import Link from "next/link";
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import {
+  faFileInvoiceDollar,
+  faRoute,
+  faCalendarCheck,
+  faShieldHalved,
+  faClipboardCheck,
+} from "@fortawesome/free-solid-svg-icons";
 import { GlossaryLink } from "@/components/glossary/glossary-link";
 
 export default function AccountsPayableSection() {
+  const points = [
+    { icon: faFileInvoiceDollar, color: "text-white", label: "Automated Invoice Capture" },
+    { icon: faRoute, color: "text-[#0B162A]", label: "Multi-Step Approval Routing" },
+    { icon: faCalendarCheck, color: "text-white", label: "Scheduled Vendor Payments" },
+    { icon: faShieldHalved, color: "text-[#0B162A]", label: "Duplicate & Fraud Controls" },
+    { icon: faClipboardCheck, color: "text-white", label: "Audit-Ready Source Records" },
+  ];
   const body = (idSuffix = "") => (
     <>
       <p className="text-base text-white shadow-text pt-3">
@@ -79,7 +94,22 @@ export default function AccountsPayableSection() {
               </h2>
               {body("-lg")}
             </div>
-            <div className="col-span-5 flex items-center justify-center"></div>
+            <div className="col-span-5 flex items-center justify-center min-h-screen">
+              <ul className="flex flex-col items-center gap-8 text-center">
+                {points.map((point) => (
+                  <li key={point.label} className="flex flex-col items-center">
+                    <FontAwesomeIcon
+                      icon={point.icon}
+                      className={point.color}
+                      style={{ width: "5.5rem", height: "5.5rem" }}
+                    />
+                    <p className="pt-3 text-lg font-bold uppercase tracking-wide text-white shadow-text">
+                      {point.label}
+                    </p>
+                  </li>
+                ))}
+              </ul>
+            </div>
           </div>
         </div>
       </section>

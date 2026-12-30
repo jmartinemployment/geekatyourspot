@@ -1,4 +1,21 @@
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import {
+  faBookOpen,
+  faClipboardCheck,
+  faCoins,
+  faCheckDouble,
+  faHandshake,
+} from "@fortawesome/free-solid-svg-icons";
+
 export default function InYourHandsSection() {
+  const points = [
+    { icon: faBookOpen, color: "text-[#C83803]", label: "Signed Business Rulebook" },
+    { icon: faClipboardCheck, color: "text-white", label: "Data Health Scorecard" },
+    { icon: faCoins, color: "text-[#BF5934]", label: "Tool & Cost Comparison" },
+    { icon: faCheckDouble, color: "text-[#C83803]", label: "Reconciled Pilot Cutover" },
+    { icon: faHandshake, color: "text-white", label: "Free No-Obligation Consult" },
+  ];
+
   const body = (
     <>
       <p className="text-base text-white shadow-text pt-3">
@@ -41,7 +58,22 @@ export default function InYourHandsSection() {
               </h2>
               {body}
             </div>
-            <div className="col-span-5 flex items-center justify-center"></div>
+            <div className="col-span-5 flex items-center justify-center min-h-screen">
+              <ul className="flex flex-col items-center gap-8 text-center">
+                {points.map((point) => (
+                  <li key={point.label} className="flex flex-col items-center">
+                    <FontAwesomeIcon
+                      icon={point.icon}
+                      className={point.color}
+                      style={{ width: "5.5rem", height: "5.5rem" }}
+                    />
+                    <p className="pt-3 text-lg font-bold uppercase tracking-wide text-white shadow-text">
+                      {point.label}
+                    </p>
+                  </li>
+                ))}
+              </ul>
+            </div>
           </div>
         </div>
       </section>

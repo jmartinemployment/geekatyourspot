@@ -1,6 +1,21 @@
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import {
+  faBullseye,
+  faCheckDouble,
+  faPuzzlePiece,
+  faShieldHalved,
+  faHandshake,
+} from "@fortawesome/free-solid-svg-icons";
 import { GlossaryLink } from "@/components/glossary/glossary-link";
 
 export default function KeyFactorsSection() {
+  const points = [
+    { icon: faBullseye, color: "text-white", label: "Measurable Business Goal" },
+    { icon: faCheckDouble, color: "text-[#0B162A]", label: "Clean Validated Data" },
+    { icon: faPuzzlePiece, color: "text-white", label: "Workflow-Fit Tech" },
+    { icon: faShieldHalved, color: "text-[#0B162A]", label: "Safe Sandbox Pilot" },
+    { icon: faHandshake, color: "text-white", label: "Frontline Team Buy-In" },
+  ];
   const body = (
     <>
       <p className="text-base text-white shadow-text pt-3">
@@ -86,7 +101,22 @@ export default function KeyFactorsSection() {
       <section className="min-h-screen bg-[#BF5934] text-white py-5 hidden lg:block">
         <div className="container">
           <div className="grid min-h-screen grid-cols-12 place-items-center gap-x-4">
-            <div className="col-span-5 flex items-center justify-center"></div>
+            <div className="col-span-5 flex items-center justify-center min-h-screen">
+              <ul className="flex flex-col items-center gap-8 text-center">
+                {points.map((point) => (
+                  <li key={point.label} className="flex flex-col items-center">
+                    <FontAwesomeIcon
+                      icon={point.icon}
+                      className={point.color}
+                      style={{ width: "5.5rem", height: "5.5rem" }}
+                    />
+                    <p className="pt-3 text-lg font-bold uppercase tracking-wide text-white shadow-text">
+                      {point.label}
+                    </p>
+                  </li>
+                ))}
+              </ul>
+            </div>
             <div className="col-span-7">
               <h2 id="why-some-implementations-succeed-while-others-stall-the-real-difference-lg" className="text-white lg:text-[3.5rem] leading-[0.95] font-black font-[var(--font-sora)] shadow-text">
                 Why Some Implementations Succeed While Others Stall: The Real Difference

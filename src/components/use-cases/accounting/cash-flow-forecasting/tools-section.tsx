@@ -1,7 +1,25 @@
 import { GlossaryLink } from "@/components/glossary/glossary-link";
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import {
+  faArrowsRotate,
+  faChartLine,
+  faGears,
+  faGlobe,
+  faLayerGroup,
+  faPlug,
+} from "@fortawesome/free-solid-svg-icons";
 
 
 export default function ToolsSection() {
+  const points = [
+    { icon: faChartLine, color: "text-[#C83803]", label: "Anaplan predictive scenario planning" },
+    { icon: faArrowsRotate, color: "text-white", label: "Adaptive Insights rolling forecasts" },
+    { icon: faGlobe, color: "text-[#BF5934]", label: "Kyriba global cash visibility" },
+    { icon: faLayerGroup, color: "text-[#C83803]", label: "Board unified financial modeling" },
+    { icon: faGears, color: "text-white", label: "Automated forecasting and approval workflows" },
+    { icon: faPlug, color: "text-[#BF5934]", label: "Custom API and ERP integrations" },
+  ];
+
   const body = (idSuffix = "") => (
     <>
       <p className="pt-3 text-base font-normal text-white shadow-text">In today&#39;s dynamic financial environment, leveraging AI tools for cash flow forecasting is pivotal for
@@ -108,7 +126,22 @@ export default function ToolsSection() {
               </h2>
               {body("-lg")}
             </div>
-            <div className="col-span-5"></div>
+            <div className="col-span-5 flex items-center justify-center min-h-screen">
+              <ul className="flex flex-col items-center gap-8 text-center">
+                {points.map((point) => (
+                  <li key={point.label} className="flex flex-col items-center">
+                    <FontAwesomeIcon
+                      icon={point.icon}
+                      className={point.color}
+                      style={{ width: "5.5rem", height: "5.5rem" }}
+                    />
+                    <p className="pt-3 text-lg font-bold uppercase tracking-wide text-white shadow-text">
+                      {point.label}
+                    </p>
+                  </li>
+                ))}
+              </ul>
+            </div>
           </div>
         </div>
       </section>

@@ -1,5 +1,13 @@
 import Link from "next/link";
 import { GlossaryLink } from "@/components/glossary/glossary-link";
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import {
+  faFileShield,
+  faGlobe,
+  faMoneyCheckDollar,
+  faPercent,
+  faUserCheck,
+} from "@fortawesome/free-solid-svg-icons";
 
 export default function TaxPayrollNexusSection() {
   const body = (idSuffix = "") => (
@@ -55,6 +63,34 @@ export default function TaxPayrollNexusSection() {
     </>
   );
 
+  const points = [
+    {
+      icon: faPercent,
+      color: "text-[#C83803]",
+      label: "Live Sales Tax Rates",
+    },
+    {
+      icon: faGlobe,
+      color: "text-white",
+      label: "Multi-State Nexus Alerts",
+    },
+    {
+      icon: faMoneyCheckDollar,
+      color: "text-[#BF5934]",
+      label: "Automated Tax Filings",
+    },
+    {
+      icon: faUserCheck,
+      color: "text-[#C83803]",
+      label: "Worker Classification",
+    },
+    {
+      icon: faFileShield,
+      color: "text-white",
+      label: "Audit-Ready Records",
+    },
+  ];
+
   return (
     <>
       <section className="min-h-screen bg-[#023059] text-white py-5 lg:hidden">
@@ -79,7 +115,22 @@ export default function TaxPayrollNexusSection() {
               </h2>
               {body("-lg")}
             </div>
-            <div className="col-span-5 flex items-center justify-center"></div>
+            <div className="col-span-5 flex items-center justify-center min-h-screen">
+              <ul className="flex flex-col items-center gap-8 text-center">
+                {points.map((point) => (
+                  <li key={point.label} className="flex flex-col items-center">
+                    <FontAwesomeIcon
+                      icon={point.icon}
+                      className={point.color}
+                      style={{ width: "5.5rem", height: "5.5rem" }}
+                    />
+                    <p className="pt-3 text-lg font-bold uppercase tracking-wide text-white shadow-text">
+                      {point.label}
+                    </p>
+                  </li>
+                ))}
+              </ul>
+            </div>
           </div>
         </div>
       </section>

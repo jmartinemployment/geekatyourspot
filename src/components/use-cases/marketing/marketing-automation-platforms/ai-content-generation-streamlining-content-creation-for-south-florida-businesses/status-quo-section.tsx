@@ -1,4 +1,23 @@
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import {
+  faCircleExclamation,
+  faClock,
+  faHourglassHalf,
+  faMoneyBillWave,
+  faScaleUnbalanced,
+  faTriangleExclamation,
+} from "@fortawesome/free-solid-svg-icons";
+
 export default function StatusQuoSection() {
+  const points = [
+    { icon: faClock, color: "text-white", label: "Lost Billable Hours" },
+    { icon: faTriangleExclamation, color: "text-[#0B162A]", label: "Inconsistent Draft Errors" },
+    { icon: faHourglassHalf, color: "text-white", label: "Missed Campaign Timing" },
+    { icon: faMoneyBillWave, color: "text-[#0B162A]", label: "High Freelancer & Staff Cost" },
+    { icon: faCircleExclamation, color: "text-white", label: "Dropped Leads & Search Rank" },
+    { icon: faScaleUnbalanced, color: "text-[#0B162A]", label: "Compliance & Trust Risk" },
+  ];
+
   const body = (
     <>
       <p className="text-base text-white shadow-text pt-3">
@@ -67,7 +86,22 @@ export default function StatusQuoSection() {
       <section className="min-h-screen bg-[#025E73] text-white py-5 hidden lg:block">
         <div className="container">
           <div className="grid min-h-screen grid-cols-12 place-items-center gap-x-4">
-            <div className="col-span-5 flex items-center justify-center"></div>
+            <div className="col-span-5 flex items-center justify-center min-h-screen">
+              <ul className="flex flex-col items-center gap-8 text-center">
+                {points.map((point) => (
+                  <li key={point.label} className="flex flex-col items-center">
+                    <FontAwesomeIcon
+                      icon={point.icon}
+                      className={point.color}
+                      style={{ width: "5.5rem", height: "5.5rem" }}
+                    />
+                    <p className="pt-3 text-lg font-bold uppercase tracking-wide text-white shadow-text">
+                      {point.label}
+                    </p>
+                  </li>
+                ))}
+              </ul>
+            </div>
             <div className="col-span-7">
               <h2 id="the-hidden-cost-of-manual-content-creation-hours-errors-and-who-pays-lg" className="text-white lg:text-[3.5rem] leading-[0.95] font-black font-[var(--font-sora)] shadow-text">
                 The Hidden Cost of Manual Content Creation: Hours, Errors, and Who Pays

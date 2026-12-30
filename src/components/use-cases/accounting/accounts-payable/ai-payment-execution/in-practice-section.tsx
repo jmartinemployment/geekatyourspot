@@ -1,6 +1,22 @@
 import Link from "next/link";
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import {
+  faClipboardCheck,
+  faDatabase,
+  faPlug,
+  faGraduationCap,
+  faGauge,
+} from "@fortawesome/free-solid-svg-icons";
 
 export default function InPracticeSection() {
+  const points = [
+    { icon: faClipboardCheck, color: "text-white", label: "1. Assess Current Processes" },
+    { icon: faDatabase, color: "text-[#0B162A]", label: "2. Migrate Clean Data" },
+    { icon: faPlug, color: "text-white", label: "3. Integrate Accounting Systems" },
+    { icon: faGraduationCap, color: "text-[#0B162A]", label: "4. Train Your Finance Team" },
+    { icon: faGauge, color: "text-white", label: "5. Monitor & Refine Performance" },
+  ];
+
   const body = (idSuffix = "") => (
     <>
       <p className="text-base text-white shadow-text pt-3">
@@ -65,7 +81,22 @@ export default function InPracticeSection() {
       <section className="min-h-screen bg-[#BF5934] text-white py-5 hidden lg:block">
         <div className="container">
           <div className="grid min-h-screen grid-cols-12 place-items-center gap-x-4">
-            <div className="col-span-5 flex items-center justify-center"></div>
+            <div className="col-span-5 flex items-center justify-center min-h-screen">
+              <ul className="flex flex-col items-center gap-8 text-center">
+                {points.map((point) => (
+                  <li key={point.label} className="flex flex-col items-center">
+                    <FontAwesomeIcon
+                      icon={point.icon}
+                      className={point.color}
+                      style={{ width: "5.5rem", height: "5.5rem" }}
+                    />
+                    <p className="pt-3 text-lg font-bold uppercase tracking-wide text-white shadow-text">
+                      {point.label}
+                    </p>
+                  </li>
+                ))}
+              </ul>
+            </div>
             <div className="col-span-7">
               <h2 id="implementing-ai-payment-execution-in-practice-lg" className="text-white lg:text-[3.5rem] leading-[0.95] font-black font-[var(--font-sora)] shadow-text">
                 Implementing AI Payment Execution in Practice

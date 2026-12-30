@@ -1,6 +1,22 @@
 import Link from "next/link";
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import {
+  faArrowsRotate,
+  faBolt,
+  faMoneyBillTrendUp,
+  faPlug,
+  faGears,
+} from "@fortawesome/free-solid-svg-icons";
 
 export default function RealTimeBudgetReallocationSection() {
+  const points = [
+    { icon: faArrowsRotate, color: "text-white", label: "Dynamic Budget Shifting" },
+    { icon: faBolt, color: "text-[#0B162A]", label: "Instant Trend Response" },
+    { icon: faMoneyBillTrendUp, color: "text-white", label: "Maximize Return on Ad Spend" },
+    { icon: faPlug, color: "text-[#0B162A]", label: "Unified System Integration" },
+    { icon: faGears, color: "text-white", label: "Tailored AI Parameters" },
+  ];
+
   const body = (idSuffix = "") => (
     <>
       <p className="pt-3 text-base font-normal text-white shadow-text">
@@ -84,7 +100,22 @@ export default function RealTimeBudgetReallocationSection() {
               </h2>
               {body("-lg")}
             </div>
-            <div className="col-span-5"></div>
+            <div className="col-span-5 flex items-center justify-center min-h-screen">
+              <ul className="flex flex-col items-center gap-8 text-center">
+                {points.map((point) => (
+                  <li key={point.label} className="flex flex-col items-center">
+                    <FontAwesomeIcon
+                      icon={point.icon}
+                      className={point.color}
+                      style={{ width: "5.5rem", height: "5.5rem" }}
+                    />
+                    <p className="pt-3 text-lg font-bold uppercase tracking-wide text-white shadow-text">
+                      {point.label}
+                    </p>
+                  </li>
+                ))}
+              </ul>
+            </div>
           </div>
         </div>
       </section>

@@ -1,6 +1,21 @@
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import {
+  faCheckDouble,
+  faClock,
+  faListCheck,
+  faCircleExclamation,
+  faRocket,
+} from "@fortawesome/free-solid-svg-icons";
 import { GlossaryLink } from "@/components/glossary/glossary-link";
 
 export default function NumbersSection() {
+  const points = [
+    { icon: faCheckDouble, color: "text-[#C83803]", label: "Deduplicated First-Party Data" },
+    { icon: faClock, color: "text-white", label: "102 Hours Saved Monthly" },
+    { icon: faListCheck, color: "text-[#BF5934]", label: "Rules Need Clean Data" },
+    { icon: faCircleExclamation, color: "text-[#C83803]", label: "Won't Fix Weak Offers" },
+    { icon: faRocket, color: "text-white", label: "Force Multiplier With Oversight" },
+  ];
   const body = (idSuffix = "") => (
     <>
       <p className="text-base text-white shadow-text pt-3">
@@ -76,6 +91,22 @@ export default function NumbersSection() {
                 What measured outcomes say about Ad Spend Optimization and what remains unproven
               </h2>
               {body("-lg")}
+            </div>
+            <div className="col-span-5 flex items-center justify-center min-h-screen">
+              <ul className="flex flex-col items-center gap-8 text-center">
+                {points.map((point) => (
+                  <li key={point.label} className="flex flex-col items-center">
+                    <FontAwesomeIcon
+                      icon={point.icon}
+                      className={point.color}
+                      style={{ width: "5.5rem", height: "5.5rem" }}
+                    />
+                    <p className="pt-3 text-lg font-bold uppercase tracking-wide text-white shadow-text">
+                      {point.label}
+                    </p>
+                  </li>
+                ))}
+              </ul>
             </div>
           </div>
         </div>

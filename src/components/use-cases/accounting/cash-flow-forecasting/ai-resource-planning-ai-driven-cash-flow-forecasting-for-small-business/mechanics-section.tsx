@@ -1,4 +1,24 @@
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import {
+  faReceipt,
+  faArrowsRotate,
+  faChartLine,
+  faBell,
+  faCheckDouble,
+  faSliders,
+  faCompass,
+} from "@fortawesome/free-solid-svg-icons";
+
 export default function MechanicsSection() {
+  const points = [
+    { icon: faReceipt, color: "text-white", label: "1. Source Transaction Entry" },
+    { icon: faArrowsRotate, color: "text-[#0B162A]", label: "2. Auto Ledger Sync" },
+    { icon: faChartLine, color: "text-white", label: "3. Live Cash Dashboards" },
+    { icon: faBell, color: "text-[#0B162A]", label: "4. Automated Reminders" },
+    { icon: faCheckDouble, color: "text-white", label: "5. Background Reconciliation" },
+    { icon: faSliders, color: "text-[#0B162A]", label: "6. Rolling Scenarios" },
+    { icon: faCompass, color: "text-white", label: "7. Strategic Focus" },
+  ];
   const body = (
     <>
       <p className="text-base text-white shadow-text pt-3">
@@ -85,7 +105,22 @@ export default function MechanicsSection() {
               </h2>
               {body}
             </div>
-            <div className="col-span-5 flex items-center justify-center"></div>
+            <div className="col-span-5 flex items-center justify-center min-h-screen">
+              <ul className="flex flex-col items-center gap-8 text-center">
+                {points.map((point) => (
+                  <li key={point.label} className="flex flex-col items-center">
+                    <FontAwesomeIcon
+                      icon={point.icon}
+                      className={point.color}
+                      style={{ width: "5.5rem", height: "5.5rem" }}
+                    />
+                    <p className="pt-3 text-lg font-bold uppercase tracking-wide text-white shadow-text">
+                      {point.label}
+                    </p>
+                  </li>
+                ))}
+              </ul>
+            </div>
           </div>
         </div>
       </section>

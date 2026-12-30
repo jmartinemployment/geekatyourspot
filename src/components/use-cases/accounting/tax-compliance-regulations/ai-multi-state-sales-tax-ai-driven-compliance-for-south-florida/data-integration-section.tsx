@@ -1,5 +1,22 @@
 
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import {
+  faCartShopping,
+  faCreditCard,
+  faRoute,
+  faTags,
+  faArrowsRotate,
+} from "@fortawesome/free-solid-svg-icons";
+
 export default function DataIntegrationSection() {
+  const points = [
+    { icon: faCartShopping, color: "text-white", label: "Multi-Channel Sales Feeds" },
+    { icon: faCreditCard, color: "text-[#0B162A]", label: "Payment Gateway Matching" },
+    { icon: faRoute, color: "text-white", label: "FBA & 3PL Inventory Tracking" },
+    { icon: faTags, color: "text-[#0B162A]", label: "Catalog & Exemption Mapping" },
+    { icon: faArrowsRotate, color: "text-white", label: "Two-Way API Rate Sync" },
+  ];
+
   const body = (
     <>
       <p className="text-base text-white shadow-text pt-3">
@@ -82,7 +99,22 @@ export default function DataIntegrationSection() {
               </h2>
               {body}
             </div>
-            <div className="col-span-5 flex items-center justify-center"></div>
+            <div className="col-span-5 flex items-center justify-center min-h-screen">
+              <ul className="flex flex-col items-center gap-8 text-center">
+                {points.map((point) => (
+                  <li key={point.label} className="flex flex-col items-center">
+                    <FontAwesomeIcon
+                      icon={point.icon}
+                      className={point.color}
+                      style={{ width: "5.5rem", height: "5.5rem" }}
+                    />
+                    <p className="pt-3 text-lg font-bold uppercase tracking-wide text-white shadow-text">
+                      {point.label}
+                    </p>
+                  </li>
+                ))}
+              </ul>
+            </div>
           </div>
         </div>
       </section>

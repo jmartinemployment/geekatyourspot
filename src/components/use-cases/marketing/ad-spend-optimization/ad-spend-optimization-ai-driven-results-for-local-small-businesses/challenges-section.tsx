@@ -1,7 +1,24 @@
 import Link from "next/link";
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import {
+  faTriangleExclamation,
+  faCopy,
+  faScaleUnbalanced,
+  faLayerGroup,
+  faBan,
+  faMoneyBillTrendUp,
+} from "@fortawesome/free-solid-svg-icons";
 import { GlossaryLink } from "@/components/glossary/glossary-link";
 
 export default function ChallengesSection() {
+  const points = [
+    { icon: faTriangleExclamation, color: "text-white", label: "Missing Conversion Signals" },
+    { icon: faCopy, color: "text-[#0B162A]", label: "Duplicate Ad Attribution" },
+    { icon: faScaleUnbalanced, color: "text-white", label: "Drifting Budget Allocation" },
+    { icon: faLayerGroup, color: "text-[#0B162A]", label: "Siloed Channel Reporting" },
+    { icon: faBan, color: "text-white", label: "Unvalidated Tracking Data" },
+    { icon: faMoneyBillTrendUp, color: "text-[#0B162A]", label: "Overnight CPC Spikes" },
+  ];
   const body = (idSuffix = "") => (
     <>
       <p className="text-base text-white shadow-text pt-3">
@@ -86,6 +103,22 @@ export default function ChallengesSection() {
                 What Is Actually Going Wrong in Ad Spend Management Today
               </h2>
               {body("-lg")}
+            </div>
+            <div className="col-span-5 flex items-center justify-center min-h-screen">
+              <ul className="flex flex-col items-center gap-8 text-center">
+                {points.map((point) => (
+                  <li key={point.label} className="flex flex-col items-center">
+                    <FontAwesomeIcon
+                      icon={point.icon}
+                      className={point.color}
+                      style={{ width: "5.5rem", height: "5.5rem" }}
+                    />
+                    <p className="pt-3 text-lg font-bold uppercase tracking-wide text-white shadow-text">
+                      {point.label}
+                    </p>
+                  </li>
+                ))}
+              </ul>
             </div>
           </div>
         </div>

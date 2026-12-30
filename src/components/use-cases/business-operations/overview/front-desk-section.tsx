@@ -1,7 +1,22 @@
 import Link from "next/link";
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import {
+  faHeadset,
+  faComments,
+  faGlobe,
+  faCalendarCheck,
+  faUserCheck,
+} from "@fortawesome/free-solid-svg-icons";
 import { GlossaryLink } from "@/components/glossary/glossary-link";
 
 export default function FrontDeskSection() {
+  const points = [
+    { icon: faHeadset, color: "text-white", label: "24/7 AI Receptionist" },
+    { icon: faComments, color: "text-[#0B162A]", label: "Unified Chat Channels" },
+    { icon: faGlobe, color: "text-white", label: "English & Spanish" },
+    { icon: faCalendarCheck, color: "text-[#0B162A]", label: "Instant Booking" },
+    { icon: faUserCheck, color: "text-white", label: "Lead Qualification" },
+  ];
   const body = (idSuffix = "") => (
     <>
       <p className="pt-3 text-base font-normal text-white shadow-text">Your front desk is every way a customer reaches you: phone calls, website chat, WhatsApp, Instagram, Facebook Messenger, and text messages. AI voice and chat systems handle those front-line conversations around the clock, in English and Spanish, and send every lead to your calendar and your <GlossaryLink slug="crm" className="text-[#C83803] hover:underline">CRM</GlossaryLink>. The <Link id={`use-cases-business-operations-front-desk-page${idSuffix}`} href="/use-cases/business-operations/front-desk" className="text-[#C83803] hover:underline">AI Front Desk</Link> page covers both in detail.</p>
@@ -36,7 +51,22 @@ export default function FrontDeskSection() {
               </h2>
               {body("-lg")}
             </div>
-            <div className="col-span-5 flex items-center justify-center"></div>
+            <div className="col-span-5 flex items-center justify-center min-h-screen">
+              <ul className="flex flex-col items-center gap-8 text-center">
+                {points.map((point) => (
+                  <li key={point.label} className="flex flex-col items-center">
+                    <FontAwesomeIcon
+                      icon={point.icon}
+                      className={point.color}
+                      style={{ width: "5.5rem", height: "5.5rem" }}
+                    />
+                    <p className="pt-3 text-lg font-bold uppercase tracking-wide text-white shadow-text">
+                      {point.label}
+                    </p>
+                  </li>
+                ))}
+              </ul>
+            </div>
           </div>
         </div>
       </section>

@@ -1,6 +1,23 @@
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import {
+  faBullseye,
+  faTags,
+  faScaleBalanced,
+  faPenNib,
+  faCheckDouble,
+  faChartLine,
+} from "@fortawesome/free-solid-svg-icons";
 import { GlossaryLink } from "@/components/glossary/glossary-link";
 
 export default function DecisionsSection() {
+  const points = [
+    { icon: faBullseye, color: "text-[#C83803]", label: "Measurable Business Goals" },
+    { icon: faTags, color: "text-white", label: "Behavioral Segmentation" },
+    { icon: faScaleBalanced, color: "text-[#BF5934]", label: "Right-Sized Platform Choice" },
+    { icon: faPenNib, color: "text-[#C83803]", label: "Dynamic Content Strategy" },
+    { icon: faCheckDouble, color: "text-white", label: "Mapped Approval Workflows" },
+    { icon: faChartLine, color: "text-[#BF5934]", label: "Revenue & Conversion Tracking" },
+  ];
   const body = (idSuffix = "") => (
     <>
       <p className="text-base text-white shadow-text pt-3">
@@ -85,7 +102,22 @@ export default function DecisionsSection() {
               </h2>
               {body("-lg")}
             </div>
-            <div className="col-span-5 flex items-center justify-center"></div>
+            <div className="col-span-5 flex items-center justify-center min-h-screen">
+              <ul className="flex flex-col items-center gap-8 text-center">
+                {points.map((point) => (
+                  <li key={point.label} className="flex flex-col items-center">
+                    <FontAwesomeIcon
+                      icon={point.icon}
+                      className={point.color}
+                      style={{ width: "5.5rem", height: "5.5rem" }}
+                    />
+                    <p className="pt-3 text-lg font-bold uppercase tracking-wide text-white shadow-text">
+                      {point.label}
+                    </p>
+                  </li>
+                ))}
+              </ul>
+            </div>
           </div>
         </div>
       </section>

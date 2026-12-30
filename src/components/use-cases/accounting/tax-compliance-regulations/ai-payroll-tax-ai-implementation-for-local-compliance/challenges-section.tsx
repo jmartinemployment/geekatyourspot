@@ -1,6 +1,21 @@
 import { GlossaryLink } from "@/components/glossary/glossary-link";
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import {
+  faScaleUnbalanced,
+  faFileLines,
+  faRoute,
+  faCalendarXmark,
+  faCircleExclamation,
+} from "@fortawesome/free-solid-svg-icons";
 
 export default function ChallengesSection() {
+  const points = [
+    { icon: faScaleUnbalanced, color: "text-white", label: "Misclassified Workers" },
+    { icon: faFileLines, color: "text-[#0B162A]", label: "Manual Spreadsheets" },
+    { icon: faRoute, color: "text-white", label: "Missed State Rules" },
+    { icon: faCalendarXmark, color: "text-[#0B162A]", label: "Year-End Filing Traps" },
+    { icon: faCircleExclamation, color: "text-white", label: "Broken App Syncing" },
+  ];
   const body = (
     <>
       <p className="text-base text-white shadow-text pt-3">
@@ -75,7 +90,22 @@ export default function ChallengesSection() {
               </h2>
               {body}
             </div>
-            <div className="col-span-5 flex items-center justify-center"></div>
+            <div className="col-span-5 flex items-center justify-center min-h-screen">
+              <ul className="flex flex-col items-center gap-8 text-center">
+                {points.map((point) => (
+                  <li key={point.label} className="flex flex-col items-center">
+                    <FontAwesomeIcon
+                      icon={point.icon}
+                      className={point.color}
+                      style={{ width: "5.5rem", height: "5.5rem" }}
+                    />
+                    <p className="pt-3 text-lg font-bold uppercase tracking-wide text-white shadow-text">
+                      {point.label}
+                    </p>
+                  </li>
+                ))}
+              </ul>
+            </div>
           </div>
         </div>
       </section>

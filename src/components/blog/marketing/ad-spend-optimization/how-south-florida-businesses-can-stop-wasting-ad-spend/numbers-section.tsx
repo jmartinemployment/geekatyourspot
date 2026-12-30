@@ -1,6 +1,24 @@
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import {
+  faChartPie,
+  faFilter,
+  faLayerGroup,
+  faMagnifyingGlass,
+  faSackDollar,
+  faScaleBalanced,
+} from "@fortawesome/free-solid-svg-icons";
 import { GlossaryLink } from "@/components/glossary/glossary-link";
 
 export default function NumbersSection() {
+  const points = [
+    { icon: faSackDollar, color: "text-[#C83803]", label: "Less Wasted Ad Spend" },
+    { icon: faChartPie, color: "text-white", label: "Real-Time Budget Shifts" },
+    { icon: faFilter, color: "text-[#BF5934]", label: "Exclusion-Driven Focus" },
+    { icon: faLayerGroup, color: "text-[#C83803]", label: "Tiered Funnel Creative" },
+    { icon: faScaleBalanced, color: "text-white", label: "Tied to Input Quality" },
+    { icon: faMagnifyingGlass, color: "text-[#BF5934]", label: "Requires Regular Audits" },
+  ];
+
   const body = (
     <>
       <p className="text-base text-white shadow-text pt-3">
@@ -80,7 +98,22 @@ export default function NumbersSection() {
               </h2>
               {body}
             </div>
-            <div className="col-span-5 flex items-center justify-center"></div>
+            <div className="col-span-5 flex items-center justify-center min-h-screen">
+              <ul className="flex flex-col items-center gap-8 text-center">
+                {points.map((point) => (
+                  <li key={point.label} className="flex flex-col items-center">
+                    <FontAwesomeIcon
+                      icon={point.icon}
+                      className={point.color}
+                      style={{ width: "5.5rem", height: "5.5rem" }}
+                    />
+                    <p className="pt-3 text-lg font-bold uppercase tracking-wide text-white shadow-text">
+                      {point.label}
+                    </p>
+                  </li>
+                ))}
+              </ul>
+            </div>
           </div>
         </div>
       </section>

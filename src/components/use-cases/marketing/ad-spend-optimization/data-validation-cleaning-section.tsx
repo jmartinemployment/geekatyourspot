@@ -1,6 +1,21 @@
 import Link from "next/link";
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import {
+  faTriangleExclamation,
+  faCheckDouble,
+  faFilter,
+  faPlug,
+  faArrowTrendUp,
+} from "@fortawesome/free-solid-svg-icons";
 
 export default function DataValidationCleaningSection() {
+  const points = [
+    { icon: faTriangleExclamation, color: "text-[#C83803]", label: "Early Anomaly Flags" },
+    { icon: faCheckDouble, color: "text-white", label: "Cross-Source Consistency" },
+    { icon: faFilter, color: "text-[#BF5934]", label: "Automated Data Cleaning" },
+    { icon: faPlug, color: "text-[#C83803]", label: "Ad Platform Integration" },
+    { icon: faArrowTrendUp, color: "text-white", label: "Improved Campaign ROI" },
+  ];
   const body = (idSuffix = "") => (
     <>
       <p className="pt-3 text-base font-normal text-white shadow-text">
@@ -111,7 +126,22 @@ export default function DataValidationCleaningSection() {
               </h2>
               {body("-lg")}
             </div>
-            <div className="col-span-5"></div>
+            <div className="col-span-5 flex items-center justify-center min-h-screen">
+              <ul className="flex flex-col items-center gap-8 text-center">
+                {points.map((point) => (
+                  <li key={point.label} className="flex flex-col items-center">
+                    <FontAwesomeIcon
+                      icon={point.icon}
+                      className={point.color}
+                      style={{ width: "5.5rem", height: "5.5rem" }}
+                    />
+                    <p className="pt-3 text-lg font-bold uppercase tracking-wide text-white shadow-text">
+                      {point.label}
+                    </p>
+                  </li>
+                ))}
+              </ul>
+            </div>
           </div>
         </div>
       </section>

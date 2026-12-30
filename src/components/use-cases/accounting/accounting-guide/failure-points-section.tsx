@@ -1,4 +1,21 @@
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import {
+  faReceipt,
+  faHourglassHalf,
+  faTriangleExclamation,
+  faInbox,
+  faCircleExclamation,
+} from "@fortawesome/free-solid-svg-icons";
+
 export default function FailurePointsSection() {
+  const points = [
+    { icon: faReceipt, color: "text-white", label: "1. Manual Friction Trap" },
+    { icon: faHourglassHalf, color: "text-[#0B162A]", label: "2. Delayed Visibility" },
+    { icon: faTriangleExclamation, color: "text-white", label: "3. Duplicates & Fraud" },
+    { icon: faInbox, color: "text-[#0B162A]", label: "4. Approval Bottleneck" },
+    { icon: faCircleExclamation, color: "text-white", label: "5. Fragile Spreadsheets" },
+  ];
+
   const body = (
     <>
       <p className="text-base text-white shadow-text pt-3">
@@ -116,7 +133,22 @@ export default function FailurePointsSection() {
               </h2>
               {body}
             </div>
-            <div className="col-span-5 flex items-center justify-center"></div>
+            <div className="col-span-5 flex items-center justify-center min-h-screen">
+              <ul className="flex flex-col items-center gap-8 text-center">
+                {points.map((point) => (
+                  <li key={point.label} className="flex flex-col items-center">
+                    <FontAwesomeIcon
+                      icon={point.icon}
+                      className={point.color}
+                      style={{ width: "5.5rem", height: "5.5rem" }}
+                    />
+                    <p className="pt-3 text-lg font-bold uppercase tracking-wide text-white shadow-text">
+                      {point.label}
+                    </p>
+                  </li>
+                ))}
+              </ul>
+            </div>
           </div>
         </div>
       </section>

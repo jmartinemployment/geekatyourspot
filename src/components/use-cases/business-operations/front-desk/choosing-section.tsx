@@ -1,4 +1,20 @@
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import {
+  faBullseye,
+  faComments,
+  faPhone,
+  faScaleBalanced,
+  faSliders,
+} from "@fortawesome/free-solid-svg-icons";
+
 export default function ChoosingSection() {
+  const points = [
+    { icon: faBullseye, color: "text-white", label: "Target Missed Contacts" },
+    { icon: faPhone, color: "text-[#0B162A]", label: "Voice First for Callers" },
+    { icon: faComments, color: "text-white", label: "Chat First for DMs" },
+    { icon: faScaleBalanced, color: "text-[#0B162A]", label: "One Platform or Two" },
+    { icon: faSliders, color: "text-white", label: "Control Human Involvement" },
+  ];
   const body = (idSuffix = "") => (
     <>
       <p className="pt-3 text-base font-normal text-white shadow-text">Start where your business loses the most contacts. If most new customers call you, and those calls go to voicemail while you are on a job, begin with the AI receptionist. If most of them message you on Instagram, WhatsApp, or your website, begin with the chatbot.</p>
@@ -31,7 +47,22 @@ export default function ChoosingSection() {
               </h2>
               {body("-lg")}
             </div>
-            <div className="col-span-5 flex items-center justify-center"></div>
+            <div className="col-span-5 flex items-center justify-center min-h-screen">
+              <ul className="flex flex-col items-center gap-8 text-center">
+                {points.map((point) => (
+                  <li key={point.label} className="flex flex-col items-center">
+                    <FontAwesomeIcon
+                      icon={point.icon}
+                      className={point.color}
+                      style={{ width: "5.5rem", height: "5.5rem" }}
+                    />
+                    <p className="pt-3 text-lg font-bold uppercase tracking-wide text-white shadow-text">
+                      {point.label}
+                    </p>
+                  </li>
+                ))}
+              </ul>
+            </div>
           </div>
         </div>
       </section>

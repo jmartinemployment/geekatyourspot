@@ -1,6 +1,22 @@
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import {
+  faChartBar,
+  faClock,
+  faArrowsRotate,
+  faDatabase,
+  faScaleBalanced,
+} from "@fortawesome/free-solid-svg-icons";
 import { GlossaryLink } from "@/components/glossary/glossary-link";
 
 export default function NumbersSection() {
+  const points = [
+    { icon: faChartBar, color: "text-[#C83803]", label: "30.63% vs. 20.73% Open Rate" },
+    { icon: faClock, color: "text-white", label: "Send-Time & Trigger Lift" },
+    { icon: faArrowsRotate, color: "text-[#BF5934]", label: "Repeatable Conversion Tracking" },
+    { icon: faDatabase, color: "text-[#C83803]", label: "Clean Data Still Required" },
+    { icon: faScaleBalanced, color: "text-white", label: "Multiplies Strategy, Not Fixes It" },
+  ];
+
   const body = (idSuffix = "") => (
     <>
       <p className="text-base text-white shadow-text pt-3">
@@ -95,7 +111,22 @@ export default function NumbersSection() {
               </h2>
               {body("-lg")}
             </div>
-            <div className="col-span-5 flex items-center justify-center"></div>
+            <div className="col-span-5 flex items-center justify-center min-h-screen">
+              <ul className="flex flex-col items-center gap-8 text-center">
+                {points.map((point) => (
+                  <li key={point.label} className="flex flex-col items-center">
+                    <FontAwesomeIcon
+                      icon={point.icon}
+                      className={point.color}
+                      style={{ width: "5.5rem", height: "5.5rem" }}
+                    />
+                    <p className="pt-3 text-lg font-bold uppercase tracking-wide text-white shadow-text">
+                      {point.label}
+                    </p>
+                  </li>
+                ))}
+              </ul>
+            </div>
           </div>
         </div>
       </section>

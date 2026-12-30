@@ -201,8 +201,8 @@ export const generateViewport = (): Viewport => ({
   userScalable: true,
   viewportFit: 'cover',
   themeColor: [
-    { media: '(prefers-color-scheme: light)', color: '#ffffff' },
-    { media: '(prefers-color-scheme: dark)', color: '#023059' },
+    { media: '(prefers-color-scheme: light)', color: '#cbcbcb' },
+    { media: '(prefers-color-scheme: dark)', color: '#0B162A' },
   ],
   colorScheme: 'light',
 });

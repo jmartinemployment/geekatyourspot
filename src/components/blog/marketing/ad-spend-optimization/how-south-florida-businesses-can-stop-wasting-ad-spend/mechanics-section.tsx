@@ -1,7 +1,25 @@
 import Link from "next/link";
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import {
+  faBullseye,
+  faClone,
+  faGears,
+  faShieldHalved,
+  faSliders,
+  faUserCheck,
+} from "@fortawesome/free-solid-svg-icons";
 import { GlossaryLink } from "@/components/glossary/glossary-link";
 
 export default function MechanicsSection() {
+  const points = [
+    { icon: faSliders, color: "text-white", label: "1. Live Budget Pacing" },
+    { icon: faBullseye, color: "text-[#0B162A]", label: "2. High-Intent Geo Targeting" },
+    { icon: faClone, color: "text-white", label: "3. Auto Creative Rotation" },
+    { icon: faShieldHalved, color: "text-[#0B162A]", label: "4. Bid & 404 Safety Rules" },
+    { icon: faUserCheck, color: "text-white", label: "5. CRM Scoring & Exclusions" },
+    { icon: faGears, color: "text-[#0B162A]", label: "6. Always-On Optimization" },
+  ];
+
   const body = (idSuffix = "") => (
     <>
       <p className="text-base text-white shadow-text pt-3">
@@ -77,7 +95,22 @@ export default function MechanicsSection() {
               </h2>
               {body("-lg")}
             </div>
-            <div className="col-span-5 flex items-center justify-center"></div>
+            <div className="col-span-5 flex items-center justify-center min-h-screen">
+              <ul className="flex flex-col items-center gap-8 text-center">
+                {points.map((point) => (
+                  <li key={point.label} className="flex flex-col items-center">
+                    <FontAwesomeIcon
+                      icon={point.icon}
+                      className={point.color}
+                      style={{ width: "5.5rem", height: "5.5rem" }}
+                    />
+                    <p className="pt-3 text-lg font-bold uppercase tracking-wide text-white shadow-text">
+                      {point.label}
+                    </p>
+                  </li>
+                ))}
+              </ul>
+            </div>
           </div>
         </div>
       </section>

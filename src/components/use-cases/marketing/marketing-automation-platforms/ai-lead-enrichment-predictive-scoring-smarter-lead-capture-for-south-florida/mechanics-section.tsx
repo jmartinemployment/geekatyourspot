@@ -1,7 +1,26 @@
 import Link from "next/link";
 import { GlossaryLink } from "@/components/glossary/glossary-link";
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import {
+  faArrowsRotate,
+  faBullseye,
+  faDatabase,
+  faEye,
+  faGauge,
+  faRoute,
+  faUserCheck,
+} from "@fortawesome/free-solid-svg-icons";
 
 export default function MechanicsSection() {
+  const points = [
+    { icon: faBullseye, color: "text-white", label: "1. Define objectives & KPIs" },
+    { icon: faDatabase, color: "text-[#0B162A]", label: "2. Audit & clean contact data" },
+    { icon: faEye, color: "text-white", label: "3. Identify anonymous visitors" },
+    { icon: faUserCheck, color: "text-[#0B162A]", label: "4. Enrich decision-maker dials" },
+    { icon: faGauge, color: "text-white", label: "5. Score leads by intent signals" },
+    { icon: faRoute, color: "text-[#0B162A]", label: "6. Route alerts & sync CRM" },
+    { icon: faArrowsRotate, color: "text-white", label: "7. Monitor, tune & scale" },
+  ];
   const body = (idSuffix = "") => (
     <>
       <p className="text-base text-white shadow-text pt-3">
@@ -53,7 +72,22 @@ export default function MechanicsSection() {
               </h2>
               {body("-lg")}
             </div>
-            <div className="col-span-5 flex items-center justify-center"></div>
+            <div className="col-span-5 flex items-center justify-center min-h-screen">
+              <ul className="flex flex-col items-center gap-8 text-center">
+                {points.map((point) => (
+                  <li key={point.label} className="flex flex-col items-center">
+                    <FontAwesomeIcon
+                      icon={point.icon}
+                      className={point.color}
+                      style={{ width: "5.5rem", height: "5.5rem" }}
+                    />
+                    <p className="pt-3 text-lg font-bold uppercase tracking-wide text-white shadow-text">
+                      {point.label}
+                    </p>
+                  </li>
+                ))}
+              </ul>
+            </div>
           </div>
         </div>
       </section>

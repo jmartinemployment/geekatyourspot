@@ -1,7 +1,22 @@
 import Link from "next/link";
 import { GlossaryLink } from "@/components/glossary/glossary-link";
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import {
+  faChartLine,
+  faDatabase,
+  faEnvelope,
+  faFilter,
+  faUserCheck,
+} from "@fortawesome/free-solid-svg-icons";
 
 export default function EmailCampaignsSection() {
+  const points = [
+    { icon: faEnvelope, color: "text-white", label: "Behavior-driven email sends" },
+    { icon: faFilter, color: "text-[#0B162A]", label: "Contact segmentation rules" },
+    { icon: faUserCheck, color: "text-white", label: "Human approval on sends" },
+    { icon: faDatabase, color: "text-[#0B162A]", label: "CRM field depth check" },
+    { icon: faChartLine, color: "text-white", label: "Verified open & lift metrics" },
+  ];
   const body = (idSuffix = "") => (
     <>
       <p className="text-base text-white shadow-text pt-3">
@@ -31,7 +46,22 @@ export default function EmailCampaignsSection() {
       <section className="min-h-screen bg-[#BF5934] text-white py-5 hidden lg:block">
         <div className="container">
           <div className="grid min-h-screen grid-cols-12 place-items-center gap-x-4">
-            <div className="col-span-5 flex items-center justify-center"></div>
+            <div className="col-span-5 flex items-center justify-center min-h-screen">
+              <ul className="flex flex-col items-center gap-8 text-center">
+                {points.map((point) => (
+                  <li key={point.label} className="flex flex-col items-center">
+                    <FontAwesomeIcon
+                      icon={point.icon}
+                      className={point.color}
+                      style={{ width: "5.5rem", height: "5.5rem" }}
+                    />
+                    <p className="pt-3 text-lg font-bold uppercase tracking-wide text-white shadow-text">
+                      {point.label}
+                    </p>
+                  </li>
+                ))}
+              </ul>
+            </div>
             <div className="col-span-7">
               <h2 id="ai-personalized-email-campaigns-send-the-right-message-lg" className="text-white lg:text-[3.5rem] leading-[0.95] font-black font-[var(--font-sora)] shadow-text">
                 AI Personalized Email Campaigns Send the Right Message

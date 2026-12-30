@@ -1,7 +1,23 @@
 import Link from "next/link";
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import {
+  faComments,
+  faGlobe,
+  faPhone,
+  faSitemap,
+  faWandMagicSparkles,
+} from "@fortawesome/free-solid-svg-icons";
 import { GlossaryLink } from "@/components/glossary/glossary-link";
 
 export default function MapLeadSourceSection() {
+  const points = [
+    { icon: faGlobe, color: "text-white", label: "Website forms & landing pages" },
+    { icon: faComments, color: "text-[#0B162A]", label: "Chatbots & social media DMs" },
+    { icon: faPhone, color: "text-white", label: "Inbound calls & email inquiries" },
+    { icon: faSitemap, color: "text-[#0B162A]", label: "Centralized CRM pipeline hub" },
+    { icon: faWandMagicSparkles, color: "text-white", label: "AI predictive lead intelligence" },
+  ];
+
   const body = (idSuffix = "") => (
     <>
       <p className="pt-3 text-base font-normal text-white shadow-text">
@@ -86,7 +102,21 @@ export default function MapLeadSourceSection() {
               </h2>
               {body("-lg")}
             </div>
-            <div className="col-span-5 flex items-center justify-center">
+            <div className="col-span-5 flex items-center justify-center min-h-screen">
+              <ul className="flex flex-col items-center gap-8 text-center">
+                {points.map((point) => (
+                  <li key={point.label} className="flex flex-col items-center">
+                    <FontAwesomeIcon
+                      icon={point.icon}
+                      className={point.color}
+                      style={{ width: "5.5rem", height: "5.5rem" }}
+                    />
+                    <p className="pt-3 text-lg font-bold uppercase tracking-wide text-white shadow-text">
+                      {point.label}
+                    </p>
+                  </li>
+                ))}
+              </ul>
             </div>
           </div>
         </div>

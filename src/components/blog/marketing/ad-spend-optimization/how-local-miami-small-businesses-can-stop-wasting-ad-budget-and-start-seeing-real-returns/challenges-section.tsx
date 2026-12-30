@@ -1,6 +1,21 @@
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import {
+  faEye,
+  faDatabase,
+  faCopy,
+  faScaleUnbalanced,
+  faRoute,
+} from "@fortawesome/free-solid-svg-icons";
 import { GlossaryLink } from "@/components/glossary/glossary-link";
 
 export default function ChallengesSection() {
+  const points = [
+    { icon: faEye, color: "text-white", label: "Dashboard Tunnel Vision" },
+    { icon: faDatabase, color: "text-[#0B162A]", label: "Fragmented Channel Data" },
+    { icon: faCopy, color: "text-white", label: "Double-Counted Conversions" },
+    { icon: faScaleUnbalanced, color: "text-[#0B162A]", label: "Surface-Metric Guesswork" },
+    { icon: faRoute, color: "text-white", label: "Clear Spend-to-Revenue Path" },
+  ];
   const body = () => (
     <>
       <p className="text-base text-white shadow-text pt-3">
@@ -65,6 +80,22 @@ export default function ChallengesSection() {
                 Why Most Small Businesses Don&rsquo;t Know Where Their Ad Dollars Are Going
               </h2>
               {body()}
+            </div>
+            <div className="col-span-5 flex items-center justify-center min-h-screen">
+              <ul className="flex flex-col items-center gap-8 text-center">
+                {points.map((point) => (
+                  <li key={point.label} className="flex flex-col items-center">
+                    <FontAwesomeIcon
+                      icon={point.icon}
+                      className={point.color}
+                      style={{ width: "5.5rem", height: "5.5rem" }}
+                    />
+                    <p className="pt-3 text-lg font-bold uppercase tracking-wide text-white shadow-text">
+                      {point.label}
+                    </p>
+                  </li>
+                ))}
+              </ul>
             </div>
           </div>
         </div>

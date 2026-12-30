@@ -1,6 +1,22 @@
 import Link from "next/link";
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import {
+  faHourglassHalf,
+  faTriangleExclamation,
+  faClock,
+  faCopy,
+  faFolderOpen,
+} from "@fortawesome/free-solid-svg-icons";
 
 export default function RealCostsSection() {
+  const points = [
+    { icon: faHourglassHalf, color: "text-white", label: "Wasted Labor Hours" },
+    { icon: faTriangleExclamation, color: "text-[#0B162A]", label: "Costly Data Entry Errors" },
+    { icon: faClock, color: "text-white", label: "Approval Delays & Late Fees" },
+    { icon: faCopy, color: "text-[#0B162A]", label: "Duplicate & Fraud Risks" },
+    { icon: faFolderOpen, color: "text-white", label: "Heavy Admin Burden" },
+  ];
+
   const body = (idSuffix = "") => (
     <>
       <p className="text-base text-white shadow-text pt-3">
@@ -53,7 +69,22 @@ export default function RealCostsSection() {
               </h2>
               {body("-lg")}
             </div>
-            <div className="col-span-5 flex items-center justify-center"></div>
+            <div className="col-span-5 flex items-center justify-center min-h-screen">
+              <ul className="flex flex-col items-center gap-8 text-center">
+                {points.map((point) => (
+                  <li key={point.label} className="flex flex-col items-center">
+                    <FontAwesomeIcon
+                      icon={point.icon}
+                      className={point.color}
+                      style={{ width: "5.5rem", height: "5.5rem" }}
+                    />
+                    <p className="pt-3 text-lg font-bold uppercase tracking-wide text-white shadow-text">
+                      {point.label}
+                    </p>
+                  </li>
+                ))}
+              </ul>
+            </div>
           </div>
         </div>
       </section>

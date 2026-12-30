@@ -1,7 +1,25 @@
 import Link from "next/link";
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import {
+  faArrowsRotate,
+  faChartLine,
+  faGears,
+  faNetworkWired,
+  faRobot,
+  faUserCheck,
+} from "@fortawesome/free-solid-svg-icons";
 import { GlossaryLink } from "@/components/glossary/glossary-link";
 
 export default function BestPracticesSection() {
+  const points = [
+    { icon: faUserCheck, color: "text-white", label: "Define ideal customer profile" },
+    { icon: faChartLine, color: "text-[#0B162A]", label: "Data-driven scoring criteria" },
+    { icon: faNetworkWired, color: "text-white", label: "Integrate diverse data sources" },
+    { icon: faArrowsRotate, color: "text-[#0B162A]", label: "Continuous model refinement" },
+    { icon: faRobot, color: "text-white", label: "Automate lead scoring processes" },
+    { icon: faGears, color: "text-[#0B162A]", label: "Streamline sales workflows" },
+  ];
+
   const body = (idSuffix = "") => (
     <>
       <p className="pt-3 text-base font-normal text-white shadow-text">
@@ -100,7 +118,21 @@ export default function BestPracticesSection() {
               </h2>
               {body("-lg")}
             </div>
-            <div className="col-span-5 flex items-center justify-center">
+            <div className="col-span-5 flex items-center justify-center min-h-screen">
+              <ul className="flex flex-col items-center gap-8 text-center">
+                {points.map((point) => (
+                  <li key={point.label} className="flex flex-col items-center">
+                    <FontAwesomeIcon
+                      icon={point.icon}
+                      className={point.color}
+                      style={{ width: "5.5rem", height: "5.5rem" }}
+                    />
+                    <p className="pt-3 text-lg font-bold uppercase tracking-wide text-white shadow-text">
+                      {point.label}
+                    </p>
+                  </li>
+                ))}
+              </ul>
             </div>
           </div>
         </div>

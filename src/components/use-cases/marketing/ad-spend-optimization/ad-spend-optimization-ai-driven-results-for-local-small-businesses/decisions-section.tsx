@@ -1,6 +1,21 @@
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import {
+  faBullseye,
+  faDatabase,
+  faShieldHalved,
+  faUserCheck,
+  faSackDollar,
+} from "@fortawesome/free-solid-svg-icons";
 import { GlossaryLink } from "@/components/glossary/glossary-link";
 
 export default function DecisionsSection() {
+  const points = [
+    { icon: faBullseye, color: "text-[#C83803]", label: "Verified Revenue Conversions" },
+    { icon: faDatabase, color: "text-white", label: "Trusted First-Party Data" },
+    { icon: faShieldHalved, color: "text-[#BF5934]", label: "Automated Spend Guardrails" },
+    { icon: faUserCheck, color: "text-[#C83803]", label: "Clear Approval Ownership" },
+    { icon: faSackDollar, color: "text-white", label: "Value Over Lead Volume" },
+  ];
   const body = () => (
     <>
       <p className="text-base text-white shadow-text pt-3">
@@ -79,6 +94,22 @@ export default function DecisionsSection() {
                 The Decisions That Are Made Early and Cannot Be Unmade
               </h2>
               {body()}
+            </div>
+            <div className="col-span-5 flex items-center justify-center min-h-screen">
+              <ul className="flex flex-col items-center gap-8 text-center">
+                {points.map((point) => (
+                  <li key={point.label} className="flex flex-col items-center">
+                    <FontAwesomeIcon
+                      icon={point.icon}
+                      className={point.color}
+                      style={{ width: "5.5rem", height: "5.5rem" }}
+                    />
+                    <p className="pt-3 text-lg font-bold uppercase tracking-wide text-white shadow-text">
+                      {point.label}
+                    </p>
+                  </li>
+                ))}
+              </ul>
             </div>
           </div>
         </div>

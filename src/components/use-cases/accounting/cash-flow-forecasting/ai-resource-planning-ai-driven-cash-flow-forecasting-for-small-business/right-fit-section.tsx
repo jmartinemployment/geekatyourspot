@@ -1,5 +1,21 @@
 
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import {
+  faScaleBalanced,
+  faTriangleExclamation,
+  faBan,
+  faHourglassHalf,
+  faBuilding,
+} from "@fortawesome/free-solid-svg-icons";
+
 export default function RightFitSection() {
+  const points = [
+    { icon: faScaleBalanced, color: "text-white", label: "Lean Operations Fit" },
+    { icon: faTriangleExclamation, color: "text-[#0B162A]", label: "Outgrown Spreadsheets" },
+    { icon: faBan, color: "text-white", label: "Fix Messy Books First" },
+    { icon: faHourglassHalf, color: "text-[#0B162A]", label: "Wait During Pivots" },
+    { icon: faBuilding, color: "text-white", label: "Multi-Site Consolidation" },
+  ];
   const body = (
     <>
       <p className="text-base text-white shadow-text pt-3">
@@ -85,7 +101,22 @@ export default function RightFitSection() {
               </h2>
               {body}
             </div>
-            <div className="col-span-5 flex items-center justify-center"></div>
+            <div className="col-span-5 flex items-center justify-center min-h-screen">
+              <ul className="flex flex-col items-center gap-8 text-center">
+                {points.map((point) => (
+                  <li key={point.label} className="flex flex-col items-center">
+                    <FontAwesomeIcon
+                      icon={point.icon}
+                      className={point.color}
+                      style={{ width: "5.5rem", height: "5.5rem" }}
+                    />
+                    <p className="pt-3 text-lg font-bold uppercase tracking-wide text-white shadow-text">
+                      {point.label}
+                    </p>
+                  </li>
+                ))}
+              </ul>
+            </div>
           </div>
         </div>
       </section>

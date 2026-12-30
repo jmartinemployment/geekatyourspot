@@ -1,7 +1,23 @@
 import Link from "next/link";
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import {
+  faWandMagicSparkles,
+  faBullseye,
+  faArrowsRotate,
+  faGauge,
+  faArrowTrendUp,
+} from "@fortawesome/free-solid-svg-icons";
 import { GlossaryLink } from "@/components/glossary/glossary-link";
 
 export default function DynamicCreativeOptimizationSection() {
+  const points = [
+    { icon: faWandMagicSparkles, color: "text-white", label: "Automated Ad Creation" },
+    { icon: faBullseye, color: "text-[#0B162A]", label: "Personalized Audience Delivery" },
+    { icon: faArrowsRotate, color: "text-white", label: "Automated Creative Testing" },
+    { icon: faGauge, color: "text-[#0B162A]", label: "Real-Time Performance Insights" },
+    { icon: faArrowTrendUp, color: "text-white", label: "Higher Conversion Rates" },
+  ];
+
   const body = (idSuffix = "") => (
     <>
       <p className="pt-3 text-base font-normal text-white shadow-text">
@@ -97,7 +113,22 @@ export default function DynamicCreativeOptimizationSection() {
               </h2>
               {body("-lg")}
             </div>
-            <div className="col-span-5"></div>
+            <div className="col-span-5 flex items-center justify-center min-h-screen">
+              <ul className="flex flex-col items-center gap-8 text-center">
+                {points.map((point) => (
+                  <li key={point.label} className="flex flex-col items-center">
+                    <FontAwesomeIcon
+                      icon={point.icon}
+                      className={point.color}
+                      style={{ width: "5.5rem", height: "5.5rem" }}
+                    />
+                    <p className="pt-3 text-lg font-bold uppercase tracking-wide text-white shadow-text">
+                      {point.label}
+                    </p>
+                  </li>
+                ))}
+              </ul>
+            </div>
           </div>
         </div>
       </section>

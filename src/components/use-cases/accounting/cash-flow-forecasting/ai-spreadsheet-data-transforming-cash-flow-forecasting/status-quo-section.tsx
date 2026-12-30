@@ -1,4 +1,21 @@
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import {
+  faClock,
+  faCircleExclamation,
+  faBan,
+  faTriangleExclamation,
+  faScaleUnbalanced,
+} from "@fortawesome/free-solid-svg-icons";
+
 export default function StatusQuoSection() {
+  const points = [
+    { icon: faClock, color: "text-white", label: "Lost Administrative Hours" },
+    { icon: faCircleExclamation, color: "text-[#0B162A]", label: "Costly Formula Mistakes" },
+    { icon: faBan, color: "text-white", label: "Delayed Financial Visibility" },
+    { icon: faTriangleExclamation, color: "text-[#0B162A]", label: "Elevated Cash Flow Risk" },
+    { icon: faScaleUnbalanced, color: "text-white", label: "Lost Strategic Agility" },
+  ];
+
   const body = (
     <>
       <p className="text-base text-white shadow-text pt-3">
@@ -53,7 +70,22 @@ export default function StatusQuoSection() {
       <section className="min-h-screen bg-[#025E73] text-white py-5 hidden lg:block">
         <div className="container">
           <div className="grid min-h-screen grid-cols-12 place-items-center gap-x-4">
-            <div className="col-span-5 flex items-center justify-center"></div>
+            <div className="col-span-5 flex items-center justify-center min-h-screen">
+              <ul className="flex flex-col items-center gap-8 text-center">
+                {points.map((point) => (
+                  <li key={point.label} className="flex flex-col items-center">
+                    <FontAwesomeIcon
+                      icon={point.icon}
+                      className={point.color}
+                      style={{ width: "5.5rem", height: "5.5rem" }}
+                    />
+                    <p className="pt-3 text-lg font-bold uppercase tracking-wide text-white shadow-text">
+                      {point.label}
+                    </p>
+                  </li>
+                ))}
+              </ul>
+            </div>
             <div className="col-span-7">
               <h2 id="the-cost-of-maintaining-the-status-quo-in-cash-flow-management-lg" className="text-white lg:text-[3.5rem] leading-[0.95] font-black font-[var(--font-sora)] shadow-text">
                 The Cost of Maintaining the Status Quo in Cash Flow Management

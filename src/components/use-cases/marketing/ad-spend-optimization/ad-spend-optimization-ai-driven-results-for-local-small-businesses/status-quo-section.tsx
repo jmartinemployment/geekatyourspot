@@ -1,7 +1,24 @@
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import {
+  faClock,
+  faTriangleExclamation,
+  faHourglassHalf,
+  faUserSlash,
+  faCircleExclamation,
+  faBan,
+} from "@fortawesome/free-solid-svg-icons";
 import { GlossaryLink } from "@/components/glossary/glossary-link";
 import Link from "next/link";
 
 export default function StatusQuoSection() {
+  const points = [
+    { icon: faClock, color: "text-white", label: "Manual Reporting Hours" },
+    { icon: faTriangleExclamation, color: "text-[#0B162A]", label: "Compounding Tracking Errors" },
+    { icon: faHourglassHalf, color: "text-white", label: "Delayed Budget Decisions" },
+    { icon: faUserSlash, color: "text-[#0B162A]", label: "Unowned Review Workflows" },
+    { icon: faCircleExclamation, color: "text-white", label: "Small-Team Operational Risk" },
+    { icon: faBan, color: "text-[#0B162A]", label: "Missed Growth Opportunity" },
+  ];
   const body = (idSuffix = "") => (
     <>
       <p className="text-base text-white shadow-text pt-3">
@@ -73,7 +90,22 @@ export default function StatusQuoSection() {
       <section className="min-h-screen bg-[#025E73] text-white py-5 hidden lg:block">
         <div className="container">
           <div className="grid min-h-screen grid-cols-12 place-items-center gap-x-4">
-            <div className="col-span-5 flex items-center justify-center"></div>
+            <div className="col-span-5 flex items-center justify-center min-h-screen">
+              <ul className="flex flex-col items-center gap-8 text-center">
+                {points.map((point) => (
+                  <li key={point.label} className="flex flex-col items-center">
+                    <FontAwesomeIcon
+                      icon={point.icon}
+                      className={point.color}
+                      style={{ width: "5.5rem", height: "5.5rem" }}
+                    />
+                    <p className="pt-3 text-lg font-bold uppercase tracking-wide text-white shadow-text">
+                      {point.label}
+                    </p>
+                  </li>
+                ))}
+              </ul>
+            </div>
             <div className="col-span-7">
               <h2 id="what-the-status-quo-costs-lg" className="text-white lg:text-[3.5rem] leading-[0.95] font-black font-[var(--font-sora)] shadow-text">
                 What the Status Quo Costs

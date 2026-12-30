@@ -1,6 +1,22 @@
 import Link from "next/link";
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import {
+  faScrewdriverWrench,
+  faPlug,
+  faSliders,
+  faRoute,
+  faUsers,
+} from "@fortawesome/free-solid-svg-icons";
 
 export default function CrucialEarlyDecisionsSection() {
+  const points = [
+    { icon: faScrewdriverWrench, color: "text-white", label: "Right Tool Selection" },
+    { icon: faPlug, color: "text-[#0B162A]", label: "System Integration" },
+    { icon: faSliders, color: "text-white", label: "Balanced Automation Scope" },
+    { icon: faRoute, color: "text-[#0B162A]", label: "Custom Approval Workflows" },
+    { icon: faUsers, color: "text-white", label: "Early Team Engagement" },
+  ];
+
   const body = (idSuffix = "") => (
     <>
       <p className="text-base text-white shadow-text pt-3">
@@ -62,7 +78,22 @@ export default function CrucialEarlyDecisionsSection() {
               </h2>
               {body("-lg")}
             </div>
-            <div className="col-span-5 flex items-center justify-center"></div>
+            <div className="col-span-5 flex items-center justify-center min-h-screen">
+              <ul className="flex flex-col items-center gap-8 text-center">
+                {points.map((point) => (
+                  <li key={point.label} className="flex flex-col items-center">
+                    <FontAwesomeIcon
+                      icon={point.icon}
+                      className={point.color}
+                      style={{ width: "5.5rem", height: "5.5rem" }}
+                    />
+                    <p className="pt-3 text-lg font-bold uppercase tracking-wide text-white shadow-text">
+                      {point.label}
+                    </p>
+                  </li>
+                ))}
+              </ul>
+            </div>
           </div>
         </div>
       </section>
