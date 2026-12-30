@@ -1,7 +1,22 @@
 import Image from "next/image";
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import {
+  faChartLine,
+  faBullseye,
+  faGaugeHigh,
+  faCoins,
+  faClipboardCheck,
+} from "@fortawesome/free-solid-svg-icons";
 import { GlossaryLink } from "@/components/glossary/glossary-link";
 
 export default function MeasuringSuccessRoiSection() {
+  const points = [
+    { icon: faChartLine, color: "text-white", label: "Track Conversion Rates" },
+    { icon: faBullseye, color: "text-[#0B162A]", label: "Set Clear SMART Goals" },
+    { icon: faGaugeHigh, color: "text-white", label: "Monitor Real-Time KPIs" },
+    { icon: faCoins, color: "text-[#0B162A]", label: "Calculate Cost Savings" },
+    { icon: faClipboardCheck, color: "text-white", label: "Align AI Metrics" },
+  ];
   const body = (idSuffix = "") => (
     <>
       <p className="pt-3 text-base font-normal text-white shadow-text">Small businesses often struggle with knowing if their AI marketing systems are delivering real value. Without clear
@@ -70,12 +85,26 @@ export default function MeasuringSuccessRoiSection() {
       <section className="min-h-screen bg-[#BF5934] text-white py-5 hidden lg:block">
         <div className="container">
           <div className="grid min-h-screen grid-cols-12 place-items-center gap-x-4">
-            <div className="col-span-5 flex items-center justify-center">
+            <div className="col-span-5 flex flex-col items-center justify-center gap-12 min-h-screen">
               <Image
                 width="460"
                 height="460"
                 src="/images/marketing/use-cases/ai-marketing-systems/ai-marketing-systems-pillar-h2-measuring-success-and-roi.avif"
                 alt="Magnifying glasses examine a rising bar chart surrounded by dollar coins, as marketing results are measured against spend." />
+              <ul className="flex flex-col items-center gap-8 text-center">
+                {points.map((point) => (
+                  <li key={point.label} className="flex flex-col items-center">
+                    <FontAwesomeIcon
+                      icon={point.icon}
+                      className={point.color}
+                      style={{ width: "5.5rem", height: "5.5rem" }}
+                    />
+                    <p className="pt-3 text-lg font-bold uppercase tracking-wide text-white shadow-text">
+                      {point.label}
+                    </p>
+                  </li>
+                ))}
+              </ul>
             </div>
             <div className="col-span-7">
               <h2 id="measuring-success-and-roi-lg" className="text-white lg:text-[3.5rem] leading-[0.95] font-black font-[var(--font-sora)] shadow-text">Measuring Success and ROI</h2>

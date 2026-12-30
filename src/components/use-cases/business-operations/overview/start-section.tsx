@@ -1,4 +1,21 @@
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import {
+  faPhone,
+  faDatabase,
+  faBullseye,
+  faChartLine,
+  faHandshake,
+} from "@fortawesome/free-solid-svg-icons";
+
 export default function StartSection() {
+  const points = [
+    { icon: faPhone, color: "text-white", label: "Fix Missed Calls" },
+    { icon: faDatabase, color: "text-[#0B162A]", label: "Clean Source Data" },
+    { icon: faBullseye, color: "text-white", label: "Highest ROI First" },
+    { icon: faChartLine, color: "text-[#0B162A]", label: "Measurable Results" },
+    { icon: faHandshake, color: "text-white", label: "Guided Consultation" },
+  ];
+
   const body = (idSuffix = "") => (
     <>
       <p className="pt-3 text-base font-normal text-white shadow-text">If calls go to voicemail and messages wait for hours, start with the front desk. It fixes the loss your customers can see, and you can measure the result in answered calls and booked appointments.</p>
@@ -31,7 +48,22 @@ export default function StartSection() {
               </h2>
               {body("-lg")}
             </div>
-            <div className="col-span-5 flex items-center justify-center"></div>
+            <div className="col-span-5 flex items-center justify-center min-h-screen">
+              <ul className="flex flex-col items-center gap-8 text-center">
+                {points.map((point) => (
+                  <li key={point.label} className="flex flex-col items-center">
+                    <FontAwesomeIcon
+                      icon={point.icon}
+                      className={point.color}
+                      style={{ width: "5.5rem", height: "5.5rem" }}
+                    />
+                    <p className="pt-3 text-lg font-bold uppercase tracking-wide text-white shadow-text">
+                      {point.label}
+                    </p>
+                  </li>
+                ))}
+              </ul>
+            </div>
           </div>
         </div>
       </section>

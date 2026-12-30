@@ -1,8 +1,23 @@
 import Link from "next/link";
 import Image from "next/image";
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import {
+  faRobot,
+  faLightbulb,
+  faUserCheck,
+  faEnvelope,
+  faCoins,
+} from "@fortawesome/free-solid-svg-icons";
 import { GlossaryLink } from "@/components/glossary/glossary-link";
 
 export default function IntroductionSection() {
+  const points = [
+    { icon: faRobot, color: "text-[#C83803]", label: "Automate Routine Tasks" },
+    { icon: faLightbulb, color: "text-white", label: "AI Content Generation" },
+    { icon: faUserCheck, color: "text-[#C83803]", label: "Predictive Lead Scoring" },
+    { icon: faEnvelope, color: "text-white", label: "Personalized Email Campaigns" },
+    { icon: faCoins, color: "text-[#C83803]", label: "Optimize Ad Spend" },
+  ];
   const body = (idSuffix = "") => (
     <>
       <p className="pt-3 text-base font-normal text-white shadow-text">Many small businesses struggle with the high costs and inefficiencies of traditional marketing methods. Manual
@@ -105,12 +120,26 @@ export default function IntroductionSection() {
               </h2>
               {body("-lg")}
             </div>
-            <div className="col-span-5 flex items-center justify-center">
+            <div className="col-span-5 flex flex-col items-center justify-center gap-12 min-h-screen">
               <Image
                 width="460"
                 height="460"
                 src="/images/marketing/use-cases/ai-marketing-systems/ai-marketing-systems-pillar-h2-introduction-to-ai-marketing-systems.avif"
                 alt="Icons show data collection, analysis and automation as the three steps of an AI marketing system, under the title Marketing." />
+              <ul className="flex flex-col items-center gap-8 text-center">
+                {points.map((point) => (
+                  <li key={point.label} className="flex flex-col items-center">
+                    <FontAwesomeIcon
+                      icon={point.icon}
+                      className={point.color}
+                      style={{ width: "5.5rem", height: "5.5rem" }}
+                    />
+                    <p className="pt-3 text-lg font-bold uppercase tracking-wide text-white shadow-text">
+                      {point.label}
+                    </p>
+                  </li>
+                ))}
+              </ul>
             </div>
           </div>
         </div>

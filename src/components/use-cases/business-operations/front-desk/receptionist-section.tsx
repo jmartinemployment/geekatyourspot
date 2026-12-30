@@ -1,7 +1,23 @@
 import Link from "next/link";
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import {
+  faPhone,
+  faListCheck,
+  faCalendarCheck,
+  faUserCheck,
+  faEnvelope,
+} from "@fortawesome/free-solid-svg-icons";
 import { GlossaryLink } from "@/components/glossary/glossary-link";
 
 export default function ReceptionistSection() {
+  const points = [
+    { icon: faPhone, color: "text-[#C83803]", label: "First-Ring Answer" },
+    { icon: faListCheck, color: "text-white", label: "Lead Qualification" },
+    { icon: faCalendarCheck, color: "text-[#C83803]", label: "Live Call Booking" },
+    { icon: faUserCheck, color: "text-white", label: "Smart Call Transfers" },
+    { icon: faEnvelope, color: "text-[#C83803]", label: "Written Call Summaries" },
+  ];
+
   const body = (idSuffix = "") => (
     <>
       <p className="pt-3 text-base font-normal text-white shadow-text">An AI receptionist answers every inbound call on the first ring and holds a natural conversation with the caller. It is not a phone tree. The caller says what they need in their own words, and the receptionist answers from your <GlossaryLink slug="knowledge-base" className="text-[#C83803] hover:underline">knowledge base</GlossaryLink>: your hours, your services, your service area, and the questions your staff already answer every day.</p>
@@ -48,7 +64,22 @@ export default function ReceptionistSection() {
               </h2>
               {body("-lg")}
             </div>
-            <div className="col-span-5 flex items-center justify-center"></div>
+            <div className="col-span-5 flex items-center justify-center min-h-screen">
+              <ul className="flex flex-col items-center gap-8 text-center">
+                {points.map((point) => (
+                  <li key={point.label} className="flex flex-col items-center">
+                    <FontAwesomeIcon
+                      icon={point.icon}
+                      className={point.color}
+                      style={{ width: "5.5rem", height: "5.5rem" }}
+                    />
+                    <p className="pt-3 text-lg font-bold uppercase tracking-wide text-white shadow-text">
+                      {point.label}
+                    </p>
+                  </li>
+                ))}
+              </ul>
+            </div>
           </div>
         </div>
       </section>

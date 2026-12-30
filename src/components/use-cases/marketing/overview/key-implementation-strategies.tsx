@@ -1,7 +1,22 @@
 import Image from "next/image";
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import {
+  faDatabase,
+  faSitemap,
+  faGears,
+  faPlug,
+  faUsers,
+} from "@fortawesome/free-solid-svg-icons";
 import { GlossaryLink } from "@/components/glossary/glossary-link";
 
 export default function KeyImplementationStrategiesSection() {
+  const points = [
+    { icon: faDatabase, color: "text-white", label: "Design Clean Data Models" },
+    { icon: faSitemap, color: "text-[#0B162A]", label: "Map Key Data Points" },
+    { icon: faGears, color: "text-white", label: "Configure Approval Workflows" },
+    { icon: faPlug, color: "text-[#0B162A]", label: "Seamless System Integration" },
+    { icon: faUsers, color: "text-white", label: "Guide Team Adoption" },
+  ];
   const body = (idSuffix = "") => (
     <>
       <p className="pt-3 text-base font-normal text-white shadow-text">Many small businesses face hurdles when trying to implement AI marketing systems. Without expert guidance, they
@@ -110,13 +125,27 @@ export default function KeyImplementationStrategiesSection() {
               </h2>
               {body("-lg")}
             </div>
-            <div className="col-span-5 flex items-center justify-center">
+            <div className="col-span-5 flex flex-col items-center justify-center gap-12 min-h-screen">
               <Image
                 width="460"
                 height="460"
                 src="/images/marketing/use-cases/ai-marketing-systems/ai-marketing-systems-pillar-h2-key-implementation-strategies1.avif"
                 alt="AI at the center of four implementation stages: planning, implementing, integration and monitoring"
                 loading="lazy" />
+              <ul className="flex flex-col items-center gap-8 text-center">
+                {points.map((point) => (
+                  <li key={point.label} className="flex flex-col items-center">
+                    <FontAwesomeIcon
+                      icon={point.icon}
+                      className={point.color}
+                      style={{ width: "5.5rem", height: "5.5rem" }}
+                    />
+                    <p className="pt-3 text-lg font-bold uppercase tracking-wide text-white shadow-text">
+                      {point.label}
+                    </p>
+                  </li>
+                ))}
+              </ul>
             </div>
           </div>
         </div>

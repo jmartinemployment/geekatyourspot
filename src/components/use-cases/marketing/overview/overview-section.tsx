@@ -1,8 +1,23 @@
 import Link from "next/link";
 import Image from "next/image";
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import {
+  faArrowsRotate,
+  faClock,
+  faRocket,
+  faGears,
+  faHandshake,
+} from "@fortawesome/free-solid-svg-icons";
 import { GlossaryLink } from "@/components/glossary/glossary-link";
 
 export default function OverviewSection() {
+  const points = [
+    { icon: faArrowsRotate, color: "text-[#C83803]", label: "Eliminate Manual Spreadsheets" },
+    { icon: faClock, color: "text-white", label: "Reclaim Precious Hours" },
+    { icon: faRocket, color: "text-[#C83803]", label: "Accelerate Campaign Deployment" },
+    { icon: faGears, color: "text-white", label: "Streamline Marketing Workflows" },
+    { icon: faHandshake, color: "text-[#C83803]", label: "Boost Customer Satisfaction" },
+  ];
   const body = (idSuffix = "") => (
     <>
       <p className="pt-3 text-base font-normal text-white shadow-text">In the bustling world of marketing, small businesses are often caught in a whirlwind of tasks: endless spreadsheets,
@@ -47,12 +62,26 @@ export default function OverviewSection() {
       <section className="min-h-screen bg-[#023059] text-white py-5 hidden lg:block">
         <div className="container">
           <div className="grid min-h-screen grid-cols-12 place-items-center gap-x-4">
-            <div className="col-span-5 flex items-center justify-center">
+            <div className="col-span-5 flex flex-col items-center justify-center gap-12 min-h-screen">
               <Image
                 width="460"
                 height="460"
                 src="/images/marketing/use-cases/ai-marketing-systems/ai-marketing-systems-0.avif"
                 alt="Transforming Marketing Chaos into Clarity" />
+              <ul className="flex flex-col items-center gap-8 text-center">
+                {points.map((point) => (
+                  <li key={point.label} className="flex flex-col items-center">
+                    <FontAwesomeIcon
+                      icon={point.icon}
+                      className={point.color}
+                      style={{ width: "5.5rem", height: "5.5rem" }}
+                    />
+                    <p className="pt-3 text-lg font-bold uppercase tracking-wide text-white shadow-text">
+                      {point.label}
+                    </p>
+                  </li>
+                ))}
+              </ul>
             </div>
             <div className="col-span-7">
               <h2 id="transforming-marketing-challenges-into-opportunities-lg" className="text-white lg:text-[3.5rem] leading-[0.95] font-black font-[var(--font-sora)] shadow-text">

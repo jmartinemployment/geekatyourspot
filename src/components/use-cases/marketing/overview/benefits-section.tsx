@@ -1,8 +1,23 @@
 import Link from "next/link";
 import Image from "next/image";
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import {
+  faFilter,
+  faChartPie,
+  faHeadset,
+  faBolt,
+  faPlug,
+} from "@fortawesome/free-solid-svg-icons";
 import { GlossaryLink } from "@/components/glossary/glossary-link";
 
 export default function BenefitsSection() {
+  const points = [
+    { icon: faFilter, color: "text-[#C83803]", label: "Automated Customer Segmentation" },
+    { icon: faChartPie, color: "text-white", label: "Predictive Behavior Analytics" },
+    { icon: faHeadset, color: "text-[#C83803]", label: "24/7 Automated Support" },
+    { icon: faBolt, color: "text-white", label: "Real-Time Campaign Optimization" },
+    { icon: faPlug, color: "text-[#C83803]", label: "Unified CRM Integration" },
+  ];
   const body = (idSuffix = "") => (
     <>
       <p className="pt-3 text-base font-normal text-white shadow-text">
@@ -149,12 +164,26 @@ export default function BenefitsSection() {
       <section className="min-h-screen bg-[#025E73] text-white py-5 hidden lg:block">
         <div className="container">
           <div className="grid min-h-screen grid-cols-12 place-items-center gap-x-4">
-            <div className="col-span-5 flex items-center justify-center">
+            <div className="col-span-5 flex flex-col items-center justify-center gap-12 min-h-screen">
               <Image
                 width="460"
                 height="460"
                 src="/images/marketing/use-cases/ai-marketing-systems/ai-marketing-systems-pillar-h2-benefits-of-ai-marketing-for-small-businesses.avif"
                 alt="Benefits of AI Marketing for Small Businesses" />
+              <ul className="flex flex-col items-center gap-8 text-center">
+                {points.map((point) => (
+                  <li key={point.label} className="flex flex-col items-center">
+                    <FontAwesomeIcon
+                      icon={point.icon}
+                      className={point.color}
+                      style={{ width: "5.5rem", height: "5.5rem" }}
+                    />
+                    <p className="pt-3 text-lg font-bold uppercase tracking-wide text-white shadow-text">
+                      {point.label}
+                    </p>
+                  </li>
+                ))}
+              </ul>
             </div>
             <div className="col-span-7">
               <h2 id="benefits-of-ai-marketing-for-small-businesses-lg" className="text-white lg:text-[3.5rem] leading-[0.95] font-black font-[var(--font-sora)] shadow-text">

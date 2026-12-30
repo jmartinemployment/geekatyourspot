@@ -1,4 +1,21 @@
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import {
+  faTriangleExclamation,
+  faFilter,
+  faArrowsRotate,
+  faSitemap,
+  faShieldHalved,
+} from "@fortawesome/free-solid-svg-icons";
+
 export default function WithoutItSection() {
+  const points = [
+    { icon: faTriangleExclamation, color: "text-[#C83803]", label: "Silent Data Gaps" },
+    { icon: faFilter, color: "text-white", label: "Broken Automations" },
+    { icon: faArrowsRotate, color: "text-[#C83803]", label: "Duplicate Outreach" },
+    { icon: faSitemap, color: "text-white", label: "Undetected Schema Drift" },
+    { icon: faShieldHalved, color: "text-[#C83803]", label: "Compounded AI Errors" },
+  ];
+
   const body = (idSuffix = "") => (
     <>
       <p className="pt-3 text-base font-normal text-white shadow-text">Most data problems are invisible until they surface as business problems. Your CRM sends a follow-up to a contact whose record was partially overwritten. Your reporting dashboard shows revenue that is off because two systems used different date formats. Your AI scheduling tool double-books because availability data from one calendar never synced correctly. None of these trigger an error message — they just quietly produce wrong outcomes.</p>
@@ -36,7 +53,22 @@ export default function WithoutItSection() {
               </h2>
               {body("-lg")}
             </div>
-            <div className="col-span-5 flex items-center justify-center"></div>
+            <div className="col-span-5 flex items-center justify-center min-h-screen">
+              <ul className="flex flex-col items-center gap-8 text-center">
+                {points.map((point) => (
+                  <li key={point.label} className="flex flex-col items-center">
+                    <FontAwesomeIcon
+                      icon={point.icon}
+                      className={point.color}
+                      style={{ width: "5.5rem", height: "5.5rem" }}
+                    />
+                    <p className="pt-3 text-lg font-bold uppercase tracking-wide text-white shadow-text">
+                      {point.label}
+                    </p>
+                  </li>
+                ))}
+              </ul>
+            </div>
           </div>
         </div>
       </section>

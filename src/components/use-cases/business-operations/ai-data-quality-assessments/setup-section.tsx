@@ -1,4 +1,21 @@
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import {
+  faMagnifyingGlass,
+  faPlug,
+  faListCheck,
+  faBolt,
+  faWrench,
+} from "@fortawesome/free-solid-svg-icons";
+
 export default function SetupSection() {
+  const points = [
+    { icon: faMagnifyingGlass, color: "text-white", label: "Source Data Audit" },
+    { icon: faPlug, color: "text-[#0B162A]", label: "Connect Monitoring" },
+    { icon: faListCheck, color: "text-white", label: "Custom Check Rules" },
+    { icon: faBolt, color: "text-[#0B162A]", label: "Instant Failure Alerts" },
+    { icon: faWrench, color: "text-white", label: "Clear Issue Fixes" },
+  ];
+
   const body = (idSuffix = "") => (
     <>
       <p className="pt-3 text-base font-normal text-white shadow-text">Setting up data quality monitoring starts with an audit of your current data sources — what systems you have, how they connect, and where data moves between them. From that audit we identify the points where data is most likely to degrade: import jobs that run overnight, integrations that sync on a schedule, and manual entry fields where formatting varies.</p>
@@ -32,7 +49,22 @@ export default function SetupSection() {
               </h2>
               {body("-lg")}
             </div>
-            <div className="col-span-5 flex items-center justify-center"></div>
+            <div className="col-span-5 flex items-center justify-center min-h-screen">
+              <ul className="flex flex-col items-center gap-8 text-center">
+                {points.map((point) => (
+                  <li key={point.label} className="flex flex-col items-center">
+                    <FontAwesomeIcon
+                      icon={point.icon}
+                      className={point.color}
+                      style={{ width: "5.5rem", height: "5.5rem" }}
+                    />
+                    <p className="pt-3 text-lg font-bold uppercase tracking-wide text-white shadow-text">
+                      {point.label}
+                    </p>
+                  </li>
+                ))}
+              </ul>
+            </div>
           </div>
         </div>
       </section>
