@@ -1,6 +1,15 @@
 import { GlossaryLink } from "@/components/glossary/glossary-link";
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import { faTriangleExclamation, faPhone, faComments, faCalendarCheck, faClock } from "@fortawesome/free-solid-svg-icons";
 
 export default function ChallengesSection() {
+  const points = [
+    { icon: faTriangleExclamation, color: "text-[#C83803]", label: "Siloed Channel Inboxes" },
+    { icon: faPhone, color: "text-white", label: "Missed Calls & Voicemails" },
+    { icon: faComments, color: "text-[#C83803]", label: "Inconsistent Staff Replies" },
+    { icon: faCalendarCheck, color: "text-white", label: "Slow Manual Booking" },
+    { icon: faClock, color: "text-[#C83803]", label: "Lost Hot Leads" },
+  ];
   const body = (
     <>
       <p className="text-base text-white shadow-text pt-3">
@@ -73,7 +82,22 @@ export default function ChallengesSection() {
               </h2>
               {body}
             </div>
-            <div className="col-span-5 flex items-center justify-center"></div>
+            <div className="col-span-5 flex items-center justify-center min-h-screen">
+              <ul className="flex flex-col items-center gap-8 text-center">
+                {points.map((point) => (
+                  <li key={point.label} className="flex flex-col items-center">
+                    <FontAwesomeIcon
+                      icon={point.icon}
+                      className={point.color}
+                      style={{ width: "5.5rem", height: "5.5rem" }}
+                    />
+                    <p className="pt-3 text-lg font-bold uppercase tracking-wide text-white shadow-text">
+                      {point.label}
+                    </p>
+                  </li>
+                ))}
+              </ul>
+            </div>
           </div>
         </div>
       </section>

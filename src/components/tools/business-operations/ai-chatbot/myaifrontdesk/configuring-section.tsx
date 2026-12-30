@@ -1,6 +1,15 @@
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import { faCogs, faListCheck, faBell, faEnvelope, faPlug } from "@fortawesome/free-solid-svg-icons";
 import { GlossaryLink } from "@/components/glossary/glossary-link";
 
 export default function ConfiguringSection() {
+  const points = [
+    { icon: faCogs, color: "text-[#C83803]", label: "No-Code Rule Setup" },
+    { icon: faListCheck, color: "text-white", label: "Custom Qualification Flows" },
+    { icon: faBell, color: "text-[#C83803]", label: "Priority Audio Alerts" },
+    { icon: faEnvelope, color: "text-white", label: "Automated Follow-Up Sequences" },
+    { icon: faPlug, color: "text-[#C83803]", label: "Direct CRM Enrichment" },
+  ];
   const body = (
     <>
       <p className="text-base text-white shadow-text pt-3">
@@ -90,7 +99,22 @@ export default function ConfiguringSection() {
               </h2>
               {body}
             </div>
-            <div className="col-span-5 flex items-center justify-center"></div>
+            <div className="col-span-5 flex items-center justify-center min-h-screen">
+              <ul className="flex flex-col items-center gap-8 text-center">
+                {points.map((point) => (
+                  <li key={point.label} className="flex flex-col items-center">
+                    <FontAwesomeIcon
+                      icon={point.icon}
+                      className={point.color}
+                      style={{ width: "5.5rem", height: "5.5rem" }}
+                    />
+                    <p className="pt-3 text-lg font-bold uppercase tracking-wide text-white shadow-text">
+                      {point.label}
+                    </p>
+                  </li>
+                ))}
+              </ul>
+            </div>
           </div>
         </div>
       </section>

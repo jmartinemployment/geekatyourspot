@@ -1,6 +1,16 @@
 import Link from "next/link";
 import { GlossaryLink } from "@/components/glossary/glossary-link";
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import { faUserCheck, faCogs, faCoins, faPlug, faTriangleExclamation } from "@fortawesome/free-solid-svg-icons";
+
 export default function RightFitSection() {
+  const points = [
+    { icon: faUserCheck, color: "text-[#C83803]", label: "Social-Driven Businesses" },
+    { icon: faCogs, color: "text-white", label: "Visual No-Code Builder" },
+    { icon: faCoins, color: "text-[#C83803]", label: "Accessible $14/mo Start" },
+    { icon: faPlug, color: "text-white", label: "Sheets & CRM Ready" },
+    { icon: faTriangleExclamation, color: "text-[#C83803]", label: "Not A Web Helpdesk" },
+  ];
   const body = (idSuffix = "") => (
     <>
       <p className="text-base text-white shadow-text pt-3">
@@ -86,7 +96,22 @@ export default function RightFitSection() {
       <section className="min-h-screen bg-[#023059] text-white py-5 hidden lg:block">
         <div className="container">
           <div className="grid min-h-screen grid-cols-12 place-items-center gap-x-4">
-            <div className="col-span-5 flex items-center justify-center"></div>
+            <div className="col-span-5 flex items-center justify-center min-h-screen">
+              <ul className="flex flex-col items-center gap-8 text-center">
+                {points.map((point) => (
+                  <li key={point.label} className="flex flex-col items-center">
+                    <FontAwesomeIcon
+                      icon={point.icon}
+                      className={point.color}
+                      style={{ width: "5.5rem", height: "5.5rem" }}
+                    />
+                    <p className="pt-3 text-lg font-bold uppercase tracking-wide text-white shadow-text">
+                      {point.label}
+                    </p>
+                  </li>
+                ))}
+              </ul>
+            </div>
             <div className="col-span-7">
               <h2 id="is-manychat-right-for-your-business-who-it-fits-and-who-should-look-elsewhere-lg" className="text-white lg:text-[3.5rem] leading-[0.95] font-black font-[var(--font-sora)] shadow-text">
                 Is Manychat Right for Your Business? Who It Fits and Who Should Look Elsewhere
