@@ -1,7 +1,22 @@
 import Link from "next/link";
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import {
+  faUserCheck,
+  faBullseye,
+  faShieldHalved,
+  faBolt,
+  faCalendarCheck,
+} from "@fortawesome/free-solid-svg-icons";
 import { GlossaryLink } from "@/components/glossary/glossary-link";
 
 export default function RightFitSection() {
+  const points = [
+    { icon: faUserCheck, color: "text-[#C83803]", label: "Built for Small Teams" },
+    { icon: faBullseye, color: "text-white", label: "Local Ad Focus" },
+    { icon: faShieldHalved, color: "text-[#C83803]", label: "Brand Kit Control" },
+    { icon: faBolt, color: "text-white", label: "Fast Creative Testing" },
+    { icon: faCalendarCheck, color: "text-[#C83803]", label: "Book Free Consultation" },
+  ];
   const body = (idSuffix = "") => (
     <>
       <p className="text-base text-white shadow-text pt-3">
@@ -78,7 +93,22 @@ export default function RightFitSection() {
       <section className="min-h-screen bg-[#023059] text-white py-5 hidden lg:block">
         <div className="container">
           <div className="grid min-h-screen grid-cols-12 place-items-center gap-x-4">
-            <div className="col-span-5 flex items-center justify-center"></div>
+            <div className="col-span-5 flex items-center justify-center min-h-screen">
+              <ul className="flex flex-col items-center gap-8 text-center">
+                {points.map((point) => (
+                  <li key={point.label} className="flex flex-col items-center">
+                    <FontAwesomeIcon
+                      icon={point.icon}
+                      className={point.color}
+                      style={{ width: "5.5rem", height: "5.5rem" }}
+                    />
+                    <p className="pt-3 text-lg font-bold uppercase tracking-wide text-white shadow-text">
+                      {point.label}
+                    </p>
+                  </li>
+                ))}
+              </ul>
+            </div>
             <div className="col-span-7">
               <h2 id="who-adcreative-is-built-for-who-should-look-elsewhere-and-the-next-step-for-south-florida-small-businesses-lg" className="text-white lg:text-[3.5rem] leading-[0.95] font-black font-[var(--font-sora)] shadow-text">
                 Who AdCreative is built for, who should look elsewhere, and the next step for South Florida small businesses

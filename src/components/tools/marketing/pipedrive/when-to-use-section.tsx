@@ -1,4 +1,14 @@
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import { faUsers, faListCheck, faFilter, faClock, faChartLine } from "@fortawesome/free-solid-svg-icons";
+
 export default function WhenToUseSection() {
+  const points = [
+    { icon: faUsers, color: "text-white", label: "Small & Mid-Size Teams" },
+    { icon: faListCheck, color: "text-[#0B162A]", label: "Eliminate Manual Sorting" },
+    { icon: faFilter, color: "text-white", label: "Clear Pipeline Stages" },
+    { icon: faClock, color: "text-[#0B162A]", label: "Faster Rep Adoption" },
+    { icon: faChartLine, color: "text-white", label: "Higher Close Rates" },
+  ];
   const body = (
     <>
       <p className="pt-3 text-base font-normal text-white shadow-text">Pipedrive is an excellent choice for small to medium-sized teams looking to enhance their sales process with AI-powered lead scoring. It offers a straightforward interface and robust functionality to prioritize high-potential leads without the overhead of enterprise CRM suites.</p>
@@ -27,7 +37,22 @@ export default function WhenToUseSection() {
               <h2 className="text-white lg:text-[3.5rem] leading-[0.95] font-black font-[var(--font-sora)] shadow-text" id="when-to-use-lg">When to Use</h2>
               {body}
             </div>
-            <div className="col-span-5 flex items-center justify-center"></div>
+            <div className="col-span-5 flex items-center justify-center min-h-screen">
+              <ul className="flex flex-col items-center gap-8 text-center">
+                {points.map((point) => (
+                  <li key={point.label} className="flex flex-col items-center">
+                    <FontAwesomeIcon
+                      icon={point.icon}
+                      className={point.color}
+                      style={{ width: "5.5rem", height: "5.5rem" }}
+                    />
+                    <p className="pt-3 text-lg font-bold uppercase tracking-wide text-white shadow-text">
+                      {point.label}
+                    </p>
+                  </li>
+                ))}
+              </ul>
+            </div>
           </div>
         </div>
       </section>

@@ -1,5 +1,14 @@
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import { faWandMagicSparkles, faCalendarCheck, faPlug, faMagnifyingGlass, faChartLine } from "@fortawesome/free-solid-svg-icons";
 import { GlossaryLink } from "@/components/glossary/glossary-link";
 export default function KeyCapabilitiesSection() {
+  const points = [
+    { icon: faWandMagicSparkles, color: "text-[#C83803]", label: "AI Format Conversion" },
+    { icon: faCalendarCheck, color: "text-white", label: "Automated Scheduling" },
+    { icon: faPlug, color: "text-[#C83803]", label: "Platform Integrations" },
+    { icon: faMagnifyingGlass, color: "text-white", label: "Content Discovery" },
+    { icon: faChartLine, color: "text-[#C83803]", label: "Performance Analytics" },
+  ];
   return (
     <section className="min-h-screen bg-[#024059] text-white py-5">
       <div className="container">
@@ -15,7 +24,22 @@ export default function KeyCapabilitiesSection() {
               <li>Analytics and Insights: The platform provides analytics tools to track the performance of repurposed content. These insights help businesses understand which formats and channels are most effective, allowing for <GlossaryLink slug="analytics">data-driven</GlossaryLink> decisions in future content strategies.</li>
             </ul>
           </div>
-          <div className="col-span-5 flex items-center justify-center"></div>
+          <div className="col-span-5 flex items-center justify-center min-h-screen">
+            <ul className="flex flex-col items-center gap-8 text-center">
+              {points.map((point) => (
+                <li key={point.label} className="flex flex-col items-center">
+                  <FontAwesomeIcon
+                    icon={point.icon}
+                    className={point.color}
+                    style={{ width: "5.5rem", height: "5.5rem" }}
+                  />
+                  <p className="pt-3 text-lg font-bold uppercase tracking-wide text-white shadow-text">
+                    {point.label}
+                  </p>
+                </li>
+              ))}
+            </ul>
+          </div>
         </div>
       </div>
     </section>

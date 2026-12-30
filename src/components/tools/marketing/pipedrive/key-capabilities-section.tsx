@@ -1,5 +1,14 @@
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import { faChartLine, faPlug, faSliders, faSitemap, faBolt } from "@fortawesome/free-solid-svg-icons";
 import { GlossaryLink } from "@/components/glossary/glossary-link";
 export default function KeyCapabilitiesSection() {
+  const points = [
+    { icon: faChartLine, color: "text-[#C83803]", label: "AI Lead Scoring" },
+    { icon: faPlug, color: "text-white", label: "Seamless Data Sync" },
+    { icon: faSliders, color: "text-[#C83803]", label: "Custom Score Weights" },
+    { icon: faSitemap, color: "text-white", label: "Visual Pipelines" },
+    { icon: faBolt, color: "text-[#C83803]", label: "Workflow Automation" },
+  ];
   const body = (
     <>
       <p className="pt-3 text-base font-normal text-white shadow-text">Pipedrive leverages AI to enhance lead scoring, helping businesses streamline sales processes and focus on high-potential leads. By automating scoring, it reduces manual errors and ensures sales teams prioritize effectively. Here are key capabilities that can transform your lead management strategy.</p>
@@ -32,7 +41,22 @@ export default function KeyCapabilitiesSection() {
               <h2 className="text-white lg:text-[3.5rem] leading-[0.95] font-black font-[var(--font-sora)] shadow-text" id="key-capabilities-lg">Key Capabilities</h2>
               {body}
             </div>
-            <div className="col-span-5 flex items-center justify-center"></div>
+            <div className="col-span-5 flex items-center justify-center min-h-screen">
+              <ul className="flex flex-col items-center gap-8 text-center">
+                {points.map((point) => (
+                  <li key={point.label} className="flex flex-col items-center">
+                    <FontAwesomeIcon
+                      icon={point.icon}
+                      className={point.color}
+                      style={{ width: "5.5rem", height: "5.5rem" }}
+                    />
+                    <p className="pt-3 text-lg font-bold uppercase tracking-wide text-white shadow-text">
+                      {point.label}
+                    </p>
+                  </li>
+                ))}
+              </ul>
+            </div>
           </div>
         </div>
       </section>

@@ -1,6 +1,21 @@
 import { GlossaryLink } from "@/components/glossary/glossary-link";
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import {
+  faCogs,
+  faFilter,
+  faBolt,
+  faChartLine,
+  faSitemap,
+} from "@fortawesome/free-solid-svg-icons";
 
 export default function HowItWorksSection() {
+  const points = [
+    { icon: faCogs, color: "text-white", label: "Nested Rule Conditions" },
+    { icon: faFilter, color: "text-[#0B162A]", label: "Multi-Day Trend Windows" },
+    { icon: faBolt, color: "text-white", label: "Auto-Pause Weak Ads" },
+    { icon: faChartLine, color: "text-[#0B162A]", label: "Gradual Budget Scaling" },
+    { icon: faSitemap, color: "text-white", label: "Cross-Account Rule Sync" },
+  ];
   const body = (idSuffix = "") => (
     <>
       <p className="text-base text-white shadow-text pt-3">
@@ -86,6 +101,22 @@ export default function HowItWorksSection() {
                 How Bir automates ad optimization across every campaign and account
               </h2>
               {body("-lg")}
+            </div>
+            <div className="col-span-5 flex items-center justify-center min-h-screen">
+              <ul className="flex flex-col items-center gap-8 text-center">
+                {points.map((point) => (
+                  <li key={point.label} className="flex flex-col items-center">
+                    <FontAwesomeIcon
+                      icon={point.icon}
+                      className={point.color}
+                      style={{ width: "5.5rem", height: "5.5rem" }}
+                    />
+                    <p className="pt-3 text-lg font-bold uppercase tracking-wide text-white shadow-text">
+                      {point.label}
+                    </p>
+                  </li>
+                ))}
+              </ul>
             </div>
           </div>
         </div>

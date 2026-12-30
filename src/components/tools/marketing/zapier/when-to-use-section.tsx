@@ -1,5 +1,14 @@
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import { faGaugeHigh, faCoins, faBullhorn, faSitemap, faArrowsRotate } from "@fortawesome/free-solid-svg-icons";
 import { GlossaryLink } from "@/components/glossary/glossary-link";
 export default function WhenToUseSection() {
+  const points = [
+    { icon: faGaugeHigh, color: "text-white", label: "High Content Volume" },
+    { icon: faCoins, color: "text-[#0B162A]", label: "Lean Team Resources" },
+    { icon: faBullhorn, color: "text-white", label: "Brand Consistency" },
+    { icon: faSitemap, color: "text-[#0B162A]", label: "Complex Workflows" },
+    { icon: faArrowsRotate, color: "text-white", label: "Extend Asset Life" },
+  ];
   return (
     <section className="min-h-screen bg-[#8C4E2A] text-white py-5">
       <div className="container">
@@ -14,7 +23,22 @@ export default function WhenToUseSection() {
             </ul>
             <p className="pt-3 text-base font-normal text-white shadow-text">In summary, Zapier is a versatile tool that supports AI <GlossaryLink slug="content-repurposing" className="text-[#0B162A] hover:underline">content repurposing</GlossaryLink> by automating the transformation and distribution of content. It is particularly useful for businesses aiming to extend the reach and impact of their content without the need for constant new production. By integrating with tools like Jasper AI and Copy.ai, Zapier ensures that content remains relevant and engaging across all platforms.</p>
           </div>
-          <div className="col-span-5 flex items-center justify-center"></div>
+          <div className="col-span-5 flex items-center justify-center min-h-screen">
+            <ul className="flex flex-col items-center gap-8 text-center">
+              {points.map((point) => (
+                <li key={point.label} className="flex flex-col items-center">
+                  <FontAwesomeIcon
+                    icon={point.icon}
+                    className={point.color}
+                    style={{ width: "5.5rem", height: "5.5rem" }}
+                  />
+                  <p className="pt-3 text-lg font-bold uppercase tracking-wide text-white shadow-text">
+                    {point.label}
+                  </p>
+                </li>
+              ))}
+            </ul>
+          </div>
         </div>
       </div>
     </section>

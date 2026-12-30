@@ -1,6 +1,22 @@
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import {
+  faScaleBalanced,
+  faDatabase,
+  faRobot,
+  faCogs,
+  faChartLine,
+} from "@fortawesome/free-solid-svg-icons";
 import Link from "next/link";
 
 export default function ComparingSection() {
+
+  const points = [
+    { icon: faScaleBalanced, color: "text-white", label: "Side-By-Side Capability" },
+    { icon: faDatabase, color: "text-[#0B162A]", label: "Contact vs Account Depth" },
+    { icon: faRobot, color: "text-white", label: "Predictive AI Precision" },
+    { icon: faCogs, color: "text-[#0B162A]", label: "Workflow Automation Scope" },
+    { icon: faChartLine, color: "text-white", label: "Total Cost Efficiency" },
+  ];
   const body = (idSuffix = "") => (
     <>
       <p className="text-base text-white shadow-text pt-3">
@@ -99,7 +115,22 @@ export default function ComparingSection() {
               </h2>
               {body("-lg")}
             </div>
-            <div className="col-span-5 flex items-center justify-center"></div>
+            <div className="col-span-5 flex items-center justify-center min-h-screen">
+              <ul className="flex flex-col items-center gap-8 text-center">
+                {points.map((point) => (
+                  <li key={point.label} className="flex flex-col items-center">
+                    <FontAwesomeIcon
+                      icon={point.icon}
+                      className={point.color}
+                      style={{ width: "5.5rem", height: "5.5rem" }}
+                    />
+                    <p className="pt-3 text-lg font-bold uppercase tracking-wide text-white shadow-text">
+                      {point.label}
+                    </p>
+                  </li>
+                ))}
+              </ul>
+            </div>
           </div>
         </div>
       </section>

@@ -1,5 +1,21 @@
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import {
+  faBolt,
+  faRobot,
+  faArrowsRotate,
+  faComments,
+  faClock,
+} from "@fortawesome/free-solid-svg-icons";
 import { GlossaryLink } from "@/components/glossary/glossary-link";
+
 export default function TransformsSection() {
+  const points = [
+    { icon: faBolt, color: "text-[#C83803]", label: "Drafts in Seconds" },
+    { icon: faRobot, color: "text-white", label: "Content Agent Studio" },
+    { icon: faArrowsRotate, color: "text-[#C83803]", label: "Multi-Channel Repurpose" },
+    { icon: faComments, color: "text-white", label: "Fact-Grounded Voice" },
+    { icon: faClock, color: "text-[#C83803]", label: "Reclaim Your Workday" },
+  ];
   const body = (
     <>
       <p className="text-base text-white shadow-text pt-3">
@@ -77,7 +93,22 @@ export default function TransformsSection() {
       <section className="min-h-screen bg-[#025E73] text-white py-5 hidden lg:block">
         <div className="container">
           <div className="grid min-h-screen grid-cols-12 place-items-center gap-x-4">
-            <div className="col-span-5 flex items-center justify-center"></div>
+            <div className="col-span-5 flex items-center justify-center min-h-screen">
+              <ul className="flex flex-col items-center gap-8 text-center">
+                {points.map((point) => (
+                  <li key={point.label} className="flex flex-col items-center">
+                    <FontAwesomeIcon
+                      icon={point.icon}
+                      className={point.color}
+                      style={{ width: "5.5rem", height: "5.5rem" }}
+                    />
+                    <p className="pt-3 text-lg font-bold uppercase tracking-wide text-white shadow-text">
+                      {point.label}
+                    </p>
+                  </li>
+                ))}
+              </ul>
+            </div>
             <div className="col-span-7">
               <h2 id="how-copy-ai-removes-the-weekly-roadblocks-in-ai-content-generation-lg" className="text-white lg:text-[3.5rem] leading-[0.95] font-black font-[var(--font-sora)] shadow-text">
                 How Copy.ai Removes the Weekly Roadblocks in AI Content Generation

@@ -1,6 +1,21 @@
 import { GlossaryLink } from "@/components/glossary/glossary-link";
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import {
+  faSitemap,
+  faDatabase,
+  faPlug,
+  faRobot,
+  faLock,
+} from "@fortawesome/free-solid-svg-icons";
 
 export default function ArchitectureSection() {
+  const points = [
+    { icon: faSitemap, color: "text-white", label: "Cloud SEO Engine" },
+    { icon: faDatabase, color: "text-[#0B162A]", label: "SERP & NLP Data" },
+    { icon: faPlug, color: "text-white", label: "WordPress & Webflow Sync" },
+    { icon: faRobot, color: "text-[#0B162A]", label: "Cruise Mode Pipeline" },
+    { icon: faLock, color: "text-white", label: "Local Asset Control" },
+  ];
   const body = (
     <>
       <p className="text-base text-white shadow-text pt-3">
@@ -81,7 +96,22 @@ export default function ArchitectureSection() {
       <section className="min-h-screen bg-[#BF5934] text-white py-5 hidden lg:block">
         <div className="container">
           <div className="grid min-h-screen grid-cols-12 place-items-center gap-x-4">
-            <div className="col-span-5 flex items-center justify-center"></div>
+            <div className="col-span-5 flex items-center justify-center min-h-screen">
+              <ul className="flex flex-col items-center gap-8 text-center">
+                {points.map((point) => (
+                  <li key={point.label} className="flex flex-col items-center">
+                    <FontAwesomeIcon
+                      icon={point.icon}
+                      className={point.color}
+                      style={{ width: "5.5rem", height: "5.5rem" }}
+                    />
+                    <p className="pt-3 text-lg font-bold uppercase tracking-wide text-white shadow-text">
+                      {point.label}
+                    </p>
+                  </li>
+                ))}
+              </ul>
+            </div>
             <div className="col-span-7">
               <h2 id="scalenuts-technical-architecture-what-connects-what-runs-and-what-stays-local-lg" className="text-white lg:text-[3.5rem] leading-[0.95] font-black font-[var(--font-sora)] shadow-text">
                 Scalenut’s Technical Architecture: What Connects, What Runs, and What Stays Local

@@ -1,5 +1,21 @@
 import Link from "next/link";
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import {
+  faBullseye,
+  faSitemap,
+  faScaleBalanced,
+  faUserCheck,
+  faHandshake,
+} from "@fortawesome/free-solid-svg-icons";
+
 export default function RightFitSection() {
+  const points = [
+    { icon: faBullseye, color: "text-[#C83803]", label: "SEO-Driven Content Teams" },
+    { icon: faSitemap, color: "text-white", label: "Authority Cluster Builders" },
+    { icon: faScaleBalanced, color: "text-[#C83803]", label: "Clear Fit Boundaries" },
+    { icon: faUserCheck, color: "text-white", label: "Dedicated Editorial Owners" },
+    { icon: faHandshake, color: "text-[#C83803]", label: "Guided Strategy Pilot" },
+  ];
   const body = (idSuffix = "") => (
     <>
       <p className="text-base text-white shadow-text pt-3">
@@ -80,7 +96,22 @@ export default function RightFitSection() {
       <section className="min-h-screen bg-[#023059] text-white py-5 hidden lg:block">
         <div className="container">
           <div className="grid min-h-screen grid-cols-12 place-items-center gap-x-4">
-            <div className="col-span-5 flex items-center justify-center"></div>
+            <div className="col-span-5 flex items-center justify-center min-h-screen">
+              <ul className="flex flex-col items-center gap-8 text-center">
+                {points.map((point) => (
+                  <li key={point.label} className="flex flex-col items-center">
+                    <FontAwesomeIcon
+                      icon={point.icon}
+                      className={point.color}
+                      style={{ width: "5.5rem", height: "5.5rem" }}
+                    />
+                    <p className="pt-3 text-lg font-bold uppercase tracking-wide text-white shadow-text">
+                      {point.label}
+                    </p>
+                  </li>
+                ))}
+              </ul>
+            </div>
             <div className="col-span-7">
               <h2 id="who-marketmuse-is-for-who-it-is-not-and-what-a-small-team-should-do-next-lg" className="text-white lg:text-[3.5rem] leading-[0.95] font-black font-[var(--font-sora)] shadow-text">
                 Who MarketMuse Is For, Who It Is Not, and What a Small Team Should Do Next

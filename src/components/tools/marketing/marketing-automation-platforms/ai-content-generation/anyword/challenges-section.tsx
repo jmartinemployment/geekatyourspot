@@ -1,4 +1,20 @@
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import {
+  faClock,
+  faMoneyBillWave,
+  faTriangleExclamation,
+  faEye,
+  faArrowsRotate,
+} from "@fortawesome/free-solid-svg-icons";
+
 export default function ChallengesSection() {
+  const points = [
+    { icon: faClock, color: "text-[#C83803]", label: "Drains Weekly Hours" },
+    { icon: faMoneyBillWave, color: "text-white", label: "High Agency Costs" },
+    { icon: faTriangleExclamation, color: "text-[#C83803]", label: "Silent Social Feeds" },
+    { icon: faEye, color: "text-white", label: "Untested Ad Copy" },
+    { icon: faArrowsRotate, color: "text-[#C83803]", label: "Slow Manual Edits" },
+  ];
   const body = (
     <>
       <p className="text-base text-white shadow-text pt-3">
@@ -71,7 +87,22 @@ export default function ChallengesSection() {
               </h2>
               {body}
             </div>
-            <div className="col-span-5 flex items-center justify-center"></div>
+            <div className="col-span-5 flex items-center justify-center min-h-screen">
+              <ul className="flex flex-col items-center gap-8 text-center">
+                {points.map((point) => (
+                  <li key={point.label} className="flex flex-col items-center">
+                    <FontAwesomeIcon
+                      icon={point.icon}
+                      className={point.color}
+                      style={{ width: "5.5rem", height: "5.5rem" }}
+                    />
+                    <p className="pt-3 text-lg font-bold uppercase tracking-wide text-white shadow-text">
+                      {point.label}
+                    </p>
+                  </li>
+                ))}
+              </ul>
+            </div>
           </div>
         </div>
       </section>

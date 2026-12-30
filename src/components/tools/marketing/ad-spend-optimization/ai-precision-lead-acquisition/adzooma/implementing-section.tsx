@@ -1,6 +1,21 @@
 import { GlossaryLink } from "@/components/glossary/glossary-link";
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import {
+  faPlug,
+  faClock,
+  faBolt,
+  faCogs,
+  faArrowsRotate,
+} from "@fortawesome/free-solid-svg-icons";
 
 export default function ImplementingSection() {
+  const points = [
+    { icon: faPlug, color: "text-[#C83803]", label: "Direct API Connection" },
+    { icon: faClock, color: "text-white", label: "Five-Minute First Audit" },
+    { icon: faBolt, color: "text-[#C83803]", label: "One-Click Dashboard Fixes" },
+    { icon: faCogs, color: "text-white", label: "Built-In Rule Templates" },
+    { icon: faArrowsRotate, color: "text-[#C83803]", label: "Ongoing Auto-Refreshes" },
+  ];
   const body = () => (
     <>
       <p className="text-base text-white shadow-text pt-3">
@@ -87,6 +102,22 @@ export default function ImplementingSection() {
                 What going live with Adzooma looks like for a small business and how to shorten the process
               </h2>
               {body()}
+            </div>
+            <div className="col-span-5 flex items-center justify-center min-h-screen">
+              <ul className="flex flex-col items-center gap-8 text-center">
+                {points.map((point) => (
+                  <li key={point.label} className="flex flex-col items-center">
+                    <FontAwesomeIcon
+                      icon={point.icon}
+                      className={point.color}
+                      style={{ width: "5.5rem", height: "5.5rem" }}
+                    />
+                    <p className="pt-3 text-lg font-bold uppercase tracking-wide text-white shadow-text">
+                      {point.label}
+                    </p>
+                  </li>
+                ))}
+              </ul>
             </div>
           </div>
         </div>

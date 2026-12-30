@@ -1,6 +1,21 @@
 import { GlossaryLink } from "@/components/glossary/glossary-link";
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import {
+  faCogs,
+  faFilter,
+  faClock,
+  faPlug,
+  faClipboardCheck,
+} from "@fortawesome/free-solid-svg-icons";
 
 export default function ConfiguringSection() {
+  const points = [
+    { icon: faCogs, color: "text-[#C83803]", label: "Layered Rule Hierarchy" },
+    { icon: faFilter, color: "text-white", label: "Nested Metric Conditions" },
+    { icon: faClock, color: "text-[#C83803]", label: "Custom Time Windows" },
+    { icon: faPlug, color: "text-white", label: "External Data Triggers" },
+    { icon: faClipboardCheck, color: "text-[#C83803]", label: "Dry-Run Rule Testing" },
+  ];
   const body = (idSuffix = "") => (
     <>
       <p className="text-base text-white shadow-text pt-3">
@@ -100,6 +115,22 @@ export default function ConfiguringSection() {
                 What gets configured in Bir, its own rules and automation logic, and its extension mechanism
               </h2>
               {body("-lg")}
+            </div>
+            <div className="col-span-5 flex items-center justify-center min-h-screen">
+              <ul className="flex flex-col items-center gap-8 text-center">
+                {points.map((point) => (
+                  <li key={point.label} className="flex flex-col items-center">
+                    <FontAwesomeIcon
+                      icon={point.icon}
+                      className={point.color}
+                      style={{ width: "5.5rem", height: "5.5rem" }}
+                    />
+                    <p className="pt-3 text-lg font-bold uppercase tracking-wide text-white shadow-text">
+                      {point.label}
+                    </p>
+                  </li>
+                ))}
+              </ul>
             </div>
           </div>
         </div>

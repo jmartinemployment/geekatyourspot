@@ -1,4 +1,20 @@
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import {
+  faMagnifyingGlass,
+  faBullseye,
+  faListCheck,
+  faBolt,
+  faChartLine,
+} from "@fortawesome/free-solid-svg-icons";
+
 export default function TransformsSection() {
+  const points = [
+    { icon: faMagnifyingGlass, color: "text-[#C83803]", label: "Site-Wide Topic Audits" },
+    { icon: faBullseye, color: "text-white", label: "Personalized Difficulty Scores" },
+    { icon: faListCheck, color: "text-[#C83803]", label: "Structured Content Briefs" },
+    { icon: faBolt, color: "text-white", label: "Faster Editorial Decisions" },
+    { icon: faChartLine, color: "text-[#C83803]", label: "Measurable Ranking Gains" },
+  ];
   const body = (
     <>
       <p className="text-base text-white shadow-text pt-3">
@@ -66,7 +82,22 @@ export default function TransformsSection() {
       <section className="min-h-screen bg-[#025E73] text-white py-5 hidden lg:block">
         <div className="container">
           <div className="grid min-h-screen grid-cols-12 place-items-center gap-x-4">
-            <div className="col-span-5 flex items-center justify-center"></div>
+            <div className="col-span-5 flex items-center justify-center min-h-screen">
+              <ul className="flex flex-col items-center gap-8 text-center">
+                {points.map((point) => (
+                  <li key={point.label} className="flex flex-col items-center">
+                    <FontAwesomeIcon
+                      icon={point.icon}
+                      className={point.color}
+                      style={{ width: "5.5rem", height: "5.5rem" }}
+                    />
+                    <p className="pt-3 text-lg font-bold uppercase tracking-wide text-white shadow-text">
+                      {point.label}
+                    </p>
+                  </li>
+                ))}
+              </ul>
+            </div>
             <div className="col-span-7">
               <h2 id="how-marketmuse-removes-the-guesswork-from-ai-content-planning-lg" className="text-white lg:text-[3.5rem] leading-[0.95] font-black font-[var(--font-sora)] shadow-text">
                 How MarketMuse removes the guesswork from AI Content Planning

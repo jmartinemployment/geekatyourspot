@@ -1,6 +1,21 @@
 import { GlossaryLink } from "@/components/glossary/glossary-link";
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import {
+  faPlug,
+  faBullseye,
+  faClipboardCheck,
+  faBolt,
+  faRocket,
+} from "@fortawesome/free-solid-svg-icons";
 
 export default function ImplementingSection() {
+  const points = [
+    { icon: faPlug, color: "text-[#C83803]", label: "Direct Account Integration" },
+    { icon: faBullseye, color: "text-white", label: "Local Boundary Setup" },
+    { icon: faClipboardCheck, color: "text-[#C83803]", label: "Pre-Launch Live Simulation" },
+    { icon: faBolt, color: "text-white", label: "Automated Bid & Copy" },
+    { icon: faRocket, color: "text-[#C83803]", label: "Zero-Downtime Rollout" },
+  ];
   const body = (
     <>
       <p className="text-base text-white shadow-text pt-3">
@@ -87,7 +102,22 @@ export default function ImplementingSection() {
               </h2>
               {body}
             </div>
-            <div className="col-span-5 flex items-center justify-center"></div>
+            <div className="col-span-5 flex items-center justify-center min-h-screen">
+              <ul className="flex flex-col items-center gap-8 text-center">
+                {points.map((point) => (
+                  <li key={point.label} className="flex flex-col items-center">
+                    <FontAwesomeIcon
+                      icon={point.icon}
+                      className={point.color}
+                      style={{ width: "5.5rem", height: "5.5rem" }}
+                    />
+                    <p className="pt-3 text-lg font-bold uppercase tracking-wide text-white shadow-text">
+                      {point.label}
+                    </p>
+                  </li>
+                ))}
+              </ul>
+            </div>
           </div>
         </div>
       </section>

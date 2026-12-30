@@ -1,6 +1,22 @@
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import {
+  faMagnifyingGlass,
+  faDatabase,
+  faRobot,
+  faFilter,
+  faRocket,
+} from "@fortawesome/free-solid-svg-icons";
 import { GlossaryLink } from "@/components/glossary/glossary-link";
 
 export default function HowItWorksSection() {
+
+  const points = [
+    { icon: faMagnifyingGlass, color: "text-white", label: "Capture Visitor Signals" },
+    { icon: faDatabase, color: "text-[#0B162A]", label: "Waterfall Data Enrichment" },
+    { icon: faRobot, color: "text-white", label: "AI Predictive Scoring" },
+    { icon: faFilter, color: "text-[#0B162A]", label: "Filter Ideal Accounts" },
+    { icon: faRocket, color: "text-white", label: "Route Sales-Ready Leads" },
+  ];
   const body = (
     <>
       <p className="text-base text-white shadow-text pt-3">
@@ -84,7 +100,22 @@ export default function HowItWorksSection() {
               </h2>
               {body}
             </div>
-            <div className="col-span-5 flex items-center justify-center"></div>
+            <div className="col-span-5 flex items-center justify-center min-h-screen">
+              <ul className="flex flex-col items-center gap-8 text-center">
+                {points.map((point) => (
+                  <li key={point.label} className="flex flex-col items-center">
+                    <FontAwesomeIcon
+                      icon={point.icon}
+                      className={point.color}
+                      style={{ width: "5.5rem", height: "5.5rem" }}
+                    />
+                    <p className="pt-3 text-lg font-bold uppercase tracking-wide text-white shadow-text">
+                      {point.label}
+                    </p>
+                  </li>
+                ))}
+              </ul>
+            </div>
           </div>
         </div>
       </section>
