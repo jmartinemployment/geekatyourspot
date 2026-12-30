@@ -1,4 +1,20 @@
 import Link from "next/link";
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import {
+  faBullseye,
+  faClipboardCheck,
+  faGaugeHigh,
+  faLock,
+  faUserCheck,
+} from "@fortawesome/free-solid-svg-icons";
+
+const points = [
+  { icon: faGaugeHigh, color: "text-[#C83803]", label: "High Invoice Volume Fit" },
+  { icon: faUserCheck, color: "text-white", label: "Mobile Approval Routing" },
+  { icon: faLock, color: "text-[#C83803]", label: "Role-Based Audit Trails" },
+  { icon: faClipboardCheck, color: "text-white", label: "Assess Current Bottlenecks" },
+  { icon: faBullseye, color: "text-[#C83803]", label: "Aligned Operational Goals" },
+];
 export default function RightFitSection() {
   const body = (idSuffix = "") => (
     <>
@@ -64,7 +80,22 @@ export default function RightFitSection() {
       <section className="min-h-screen bg-[#024059] text-white py-5 hidden lg:block">
         <div className="container">
           <div className="grid min-h-screen grid-cols-12 gap-x-4 place-items-center">
-            <div className="col-span-5 flex items-center justify-center"></div>
+            <div className="col-span-5 flex items-center justify-center min-h-screen">
+              <ul className="flex flex-col items-center gap-8 text-center">
+                {points.map((point) => (
+                  <li key={point.label} className="flex flex-col items-center">
+                    <FontAwesomeIcon
+                      icon={point.icon}
+                      className={point.color}
+                      style={{ width: "5.5rem", height: "5.5rem" }}
+                    />
+                    <p className="pt-3 text-lg font-bold uppercase tracking-wide text-white shadow-text">
+                      {point.label}
+                    </p>
+                  </li>
+                ))}
+              </ul>
+            </div>
             <div className="col-span-7">
               <h2 className="text-white lg:text-[3.5rem] leading-[0.95] font-black font-[var(--font-sora)] shadow-text" id="is-avidxchange-the-right-choice-for-your-business-lg">
                 Is AvidXchange the Right Choice for Your Business?

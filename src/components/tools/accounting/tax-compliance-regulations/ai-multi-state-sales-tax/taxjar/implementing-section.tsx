@@ -1,5 +1,21 @@
 
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import {
+  faPlug,
+  faListCheck,
+  faDatabase,
+  faRocket,
+  faClock,
+} from "@fortawesome/free-solid-svg-icons";
+
 export default function ImplementingSection() {
+  const points = [
+    { icon: faPlug, color: "text-[#C83803]", label: "One-Click Store Integrations" },
+    { icon: faListCheck, color: "text-white", label: "Nexus-First Rollout Order" },
+    { icon: faDatabase, color: "text-[#C83803]", label: "Clean Historical Backfill" },
+    { icon: faRocket, color: "text-white", label: "AutoFile State Activation" },
+    { icon: faClock, color: "text-[#C83803]", label: "Fast Time to Compliance" },
+  ];
   const body = (
     <>
       <p className="text-base text-white shadow-text pt-3">
@@ -90,7 +106,22 @@ export default function ImplementingSection() {
               </h2>
               {body}
             </div>
-            <div className="col-span-5 flex items-center justify-center"></div>
+            <div className="col-span-5 flex items-center justify-center min-h-screen">
+              <ul className="flex flex-col items-center gap-8 text-center">
+                {points.map((point) => (
+                  <li key={point.label} className="flex flex-col items-center">
+                    <FontAwesomeIcon
+                      icon={point.icon}
+                      className={point.color}
+                      style={{ width: "5.5rem", height: "5.5rem" }}
+                    />
+                    <p className="pt-3 text-lg font-bold uppercase tracking-wide text-white shadow-text">
+                      {point.label}
+                    </p>
+                  </li>
+                ))}
+              </ul>
+            </div>
           </div>
         </div>
       </section>

@@ -1,5 +1,15 @@
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import { faScaleBalanced, faCoins, faChartLine, faUserCheck, faFileContract } from "@fortawesome/free-solid-svg-icons";
 
 export default function EvaluatingSection() {
+  const points = [
+    { icon: faScaleBalanced, color: "text-white", label: "Transparent Pricing Tiers" },
+    { icon: faCoins, color: "text-[#0B162A]", label: "Measurable ROI Impact" },
+    { icon: faChartLine, color: "text-white", label: "Scalable Feature Set" },
+    { icon: faUserCheck, color: "text-[#0B162A]", label: "Team Seat Flexibility" },
+    { icon: faFileContract, color: "text-white", label: "Risk-Free Evaluation" },
+  ];
+
   const body = (
     <>
       <p className="text-base text-white shadow-text pt-3">
@@ -50,7 +60,22 @@ export default function EvaluatingSection() {
       <section className="min-h-screen bg-[#8C4E2A] text-white py-5 hidden lg:block">
         <div className="container">
           <div className="grid min-h-screen grid-cols-12 gap-x-4 place-items-center">
-            <div className="col-span-5 flex items-center justify-center"></div>
+            <div className="col-span-5 flex items-center justify-center min-h-screen">
+              <ul className="flex flex-col items-center gap-8 text-center">
+                {points.map((point) => (
+                  <li key={point.label} className="flex flex-col items-center">
+                    <FontAwesomeIcon
+                      icon={point.icon}
+                      className={point.color}
+                      style={{ width: "5.5rem", height: "5.5rem" }}
+                    />
+                    <p className="pt-3 text-lg font-bold uppercase tracking-wide text-white shadow-text">
+                      {point.label}
+                    </p>
+                  </li>
+                ))}
+              </ul>
+            </div>
             <div className="col-span-7">
               <h2 className="text-white lg:text-[3.5rem] leading-[0.95] font-black font-[var(--font-sora)] shadow-text" id="evaluating-takethehelm-fit-and-pricing-considerations-lg">
                 Evaluating Take the Helm: Fit and Pricing Considerations

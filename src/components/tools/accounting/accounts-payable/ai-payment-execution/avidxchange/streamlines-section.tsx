@@ -1,4 +1,20 @@
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import {
+  faArrowsRotate,
+  faEye,
+  faListCheck,
+  faPlug,
+  faShieldHalved,
+} from "@fortawesome/free-solid-svg-icons";
 import { GlossaryLink } from "@/components/glossary/glossary-link";
+
+const points = [
+  { icon: faPlug, color: "text-white", label: "Seamless ERP Integrations" },
+  { icon: faArrowsRotate, color: "text-[#0B162A]", label: "Flexible Payment Methods" },
+  { icon: faEye, color: "text-white", label: "Real-Time Status Visibility" },
+  { icon: faListCheck, color: "text-[#0B162A]", label: "Automated PO Matching" },
+  { icon: faShieldHalved, color: "text-white", label: "Stronger Fraud Controls" },
+];
 
 export default function StreamlinesSection() {
   const body = (
@@ -68,7 +84,22 @@ export default function StreamlinesSection() {
               </h2>
               {body}
             </div>
-            <div className="col-span-5 flex items-center justify-center"></div>
+            <div className="col-span-5 flex items-center justify-center min-h-screen">
+              <ul className="flex flex-col items-center gap-8 text-center">
+                {points.map((point) => (
+                  <li key={point.label} className="flex flex-col items-center">
+                    <FontAwesomeIcon
+                      icon={point.icon}
+                      className={point.color}
+                      style={{ width: "5.5rem", height: "5.5rem" }}
+                    />
+                    <p className="pt-3 text-lg font-bold uppercase tracking-wide text-white shadow-text">
+                      {point.label}
+                    </p>
+                  </li>
+                ))}
+              </ul>
+            </div>
           </div>
         </div>
       </section>

@@ -1,6 +1,15 @@
 import Link from "next/link";
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import { faGaugeHigh, faRocket, faChartLine, faSitemap, faClock } from "@fortawesome/free-solid-svg-icons";
 
 export default function ComparingSection() {
+  const points = [
+    { icon: faGaugeHigh, color: "text-white", label: "Beyond Static Spreadsheets" },
+    { icon: faRocket, color: "text-[#0B162A]", label: "Lighter Than Legacy ERPs" },
+    { icon: faChartLine, color: "text-white", label: "Visual Executive Dashboards" },
+    { icon: faSitemap, color: "text-[#0B162A]", label: "Built-In Consolidations" },
+    { icon: faClock, color: "text-white", label: "Faster Monthly Close" },
+  ];
   const body = (idSuffix = "") => (
     <>
       <p className="text-base text-white shadow-text pt-3">
@@ -103,7 +112,22 @@ export default function ComparingSection() {
               </h2>
               {body("-lg")}
             </div>
-            <div className="col-span-5 flex items-center justify-center"></div>
+            <div className="col-span-5 flex items-center justify-center min-h-screen">
+              <ul className="flex flex-col items-center gap-8 text-center">
+                {points.map((point) => (
+                  <li key={point.label} className="flex flex-col items-center">
+                    <FontAwesomeIcon
+                      icon={point.icon}
+                      className={point.color}
+                      style={{ width: "5.5rem", height: "5.5rem" }}
+                    />
+                    <p className="pt-3 text-lg font-bold uppercase tracking-wide text-white shadow-text">
+                      {point.label}
+                    </p>
+                  </li>
+                ))}
+              </ul>
+            </div>
           </div>
         </div>
       </section>

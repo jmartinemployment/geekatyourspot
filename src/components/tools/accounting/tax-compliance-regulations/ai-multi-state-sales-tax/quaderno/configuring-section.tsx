@@ -1,5 +1,21 @@
 
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import {
+  faGaugeHigh,
+  faFilter,
+  faFileContract,
+  faPlug,
+  faLock,
+} from "@fortawesome/free-solid-svg-icons";
+
 export default function ConfiguringSection() {
+  const points = [
+    { icon: faGaugeHigh, color: "text-[#C83803]", label: "Real-Time Threshold Triggers" },
+    { icon: faFilter, color: "text-white", label: "Product Tax Code Mapping" },
+    { icon: faFileContract, color: "text-[#C83803]", label: "Branded Invoice Templates" },
+    { icon: faPlug, color: "text-white", label: "API & Channel Connectors" },
+    { icon: faLock, color: "text-[#C83803]", label: "Role-Based Access Control" },
+  ];
   const body = (
     <>
       <p className="text-base text-white shadow-text pt-3">
@@ -84,7 +100,22 @@ export default function ConfiguringSection() {
               </h2>
               {body}
             </div>
-            <div className="col-span-5 flex items-center justify-center"></div>
+            <div className="col-span-5 flex items-center justify-center min-h-screen">
+              <ul className="flex flex-col items-center gap-8 text-center">
+                {points.map((point) => (
+                  <li key={point.label} className="flex flex-col items-center">
+                    <FontAwesomeIcon
+                      icon={point.icon}
+                      className={point.color}
+                      style={{ width: "5.5rem", height: "5.5rem" }}
+                    />
+                    <p className="pt-3 text-lg font-bold uppercase tracking-wide text-white shadow-text">
+                      {point.label}
+                    </p>
+                  </li>
+                ))}
+              </ul>
+            </div>
           </div>
         </div>
       </section>

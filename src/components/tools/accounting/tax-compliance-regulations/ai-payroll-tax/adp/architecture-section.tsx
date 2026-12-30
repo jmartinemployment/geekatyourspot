@@ -1,6 +1,16 @@
 import { GlossaryLink } from "@/components/glossary/glossary-link";
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import { faDatabase, faPlug, faShieldHalved, faLock, faChartPie } from "@fortawesome/free-solid-svg-icons";
 
 export default function ArchitectureSection() {
+  const points = [
+    { icon: faDatabase, color: "text-white", label: "Unified Workforce Data" },
+    { icon: faPlug, color: "text-[#0B162A]", label: "Seamless Tool Integrations" },
+    { icon: faShieldHalved, color: "text-white", label: "Active Compliance Engine" },
+    { icon: faLock, color: "text-[#0B162A]", label: "Encrypted Data Controls" },
+    { icon: faChartPie, color: "text-white", label: "Predictive Risk Analytics" },
+  ];
+
   const body = (
     <>
       <p className="text-base text-white shadow-text pt-3">
@@ -75,7 +85,22 @@ export default function ArchitectureSection() {
       <section className="min-h-screen bg-[#BF5934] text-white py-5 hidden lg:block">
         <div className="container">
           <div className="grid min-h-screen grid-cols-12 place-items-center gap-x-4">
-            <div className="col-span-5 flex items-center justify-center"></div>
+            <div className="col-span-5 flex items-center justify-center min-h-screen">
+              <ul className="flex flex-col items-center gap-8 text-center">
+                {points.map((point) => (
+                  <li key={point.label} className="flex flex-col items-center">
+                    <FontAwesomeIcon
+                      icon={point.icon}
+                      className={point.color}
+                      style={{ width: "5.5rem", height: "5.5rem" }}
+                    />
+                    <p className="pt-3 text-lg font-bold uppercase tracking-wide text-white shadow-text">
+                      {point.label}
+                    </p>
+                  </li>
+                ))}
+              </ul>
+            </div>
             <div className="col-span-7">
               <h2 id="what-powers-adp-the-architecture-integrations-and-data-controls-under-the-hood-lg" className="text-white lg:text-[3.5rem] leading-[0.95] font-black font-[var(--font-sora)] shadow-text">
                 What Powers ADP: The Architecture, Integrations, and Data Controls Under the Hood

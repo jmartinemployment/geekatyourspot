@@ -1,6 +1,21 @@
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import {
+  faMagnifyingGlass,
+  faFilter,
+  faUserCheck,
+  faDatabase,
+  faArrowsRotate,
+} from "@fortawesome/free-solid-svg-icons";
 import { GlossaryLink } from "@/components/glossary/glossary-link";
 
 export default function DataMappingSection() {
+  const points = [
+    { icon: faMagnifyingGlass, color: "text-[#C83803]", label: "Order & Address Detail" },
+    { icon: faFilter, color: "text-white", label: "Product Tax Category Codes" },
+    { icon: faUserCheck, color: "text-[#C83803]", label: "Wholesale Exemption Flags" },
+    { icon: faDatabase, color: "text-white", label: "Historical Transaction Sync" },
+    { icon: faArrowsRotate, color: "text-[#C83803]", label: "Marketplace Facilitator Split" },
+  ];
   const body = (
     <>
       <p className="text-base text-white shadow-text pt-3">
@@ -69,7 +84,22 @@ export default function DataMappingSection() {
       <section className="min-h-screen bg-[#024059] text-white py-5 hidden lg:block">
         <div className="container">
           <div className="grid min-h-screen grid-cols-12 place-items-center gap-x-4">
-            <div className="col-span-5 flex items-center justify-center"></div>
+            <div className="col-span-5 flex items-center justify-center min-h-screen">
+              <ul className="flex flex-col items-center gap-8 text-center">
+                {points.map((point) => (
+                  <li key={point.label} className="flex flex-col items-center">
+                    <FontAwesomeIcon
+                      icon={point.icon}
+                      className={point.color}
+                      style={{ width: "5.5rem", height: "5.5rem" }}
+                    />
+                    <p className="pt-3 text-lg font-bold uppercase tracking-wide text-white shadow-text">
+                      {point.label}
+                    </p>
+                  </li>
+                ))}
+              </ul>
+            </div>
             <div className="col-span-7">
               <h2 id="data-mapping-and-structure-the-decisions-that-make-or-break-a-taxjar-rollout-lg" className="text-white lg:text-[3.5rem] leading-[0.95] font-black font-[var(--font-sora)] shadow-text">
                 Data Mapping and Structure: The Decisions That Make or Break a TaxJar Rollout
