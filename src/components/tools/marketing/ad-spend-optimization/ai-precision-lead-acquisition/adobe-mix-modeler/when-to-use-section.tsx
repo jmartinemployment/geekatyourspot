@@ -1,4 +1,14 @@
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import { faBolt, faLayerGroup, faPlug, faBullseye, faChartLine } from "@fortawesome/free-solid-svg-icons";
+
 export default function WhenToUseSection() {
+  const points = [
+    { icon: faBolt, color: "text-white", label: "Streamlined Spend" },
+    { icon: faLayerGroup, color: "text-[#0B162A]", label: "Multi-Channel Teams" },
+    { icon: faPlug, color: "text-white", label: "CRM Stack Ready" },
+    { icon: faBullseye, color: "text-[#0B162A]", label: "Targeting Precision" },
+    { icon: faChartLine, color: "text-white", label: "Higher Campaign ROI" },
+  ];
 
   return (
     <>
@@ -48,7 +58,22 @@ export default function WhenToUseSection() {
                 the full potential of their advertising efforts and realize tangible benefits in terms of time savings, cost
                 reduction, and increased sales.</p>
             </div>
-            <div className="col-span-5"></div>
+            <div className="col-span-5 flex items-center justify-center min-h-screen">
+              <ul className="flex flex-col items-center gap-8 text-center">
+                {points.map((point) => (
+                  <li key={point.label} className="flex flex-col items-center">
+                    <FontAwesomeIcon
+                      icon={point.icon}
+                      className={point.color}
+                      style={{ width: "5.5rem", height: "5.5rem" }}
+                    />
+                    <p className="pt-3 text-lg font-bold uppercase tracking-wide text-white shadow-text">
+                      {point.label}
+                    </p>
+                  </li>
+                ))}
+              </ul>
+            </div>
           </div>
         </div >
       </section >

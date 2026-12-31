@@ -1,6 +1,15 @@
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import { faListCheck, faRobot, faPlug, faFileLines, faSliders } from "@fortawesome/free-solid-svg-icons";
 import Link from "next/link";
 import { GlossaryLink } from "@/components/glossary/glossary-link";
 export default function KeyCapabilitiesSection() {
+  const points = [
+    { icon: faListCheck, color: "text-[#C83803]", label: "Validation Framework" },
+    { icon: faRobot, color: "text-white", label: "Automated Testing" },
+    { icon: faPlug, color: "text-[#C83803]", label: "Pipeline Integration" },
+    { icon: faFileLines, color: "text-white", label: "Quality Reporting" },
+    { icon: faSliders, color: "text-[#C83803]", label: "Custom Expectations" },
+  ];
   return (
     <>
       <section className="min-h-screen bg-[#024059] text-white lg:hidden">
@@ -67,7 +76,22 @@ export default function KeyCapabilitiesSection() {
                 campaigns. By using Great Expectations, businesses can ensure that these inputs are validated and reliable, leading
                 to better campaign performance and reduced ad spend wastage.</p>
             </div>
-            <div className="col-span-5"></div>
+            <div className="col-span-5 flex items-center justify-center min-h-screen">
+              <ul className="flex flex-col items-center gap-8 text-center">
+                {points.map((point) => (
+                  <li key={point.label} className="flex flex-col items-center">
+                    <FontAwesomeIcon
+                      icon={point.icon}
+                      className={point.color}
+                      style={{ width: "5.5rem", height: "5.5rem" }}
+                    />
+                    <p className="pt-3 text-lg font-bold uppercase tracking-wide text-white shadow-text">
+                      {point.label}
+                    </p>
+                  </li>
+                ))}
+              </ul>
+            </div>
           </div>
         </div>
       </section>

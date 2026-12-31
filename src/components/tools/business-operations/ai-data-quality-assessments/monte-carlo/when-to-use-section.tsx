@@ -1,5 +1,14 @@
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import { faShieldHalved, faDatabase, faBullseye, faSitemap, faExpand } from "@fortawesome/free-solid-svg-icons";
 import { GlossaryLink } from "@/components/glossary/glossary-link";
 export default function WhenToUseSection() {
+  const points = [
+    { icon: faShieldHalved, color: "text-white", label: "Pipeline Reliability" },
+    { icon: faDatabase, color: "text-[#0B162A]", label: "Trusted Ad Inputs" },
+    { icon: faBullseye, color: "text-white", label: "Backed Ad Spend" },
+    { icon: faSitemap, color: "text-[#0B162A]", label: "Complex Ecosystems" },
+    { icon: faExpand, color: "text-white", label: "Scalable Growth" },
+  ];
 
   return (
     <>
@@ -43,7 +52,22 @@ export default function WhenToUseSection() {
                 enterprise with extensive data infrastructure, Monte Carlo offers the flexibility and power to support your ad spend
                 optimization goals.</p>
             </div>
-            <div className="col-span-5"></div>
+            <div className="col-span-5 flex items-center justify-center min-h-screen">
+              <ul className="flex flex-col items-center gap-8 text-center">
+                {points.map((point) => (
+                  <li key={point.label} className="flex flex-col items-center">
+                    <FontAwesomeIcon
+                      icon={point.icon}
+                      className={point.color}
+                      style={{ width: "5.5rem", height: "5.5rem" }}
+                    />
+                    <p className="pt-3 text-lg font-bold uppercase tracking-wide text-white shadow-text">
+                      {point.label}
+                    </p>
+                  </li>
+                ))}
+              </ul>
+            </div>
           </div>
         </div >
       </section >

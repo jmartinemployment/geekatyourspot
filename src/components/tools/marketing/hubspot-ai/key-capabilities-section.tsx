@@ -1,5 +1,14 @@
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import { faMagnifyingGlass, faPenToSquare, faChartLine, faDatabase, faSliders } from "@fortawesome/free-solid-svg-icons";
 import { GlossaryLink } from "@/components/glossary/glossary-link";
 export default function KeyCapabilitiesSection() {
+  const points = [
+    { icon: faMagnifyingGlass, color: "text-[#C83803]", label: "Keyword Discovery" },
+    { icon: faPenToSquare, color: "text-white", label: "Draft Optimization" },
+    { icon: faChartLine, color: "text-[#C83803]", label: "Performance Metrics" },
+    { icon: faDatabase, color: "text-white", label: "HubSpot CRM Sync" },
+    { icon: faSliders, color: "text-[#C83803]", label: "Intuitive Interface" },
+  ];
   return (
     <section className="min-h-screen bg-[#024059] text-white py-5">
       <div className="container">
@@ -19,7 +28,22 @@ export default function KeyCapabilitiesSection() {
               <li>User-Friendly Interface: Designed with ease of use in mind, HubSpot AI offers an intuitive interface that makes it accessible to users with varying levels of technical expertise. This ensures that businesses can quickly adopt the tool and start seeing results without a steep learning curve.</li>
             </ul>
           </div>
-          <div className="col-span-5"></div>
+          <div className="col-span-5 flex items-center justify-center min-h-screen">
+            <ul className="flex flex-col items-center gap-8 text-center">
+              {points.map((point) => (
+                <li key={point.label} className="flex flex-col items-center">
+                  <FontAwesomeIcon
+                    icon={point.icon}
+                    className={point.color}
+                    style={{ width: "5.5rem", height: "5.5rem" }}
+                  />
+                  <p className="pt-3 text-lg font-bold uppercase tracking-wide text-white shadow-text">
+                    {point.label}
+                  </p>
+                </li>
+              ))}
+            </ul>
+          </div>
         </div>
       </div>
     </section>

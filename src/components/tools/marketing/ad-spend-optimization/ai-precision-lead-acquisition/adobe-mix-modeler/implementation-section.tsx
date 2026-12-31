@@ -1,5 +1,14 @@
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import { faRocket, faSitemap, faGears, faCode, faClipboardCheck } from "@fortawesome/free-solid-svg-icons";
 import { GlossaryLink } from "@/components/glossary/glossary-link";
 export default function ImplementationSection() {
+  const points = [
+    { icon: faRocket, color: "text-[#C83803]", label: "Accelerated Go-Live" },
+    { icon: faSitemap, color: "text-white", label: "Data Model Design" },
+    { icon: faGears, color: "text-[#C83803]", label: "Workflow Routing" },
+    { icon: faCode, color: "text-white", label: "API Customization" },
+    { icon: faClipboardCheck, color: "text-[#C83803]", label: "Guided Rollout" },
+  ];
 
   return (
     <>
@@ -40,7 +49,22 @@ export default function ImplementationSection() {
       <section className="min-h-screen bg-[#025E73] text-white hidden lg:block">
         <div className="container">
           <div className="grid min-h-screen grid-cols-12 gap-x-4 py-5 place-items-center">
-            <div className="col-span-5"></div>
+            <div className="col-span-5 flex items-center justify-center min-h-screen">
+              <ul className="flex flex-col items-center gap-8 text-center">
+                {points.map((point) => (
+                  <li key={point.label} className="flex flex-col items-center">
+                    <FontAwesomeIcon
+                      icon={point.icon}
+                      className={point.color}
+                      style={{ width: "5.5rem", height: "5.5rem" }}
+                    />
+                    <p className="pt-3 text-lg font-bold uppercase tracking-wide text-white shadow-text">
+                      {point.label}
+                    </p>
+                  </li>
+                ))}
+              </ul>
+            </div>
             <div className="col-span-7">
               <h2 className="text-white lg:text-[3.5rem] leading-[0.95] font-black font-[var(--font-sora)] shadow-text">
                 Implementation Considerations</h2>

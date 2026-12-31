@@ -1,5 +1,14 @@
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import { faEye, faRobot, faTriangleExclamation, faPlug, faExpand } from "@fortawesome/free-solid-svg-icons";
 import { GlossaryLink } from "@/components/glossary/glossary-link";
 export default function KeyCapabilitiesSection() {
+  const points = [
+    { icon: faEye, color: "text-[#C83803]", label: "End-to-End Visibility" },
+    { icon: faRobot, color: "text-white", label: "Automated Monitoring" },
+    { icon: faTriangleExclamation, color: "text-[#C83803]", label: "Anomaly Detection" },
+    { icon: faPlug, color: "text-white", label: "Tech Stack Sync" },
+    { icon: faExpand, color: "text-[#C83803]", label: "Enterprise Scale" },
+  ];
   return (
     <>
       <section className="min-h-screen bg-[#024059] text-white lg:hidden">
@@ -70,7 +79,22 @@ export default function KeyCapabilitiesSection() {
                 providing a reliable foundation of data. This is crucial for tools like Smartly.io, which rely on accurate data to
                 optimize ad campaigns across various platforms.</p>
             </div>
-            <div className="col-span-5"></div>
+            <div className="col-span-5 flex items-center justify-center min-h-screen">
+              <ul className="flex flex-col items-center gap-8 text-center">
+                {points.map((point) => (
+                  <li key={point.label} className="flex flex-col items-center">
+                    <FontAwesomeIcon
+                      icon={point.icon}
+                      className={point.color}
+                      style={{ width: "5.5rem", height: "5.5rem" }}
+                    />
+                    <p className="pt-3 text-lg font-bold uppercase tracking-wide text-white shadow-text">
+                      {point.label}
+                    </p>
+                  </li>
+                ))}
+              </ul>
+            </div>
           </div>
         </div>
       </section>

@@ -1,5 +1,14 @@
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import { faBullseye, faChartLine, faPlug, faBolt, faRocket } from "@fortawesome/free-solid-svg-icons";
 import { GlossaryLink } from "@/components/glossary/glossary-link";
 export default function WhenToUseSection() {
+  const points = [
+    { icon: faBullseye, color: "text-white", label: "Eliminate Ad Waste" },
+    { icon: faChartLine, color: "text-[#0B162A]", label: "Maximize Marketing ROI" },
+    { icon: faPlug, color: "text-white", label: "CRM Stack Integration" },
+    { icon: faBolt, color: "text-[#0B162A]", label: "Real-Time Adjustments" },
+    { icon: faRocket, color: "text-white", label: "Competitive Edge" },
+  ];
 
   return (
     <>
@@ -43,7 +52,22 @@ export default function WhenToUseSection() {
                 systems makes it an attractive option for businesses looking to optimize their ad spend without overhauling their
                 entire marketing infrastructure.</p>
             </div>
-            <div className="col-span-5"></div>
+            <div className="col-span-5 flex items-center justify-center min-h-screen">
+              <ul className="flex flex-col items-center gap-8 text-center">
+                {points.map((point) => (
+                  <li key={point.label} className="flex flex-col items-center">
+                    <FontAwesomeIcon
+                      icon={point.icon}
+                      className={point.color}
+                      style={{ width: "5.5rem", height: "5.5rem" }}
+                    />
+                    <p className="pt-3 text-lg font-bold uppercase tracking-wide text-white shadow-text">
+                      {point.label}
+                    </p>
+                  </li>
+                ))}
+              </ul>
+            </div>
           </div>
         </div >
       </section >

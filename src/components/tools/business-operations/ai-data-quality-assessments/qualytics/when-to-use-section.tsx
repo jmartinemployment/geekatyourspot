@@ -1,5 +1,15 @@
 import Link from "next/link";
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import { faDatabase, faBullseye, faRobot, faShieldHalved, faChartLine } from "@fortawesome/free-solid-svg-icons";
+
 export default function WhenToUseSection() {
+  const points = [
+    { icon: faDatabase, color: "text-white", label: "Clean Campaign Data" },
+    { icon: faBullseye, color: "text-[#0B162A]", label: "Accurate Ad Targeting" },
+    { icon: faRobot, color: "text-white", label: "Automated Validation" },
+    { icon: faShieldHalved, color: "text-[#0B162A]", label: "Reduced Human Error" },
+    { icon: faChartLine, color: "text-white", label: "Maximized Ad ROI" },
+  ];
 
   return (
     <>
@@ -51,7 +61,22 @@ export default function WhenToUseSection() {
                 data quality, it supports more effective use of AI-driven ad platforms, ultimately leading to better business
                 outcomes.</p>
             </div>
-            <div className="col-span-5"></div>
+            <div className="col-span-5 flex items-center justify-center min-h-screen">
+              <ul className="flex flex-col items-center gap-8 text-center">
+                {points.map((point) => (
+                  <li key={point.label} className="flex flex-col items-center">
+                    <FontAwesomeIcon
+                      icon={point.icon}
+                      className={point.color}
+                      style={{ width: "5.5rem", height: "5.5rem" }}
+                    />
+                    <p className="pt-3 text-lg font-bold uppercase tracking-wide text-white shadow-text">
+                      {point.label}
+                    </p>
+                  </li>
+                ))}
+              </ul>
+            </div>
           </div>
         </div >
       </section >

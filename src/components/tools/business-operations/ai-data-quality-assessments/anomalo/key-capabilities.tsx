@@ -1,5 +1,14 @@
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import { faEye, faPlug, faMagnifyingGlass, faBell, faExpand } from "@fortawesome/free-solid-svg-icons";
 import Link from "next/link";
 export default function KeyCapabilitiesSection() {
+  const points = [
+    { icon: faEye, color: "text-[#C83803]", label: "Automated Monitoring" },
+    { icon: faPlug, color: "text-white", label: "Flexible Integration" },
+    { icon: faMagnifyingGlass, color: "text-[#C83803]", label: "Root Cause Analysis" },
+    { icon: faBell, color: "text-white", label: "Custom Alerts" },
+    { icon: faExpand, color: "text-[#C83803]", label: "Dataset Scalability" },
+  ];
   return (
     <>
       <section className="min-h-screen bg-[#024059] text-white lg:hidden">
@@ -66,7 +75,22 @@ export default function KeyCapabilitiesSection() {
                 ensuring data quality, Anomalo supports the effective use of AI tools like&nbsp;Madgicx&nbsp;and Advantage, which rely on
                 accurate data to drive marketing success.</p>
             </div>
-            <div className="col-span-5"></div>
+            <div className="col-span-5 flex items-center justify-center min-h-screen">
+              <ul className="flex flex-col items-center gap-8 text-center">
+                {points.map((point) => (
+                  <li key={point.label} className="flex flex-col items-center">
+                    <FontAwesomeIcon
+                      icon={point.icon}
+                      className={point.color}
+                      style={{ width: "5.5rem", height: "5.5rem" }}
+                    />
+                    <p className="pt-3 text-lg font-bold uppercase tracking-wide text-white shadow-text">
+                      {point.label}
+                    </p>
+                  </li>
+                ))}
+              </ul>
+            </div>
           </div>
         </div>
       </section>

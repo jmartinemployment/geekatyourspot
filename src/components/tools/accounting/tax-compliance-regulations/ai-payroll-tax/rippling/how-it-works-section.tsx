@@ -1,10 +1,24 @@
-import Image from "next/image";
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import {
+  faClipboardList,
+  faFileContract,
+  faFileInvoiceDollar,
+  faLandmark,
+  faMoneyCheckDollar,
+  faShieldHalved,
+  faUserCheck,
+} from "@fortawesome/free-solid-svg-icons";
 
 export default function HowItWorksSection() {
-  const imageSrc = "/images/tools/rippling/HowItWorks/rippling-global-compliance-playbook.avif";
-  const imageAlt = "Rippling&apos;s global compliance playbook";
-  const imageWidth = 800;
-  const imageHeight = 400;
+  const points = [
+    { icon: faUserCheck, color: "text-white", label: "1. 90-Second Classification Quiz" },
+    { icon: faFileContract, color: "text-[#0B162A]", label: "2. Local Contract Generation" },
+    { icon: faLandmark, color: "text-white", label: "3. Auto Tax Account Setup" },
+    { icon: faFileInvoiceDollar, color: "text-[#0B162A]", label: "4. Automated Payroll Tax Filing" },
+    { icon: faShieldHalved, color: "text-white", label: "5. Real-Time Compliance Alerts" },
+    { icon: faMoneyCheckDollar, color: "text-[#0B162A]", label: "6. Contractor Invoice & Pay" },
+    { icon: faClipboardList, color: "text-white", label: "7. Continuous Audit Log" },
+  ];
 
   const body = (
     <>
@@ -64,16 +78,21 @@ export default function HowItWorksSection() {
               </h2>
               {body}
             </div>
-            <div className="col-span-5 flex items-center justify-center">
-              <Image
-                src={imageSrc}
-                alt={imageAlt}
-                width={imageWidth}
-                height={imageHeight}
-                className="w-full h-auto"
-                priority
-                sizes="(min-width: 1024px) 42vw, 1px"
-              /> 
+            <div className="col-span-5 flex items-center justify-center min-h-screen">
+              <ul className="flex flex-col items-center gap-8 text-center">
+                {points.map((point) => (
+                  <li key={point.label} className="flex flex-col items-center">
+                    <FontAwesomeIcon
+                      icon={point.icon}
+                      className={point.color}
+                      style={{ width: "5.5rem", height: "5.5rem" }}
+                    />
+                    <p className="pt-3 text-lg font-bold uppercase tracking-wide text-white shadow-text">
+                      {point.label}
+                    </p>
+                  </li>
+                ))}
+              </ul>
             </div>
           </div>
         </div>

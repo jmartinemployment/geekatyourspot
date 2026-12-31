@@ -1,5 +1,14 @@
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import { faDatabase, faLayerGroup, faPlug, faShieldHalved, faChartLine } from "@fortawesome/free-solid-svg-icons";
 import Link from "next/link";
 export default function WhenToUseSection() {
+  const points = [
+    { icon: faDatabase, color: "text-white", label: "Data-Driven Teams" },
+    { icon: faLayerGroup, color: "text-[#0B162A]", label: "Large-Scale Campaigns" },
+    { icon: faPlug, color: "text-white", label: "AI Tool Pipelines" },
+    { icon: faShieldHalved, color: "text-[#0B162A]", label: "Prevent Spend Waste" },
+    { icon: faChartLine, color: "text-white", label: "Reliable Marketing ROI" },
+  ];
 
   return (
     <>
@@ -57,7 +66,22 @@ export default function WhenToUseSection() {
                 built on a foundation of reliable data. This not only supports the use of automated ad spend optimization tools but
                 also enhances overall marketing performance, leading to better ROI and more efficient use of marketing budgets.</p>
             </div>
-            <div className="col-span-5"></div>
+            <div className="col-span-5 flex items-center justify-center min-h-screen">
+              <ul className="flex flex-col items-center gap-8 text-center">
+                {points.map((point) => (
+                  <li key={point.label} className="flex flex-col items-center">
+                    <FontAwesomeIcon
+                      icon={point.icon}
+                      className={point.color}
+                      style={{ width: "5.5rem", height: "5.5rem" }}
+                    />
+                    <p className="pt-3 text-lg font-bold uppercase tracking-wide text-white shadow-text">
+                      {point.label}
+                    </p>
+                  </li>
+                ))}
+              </ul>
+            </div>
           </div>
         </div >
       </section >

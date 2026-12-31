@@ -1,4 +1,14 @@
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import { faShieldHalved, faPlug, faBullseye, faRobot, faChartLine } from "@fortawesome/free-solid-svg-icons";
+
 export default function WhenToUseSection() {
+  const points = [
+    { icon: faShieldHalved, color: "text-white", label: "Critical Data Integrity" },
+    { icon: faPlug, color: "text-[#0B162A]", label: "CRM Stack Validation" },
+    { icon: faBullseye, color: "text-white", label: "Consistent Ad Results" },
+    { icon: faRobot, color: "text-[#0B162A]", label: "Automated Checks" },
+    { icon: faChartLine, color: "text-white", label: "Higher Team Efficiency" },
+  ];
 
   return (
     <>
@@ -44,7 +54,22 @@ export default function WhenToUseSection() {
                 of a broader digital transformation strategy. It allows businesses to focus on strategic initiatives by reducing the
                 time spent on manual data checks and corrections, thus enhancing overall productivity and efficiency.</p>
             </div>
-            <div className="col-span-5"></div>
+            <div className="col-span-5 flex items-center justify-center min-h-screen">
+              <ul className="flex flex-col items-center gap-8 text-center">
+                {points.map((point) => (
+                  <li key={point.label} className="flex flex-col items-center">
+                    <FontAwesomeIcon
+                      icon={point.icon}
+                      className={point.color}
+                      style={{ width: "5.5rem", height: "5.5rem" }}
+                    />
+                    <p className="pt-3 text-lg font-bold uppercase tracking-wide text-white shadow-text">
+                      {point.label}
+                    </p>
+                  </li>
+                ))}
+              </ul>
+            </div>
           </div>
         </div >
       </section >
